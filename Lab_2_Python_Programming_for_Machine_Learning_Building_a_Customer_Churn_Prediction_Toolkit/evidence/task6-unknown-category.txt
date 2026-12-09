@@ -1,0 +1,3 @@
+Default encoder ValueError: Found unknown categories ['Satellite'] in column 0 during transform
+With handle_unknown='ignore':
+[[0. 0.]]

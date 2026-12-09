@@ -1,0 +1,22 @@
+
+# Python virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary server files
+uvicorn.log
+uvicorn.pid
+*.log
+
+# Editor and operating-system files
+.DS_Store
+.vscode/

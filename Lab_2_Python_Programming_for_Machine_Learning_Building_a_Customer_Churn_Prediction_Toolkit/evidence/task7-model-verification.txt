@@ -1,0 +1,16 @@
+===== MODEL METADATA =====
+{
+  "best_candidate": "LogisticRegression(C=1.0, class_weight=None)",
+  "sklearn": "1.5.1",
+  "threshold": 0.376887,
+  "tuned_recall": 0.7602
+}
+
+===== FRESH PROCESS MODEL LOAD =====
+Pipeline ['prep', 'clf']
+[0.4934 0.1383 0.4844]
+
+===== MODEL FILES =====
+total 12K
+-rw-rw-r-- 1 ubuntu ubuntu 5.5K Dec  9 09:38 churn_model.joblib
+-rw-rw-r-- 1 ubuntu ubuntu 1.1K Dec  9 09:38 model_metadata.json

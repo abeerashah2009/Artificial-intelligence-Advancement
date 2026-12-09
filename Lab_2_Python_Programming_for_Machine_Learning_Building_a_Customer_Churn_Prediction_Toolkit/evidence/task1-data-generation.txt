@@ -1,0 +1,4 @@
+Wrote data/raw/customers.csv
+rows=5050 columns=10
+injected: missing_monthly=150 blank_total=100 outliers=20 messy_contract=200 duplicates=50
+churn_rate=0.368

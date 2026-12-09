@@ -1,0 +1,8 @@
+threshold=0.3769 model=LogisticRegression(C=1.0, class_weight=None)
+customer_id  churn_probability  churn_pred
+      N0001             0.9579           1
+      N0002             0.0067           0
+      N0003             0.4540           1
+      N0004             0.9735           1
+      N0005             0.2141           0
+Saved 5 predictions to reports/predictions.csv

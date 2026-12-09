@@ -1,0 +1,13 @@
+===== TASK 4 VERIFICATION =====
+............                                                             [100%]
+12 passed in 1.00s
+
+Rows: 5000
+Contract categories: 3
+Churn values: [0, 1]
+Internet missing: 0
+Monthly max: 150.0
+
+-rw-rw-r-- 1 ubuntu ubuntu 312K Dec  9 09:30 data/processed/customers_clean.csv
+-rw-rw-r-- 1 ubuntu ubuntu 2.7K Dec  9 09:30 mlkit/clean.py
+-rw-rw-r-- 1 ubuntu ubuntu 2.1K Dec  9 09:27 tests/test_clean.py

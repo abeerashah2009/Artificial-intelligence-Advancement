@@ -1,0 +1,145 @@
+FFFFFF                                                                   [100%]
+=================================== FAILURES ===================================
+___________________________ test_normalize_contract ____________________________
+
+    def test_normalize_contract():
+        s = pd.Series(["month-to-month ", "ONE YEAR", " two year", "Two year"])
+>       assert normalize_contract(s).tolist() == [
+            "Month-to-month", "One year", "Two year", "Two year"
+        ]
+
+tests/test_clean.py:16:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+s = 0    month-to-month
+1           ONE YEAR
+2           two year
+3           Two year
+dtype: object
+
+    def normalize_contract(s: pd.Series) -> pd.Series:
+        """Normalize contract labels and reject unknown categories."""
+>       raise NotImplementedError("TODO: normalize_contract")
+E       NotImplementedError: TODO: normalize_contract
+
+mlkit/clean.py:21: NotImplementedError
+____________________ test_normalize_contract_unknown_raises ____________________
+
+    def test_normalize_contract_unknown_raises():
+        with pytest.raises(ValueError, match="weekly"):
+>           normalize_contract(pd.Series(["weekly", "One year"]))
+
+tests/test_clean.py:23:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+s = 0      weekly
+1    One year
+dtype: object
+
+    def normalize_contract(s: pd.Series) -> pd.Series:
+        """Normalize contract labels and reject unknown categories."""
+>       raise NotImplementedError("TODO: normalize_contract")
+E       NotImplementedError: TODO: normalize_contract
+
+mlkit/clean.py:21: NotImplementedError
+_____________________________ test_coerce_numeric ______________________________
+
+    def test_coerce_numeric():
+>       out = coerce_numeric(pd.Series(["10.5", " ", "3"]))
+
+tests/test_clean.py:27:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+s = 0    10.5
+1
+2       3
+dtype: object
+
+    def coerce_numeric(s: pd.Series) -> pd.Series:
+        """Convert values to float; unparseable values become NaN."""
+>       raise NotImplementedError("TODO: coerce_numeric")
+E       NotImplementedError: TODO: coerce_numeric
+
+mlkit/clean.py:26: NotImplementedError
+______________________________ test_mask_outliers ______________________________
+
+    def test_mask_outliers():
+>       out = mask_outliers(pd.Series([50.0, 9999.0, np.nan, -5.0]), 0, 200)
+
+tests/test_clean.py:32:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+s = 0      50.0
+1    9999.0
+2       NaN
+3      -5.0
+dtype: float64, lower = 0
+upper = 200
+
+    def mask_outliers(s: pd.Series, lower: float, upper: float) -> pd.Series:
+        """Mask values outside the accepted range."""
+>       raise NotImplementedError("TODO: mask_outliers")
+E       NotImplementedError: TODO: mask_outliers
+
+mlkit/clean.py:31: NotImplementedError
+______________________________ test_encode_target ______________________________
+
+    def test_encode_target():
+>       assert encode_target(pd.Series(["Yes", "No", " yes "])).tolist() == [1, 0, 1]
+
+tests/test_clean.py:38:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+s = 0      Yes
+1       No
+2     yes
+dtype: object
+
+    def encode_target(s: pd.Series) -> pd.Series:
+        """Encode Yes/No as 1/0."""
+>       raise NotImplementedError("TODO: encode_target")
+E       NotImplementedError: TODO: encode_target
+
+mlkit/clean.py:36: NotImplementedError
+_____________________________ test_clean_dataframe _____________________________
+
+    def test_clean_dataframe():
+        raw = pd.DataFrame({
+            "customer_id": ["C1", "C2", "C2", "C3"],
+            "tenure_months": [1, 2, 2, 3],
+            "monthly_charges": [50.0, 9999.0, 9999.0, np.nan],
+            "total_charges": ["50.00", " ", " ", "300.10"],
+            "contract": ["ONE YEAR", "month-to-month ", "month-to-month ", "Two year"],
+            "internet_service": ["DSL", "None", "None", "Fiber optic"],
+            "payment_method": ["Mailed check"] * 4,
+            "support_calls": [0, 1, 1, 2],
+            "senior_citizen": [0, 0, 0, 1],
+            "churn": ["No", "Yes", "Yes", "No"],
+        })
+        before = raw.copy()
+>       out = clean_dataframe(raw)
+
+tests/test_clean.py:57:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =   customer_id  tenure_months  ...  senior_citizen churn
+0          C1              1  ...               0    No
+1     ...            2  ...               0   Yes
+3          C3              3  ...               1    No
+
+[4 rows x 10 columns]
+
+    def clean_dataframe(df: pd.DataFrame) -> pd.DataFrame:
+        """Clean a copy of the customer DataFrame."""
+>       raise NotImplementedError("TODO: clean_dataframe")
+E       NotImplementedError: TODO: clean_dataframe
+
+mlkit/clean.py:41: NotImplementedError
+=========================== short test summary info ============================
+FAILED tests/test_clean.py::test_normalize_contract - NotImplementedError: TO...
+FAILED tests/test_clean.py::test_normalize_contract_unknown_raises - NotImple...
+FAILED tests/test_clean.py::test_coerce_numeric - NotImplementedError: TODO: ...
+FAILED tests/test_clean.py::test_mask_outliers - NotImplementedError: TODO: m...
+FAILED tests/test_clean.py::test_encode_target - NotImplementedError: TODO: e...
+FAILED tests/test_clean.py::test_clean_dataframe - NotImplementedError: TODO:...
+6 failed in 0.51s

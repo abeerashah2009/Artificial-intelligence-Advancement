@@ -1,0 +1,16 @@
+train=(4000, 8) test=(1000, 8) train_churn_rate=0.367 test_churn_rate=0.367
+
+[logistic_regression] cv_roc_auc=0.8219 +/- 0.0140
+[logistic_regression] test: accuracy=0.762, precision=0.6997, recall=0.6158, f1=0.6551, roc_auc=0.8203
+Top coefficients by magnitude:
+cat__contract_Two year         -1.325
+cat__contract_Month-to-month    1.137
+num__tenure_months             -1.126
+cat__internet_service_DSL      -0.521
+num__support_calls              0.512
+cat__contract_One year         -0.479
+
+[random_forest] cv_roc_auc=0.8054 +/- 0.0159
+[random_forest] test: accuracy=0.738, precision=0.6577, recall=0.5967, f1=0.6257, roc_auc=0.8
+
+Saved reports/metrics.json

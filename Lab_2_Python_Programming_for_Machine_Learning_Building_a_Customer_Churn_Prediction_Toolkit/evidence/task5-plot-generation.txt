@@ -1,0 +1,24 @@
+saved reports/figures/tenure_by_churn.png
+saved reports/figures/churn_by_contract.png
+
+churn rate by contract:
+contract
+Month-to-month    0.516
+One year          0.245
+Two year          0.124
+saved reports/figures/correlation_heatmap.png
+
+correlation with churn:
+tenure_months     -0.300
+total_charges     -0.165
+senior_citizen     0.048
+monthly_charges    0.163
+support_calls      0.189
+
+corr(tenure, total_charges) = 0.812
+saved reports/figures/monthly_by_churn.png
+
+median monthly_charges by churn:
+churn
+0    66.95
+1    75.22

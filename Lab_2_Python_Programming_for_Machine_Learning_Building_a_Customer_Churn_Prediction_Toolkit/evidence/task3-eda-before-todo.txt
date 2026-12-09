@@ -1,0 +1,64 @@
+== Naive pd.read_csv ==
+internet_service missing: 1051
+internet_service values: ['DSL', 'Fiber optic']
+
+== Safe read_customers ==
+shape: (5050, 10)
+internet_service values: ['DSL', 'Fiber optic', 'None']
+
+dtypes:
+customer_id          object
+tenure_months         int64
+monthly_charges     float64
+total_charges        object
+contract             object
+internet_service     object
+payment_method       object
+support_calls         int64
+senior_citizen        int64
+churn                object
+
+missing per column:
+customer_id           0
+tenure_months         0
+monthly_charges     150
+total_charges         0
+contract              0
+internet_service      0
+payment_method        0
+support_calls         0
+senior_citizen        0
+churn                 0
+
+exact duplicate rows: 50
+blank-string total_charges: 100
+non-numeric total_charges: 100
+
+contract value counts:
+contract
+Month-to-month     2633
+One year           1237
+Two year            980
+month-to-month       98
+ONE YEAR             57
+ two year            45
+
+monthly_charges summary:
+count    4900.00
+mean      111.11
+std       633.55
+min        18.00
+25%        53.43
+50%        70.13
+75%        87.61
+max      9999.00
+monthly_charges > 200: 20
+
+churn rate by RAW contract label:
+contract
+ two year          0.133
+Month-to-month     0.517
+ONE YEAR           0.281
+One year           0.243
+Two year           0.123
+month-to-month     0.510

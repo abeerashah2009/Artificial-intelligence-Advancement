@@ -1,0 +1,9 @@
+===== FULL PYTEST SUITE =====
+..............                                                           [100%]
+14 passed in 1.19s
+
+===== MODEL ROC AUC =====
+{
+  "lr": 0.8203,
+  "rf": 0.8
+}

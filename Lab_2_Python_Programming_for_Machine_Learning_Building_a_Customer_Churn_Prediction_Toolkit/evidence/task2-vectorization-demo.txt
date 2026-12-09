@@ -1,0 +1,5 @@
+X shape: (200000, 5), mean shape: (5,), std shape: (5,)
+pure Python: 0.478s  NumPy: 0.0263s  speedup: 18x
+results match: True
+broadcasting error: operands could not be broadcast together with shapes (200000,5) (200000,)
+row-wise fix shape: (200000, 5)

@@ -1,0 +1,10 @@
+Raw rows: 5050
+Duplicates removed: 50
+Rows after cleaning: 5000
+Missing values after cleaning (imputed later inside the model pipeline):
+monthly_charges    170
+total_charges      100
+Contract categories: ['Month-to-month', 'One year', 'Two year']
+total_charges dtype: float64
+Churn rate: 0.367
+Saved data/processed/customers_clean.csv

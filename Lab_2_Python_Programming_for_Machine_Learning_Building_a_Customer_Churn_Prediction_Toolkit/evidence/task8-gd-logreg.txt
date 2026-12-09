@@ -1,0 +1,27 @@
+===== NUMPY GRADIENT DESCENT COMPARISON =====
+NumPy GD test ROC AUC: 0.8207
+sklearn test ROC AUC:  0.8203
+GD first recorded loss: 0.526090
+GD final recorded loss: 0.491524
+GD loss records: 20
+Saved reports/figures/gd_loss.png
+
+===== GD MODEL TESTS =====
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.2.2, pluggy-1.7.0 -- /home/ubuntu/Artificial-intelligence-Advancement/Lab_2_Python_Programming_for_Machine_Learning_Building_a_Customer_Churn_Prediction_Toolkit/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/Artificial-intelligence-Advancement/Lab_2_Python_Programming_for_Machine_Learning_Building_a_Customer_Churn_Prediction_Toolkit
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 2 items
+
+tests/test_gd_logreg.py::test_predict_proba_rows_sum_to_one PASSED       [ 50%]
+tests/test_gd_logreg.py::test_learns_linearly_separable_data PASSED      [100%]
+
+============================== 2 passed in 0.33s ===============================
+
+===== GD LOSS VERIFICATION =====
+Loss records: 20
+First loss: 0.52609
+Last loss: 0.491524
+Loss non-increasing: True

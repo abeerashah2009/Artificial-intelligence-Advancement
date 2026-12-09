@@ -1,0 +1,15 @@
+===== TASK 2 FINAL VERIFICATION =====
+......                                                                   [100%]
+6 passed in 0.75s
+
+Sigmoid extremes: [0.  0.5 1. ]
+
+===== FILE CHECK =====
+-rw-rw-r-- 1 ubuntu ubuntu  738 Dec  9 09:23 mlkit/numops.py
+-rw-rw-r-- 1 ubuntu ubuntu 1.2K Dec  9 09:24 scripts/vectorize_demo.py
+-rw-rw-r-- 1 ubuntu ubuntu 1.5K Dec  9 09:22 tests/test_numops.py
+
+===== EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu 4.7K Dec  9 09:22 evidence/task2-red-phase.txt
+-rw-rw-r-- 1 ubuntu ubuntu  253 Dec  9 09:24 evidence/task2-vectorization-demo.txt
+-rw-rw-r-- 1 ubuntu ubuntu  419 Dec  9 09:24 evidence/task2-verification.txt

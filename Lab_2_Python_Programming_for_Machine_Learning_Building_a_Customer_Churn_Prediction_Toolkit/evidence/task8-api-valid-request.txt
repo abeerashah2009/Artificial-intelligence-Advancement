@@ -1,0 +1,15 @@
+{
+  "threshold": 0.376887,
+  "predictions": [
+    {
+      "customer_id": "A100",
+      "churn_probability": 0.9598,
+      "churn_pred": 1
+    },
+    {
+      "customer_id": "A200",
+      "churn_probability": 0.0068,
+      "churn_pred": 0
+    }
+  ]
+}

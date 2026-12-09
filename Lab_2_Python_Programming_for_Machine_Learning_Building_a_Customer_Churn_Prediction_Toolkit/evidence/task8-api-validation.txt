@@ -1,0 +1,11 @@
+===== INVALID SCHEMA: EXPECT 422 =====
+{"detail":[{"type":"less_than_equal","loc":["body",0,"senior_citizen"],"msg":"Input should be less than or equal to 1","input":3,"ctx":{"le":1}}]}
+HTTP_STATUS:422
+
+===== UNKNOWN CONTRACT: EXPECT 400 =====
+{"detail":"Unknown contract values: ['weekly']"}
+HTTP_STATUS:400
+
+===== UNSEEN CATEGORY: EXPECT 200 =====
+{"threshold":0.376887,"predictions":[{"customer_id":"NEW1","churn_probability":0.6342,"churn_pred":1}]}
+HTTP_STATUS:200

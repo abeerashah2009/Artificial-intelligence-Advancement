@@ -1,0 +1,33 @@
+===== BATCH PREDICTIONS =====
+6 reports/predictions.csv
+customer_id,churn_probability,churn_pred
+N0001,0.9579,1
+N0002,0.0067,0
+N0003,0.454,1
+N0004,0.9735,1
+N0005,0.2141,0
+
+===== API HEALTH =====
+{
+  "status": "ok",
+  "model": "LogisticRegression(C=1.0, class_weight=None)",
+  "threshold": 0.376887,
+  "sklearn": "1.5.1"
+}
+
+===== API PREDICTION COUNT =====
+2
+
+===== OPENAPI ROUTES =====
+[
+  "/health",
+  "/predict"
+]
+
+===== GD MODEL TESTS =====
+..                                                                       [100%]
+2 passed in 0.24s
+
+===== FULL TEST SUITE =====
+.................                                                        [100%]
+17 passed in 1.24s

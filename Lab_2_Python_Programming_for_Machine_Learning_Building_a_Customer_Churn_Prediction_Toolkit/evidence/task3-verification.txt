@@ -1,0 +1,15 @@
+===== TASK 3 VERIFICATION =====
+shape: (5050, 10)
+exact duplicate rows: 50
+blank-string total_charges: 100
+non-numeric total_charges: 100
+monthly_charges > 200: 20
+
+None category preserved: True
+customer_id dtype: object
+
+-rw-rw-r-- 1 ubuntu ubuntu 1.4K Dec  9 09:25 evidence/task3-eda-before-todo.txt
+-rw-rw-r-- 1 ubuntu ubuntu 1.6K Dec  9 09:25 evidence/task3-eda-report.txt
+-rw-rw-r-- 1 ubuntu ubuntu  222 Dec  9 09:25 evidence/task3-verification.txt
+-rw-rw-r-- 1 ubuntu ubuntu  298 Dec  9 09:25 mlkit/data_io.py
+-rw-rw-r-- 1 ubuntu ubuntu 1.6K Dec  9 09:25 scripts/eda.py

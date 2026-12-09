@@ -1,0 +1,8 @@
+No broken requirements found.
+All imports OK
+data/raw/customers.csv: OK
+  5051 data/raw/customers.csv
+    31 requirements.lock
+  5082 total
+-rw-rw-r-- 1 ubuntu ubuntu 322K Dec  9 09:21 data/raw/customers.csv
+-rw-rw-r-- 1 ubuntu ubuntu 2.4K Dec  9 09:20 scripts/generate_data.py

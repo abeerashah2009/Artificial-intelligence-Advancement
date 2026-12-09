@@ -1,0 +1,131 @@
+FFFFFF                                                                   [100%]
+=================================== FAILURES ===================================
+______________________________ test_sigmoid_zero _______________________________
+
+    def test_sigmoid_zero():
+>       assert sigmoid(0.0) == pytest.approx(0.5)
+
+tests/test_numops.py:11:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+z = 0.0
+
+    def sigmoid(z):
+        """Numerically stable logistic function."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: sigmoid")
+E       NotImplementedError: TODO: sigmoid
+
+mlkit/numops.py:14: NotImplementedError
+______________________ test_sigmoid_extremes_no_warnings _______________________
+
+    def test_sigmoid_extremes_no_warnings():
+        z = np.array([-1000.0, 0.0, 1000.0])
+        with warnings.catch_warnings():
+            warnings.simplefilter("error")
+>           out = sigmoid(z)
+
+tests/test_numops.py:18:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+z = array([-1000.,     0.,  1000.])
+
+    def sigmoid(z):
+        """Numerically stable logistic function."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: sigmoid")
+E       NotImplementedError: TODO: sigmoid
+
+mlkit/numops.py:14: NotImplementedError
+_________________________ test_sigmoid_preserves_shape _________________________
+
+    def test_sigmoid_preserves_shape():
+        z = np.zeros((4, 3))
+>       assert sigmoid(z).shape == (4, 3)
+
+tests/test_numops.py:26:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+z = array([[0., 0., 0.],
+       [0., 0., 0.],
+       [0., 0., 0.],
+       [0., 0., 0.]])
+
+    def sigmoid(z):
+        """Numerically stable logistic function."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: sigmoid")
+E       NotImplementedError: TODO: sigmoid
+
+mlkit/numops.py:14: NotImplementedError
+__________________________ test_standardize_mean_std ___________________________
+
+    def test_standardize_mean_std():
+        rng = np.random.default_rng(1)
+        X = rng.normal(loc=[0, 50, -10], scale=[1, 5, 20], size=(1000, 3))
+>       Z, mean, std = standardize(X)
+
+tests/test_numops.py:32:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+X = array([[  0.34558419,  54.10809072,  -3.39125848],
+       [ -1.30315723,  54.52677933,  -1.07250855],
+       [ -0.5369..., -43.69040547],
+       [  0.71849973,  50.82267881,  12.54386785],
+       [ -0.54632999,  62.98109559, -24.07633957]])
+
+    def standardize(X):
+        """Column-wise z-score standardisation."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: standardize")
+E       NotImplementedError: TODO: standardize
+
+mlkit/numops.py:8: NotImplementedError
+_______________________ test_standardize_constant_column _______________________
+
+    def test_standardize_constant_column():
+        X = np.array([[1.0, 5.0], [2.0, 5.0], [3.0, 5.0]])
+>       Z, mean, std = standardize(X)
+
+tests/test_numops.py:41:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+X = array([[1., 5.],
+       [2., 5.],
+       [3., 5.]])
+
+    def standardize(X):
+        """Column-wise z-score standardisation."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: standardize")
+E       NotImplementedError: TODO: standardize
+
+mlkit/numops.py:8: NotImplementedError
+________________________ test_log_loss_matches_sklearn _________________________
+
+    def test_log_loss_matches_sklearn():
+        y = np.array([0, 1, 1, 0, 1])
+        p = np.array([0.1, 0.8, 0.6, 0.3, 0.99])
+>       assert log_loss(y, p) == pytest.approx(sk_log_loss(y, p))
+
+tests/test_numops.py:50:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+y_true = array([0, 1, 1, 0, 1]), p = array([0.1 , 0.8 , 0.6 , 0.3 , 0.99])
+eps = 1e-15
+
+    def log_loss(y_true, p, eps=1e-15):
+        """Mean binary cross-entropy."""
+        # TODO: implement
+>       raise NotImplementedError("TODO: log_loss")
+E       NotImplementedError: TODO: log_loss
+
+mlkit/numops.py:20: NotImplementedError
+=========================== short test summary info ============================
+FAILED tests/test_numops.py::test_sigmoid_zero - NotImplementedError: TODO: s...
+FAILED tests/test_numops.py::test_sigmoid_extremes_no_warnings - NotImplement...
+FAILED tests/test_numops.py::test_sigmoid_preserves_shape - NotImplementedErr...
+FAILED tests/test_numops.py::test_standardize_mean_std - NotImplementedError:...
+FAILED tests/test_numops.py::test_standardize_constant_column - NotImplemente...
+FAILED tests/test_numops.py::test_log_loss_matches_sklearn - NotImplementedEr...
+6 failed in 0.82s

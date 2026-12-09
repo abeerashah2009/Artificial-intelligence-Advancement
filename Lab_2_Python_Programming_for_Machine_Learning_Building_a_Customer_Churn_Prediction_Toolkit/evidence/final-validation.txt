@@ -1,0 +1,51 @@
+===== CUSTOMER CHURN TOOLKIT VALIDATION =====
+[PASS] Python virtual environment
+[PASS] Pinned requirements lock
+[PASS] Raw customer dataset
+[PASS] Processed customer dataset
+[PASS] NumPy module
+[PASS] Data cleaning module
+[PASS] Feature pipeline module
+[PASS] Training module
+[PASS] Prediction CLI module
+[PASS] FastAPI module
+[PASS] NumPy GD module
+[PASS] Saved churn model
+[PASS] Model metadata
+[PASS] Training metrics report
+[PASS] Batch predictions CSV
+[PASS] GD loss chart
+
+===== DATASET CHECKS =====
+[PASS] Raw and cleaned dataset checks
+
+===== CHART CHECKS =====
+[PASS] Four EDA charts exist and are 1000x600
+
+===== MODEL METADATA CHECK =====
+[PASS] Model metadata and tuned recall
+
+===== BATCH OUTPUT CHECK =====
+[PASS] Five batch predictions have valid columns and labels
+
+===== PYTEST SUITE =====
+.................                                                        [100%]
+17 passed in 1.25s
+[PASS] Complete pytest suite
+
+===== API CHECKS =====
+{
+  "status": "ok",
+  "model": "LogisticRegression(C=1.0, class_weight=None)",
+  "threshold": 0.376887,
+  "sklearn": "1.5.1"
+}
+[PASS] API health endpoint
+[PASS] API returns two predictions
+[PASS] API rejects invalid schema with HTTP 422
+[PASS] OpenAPI documents health and predict routes
+
+===== FINAL RESULT =====
+PASSED: 25
+FAILED: 0
+ALL VALIDATION CHECKS PASSED
