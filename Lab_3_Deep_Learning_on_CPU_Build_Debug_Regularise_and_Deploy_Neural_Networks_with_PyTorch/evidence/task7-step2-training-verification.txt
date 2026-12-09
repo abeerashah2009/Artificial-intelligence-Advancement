@@ -1,0 +1,40 @@
+===== TASK 7 - STEP 2: TRAINING AND METRICS VERIFICATION =====
+--- Script ending ---
+        loss = loss_fn(model(xb), yb)
+        loss.backward()
+        grad_norm = nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+        max_norm_seen = max(max_norm_seen, grad_norm.item())
+        opt.step()
+    model.eval()
+    with torch.no_grad():
+        va = loss_fn(model(X_va), y_va).item()
+    if va < best_va:
+        best_va = va
+        best_state = {k: v.clone() for k, v in model.state_dict().items()}
+    if epoch == 1 or epoch % 5 == 0:
+        print(f"epoch {epoch:02d} val MSE {va:.4f} | max grad norm before clipping {max_norm_seen:.3f}")
+
+model.load_state_dict(best_state)
+model.eval()
+with torch.no_grad():
+    lstm_mse = loss_fn(model(X_te), y_te).item()
+naive_mse = loss_fn(X_te[:, -1, :], y_te).item()
+print(f"TEST naive last-value MSE: {naive_mse:.4f}")
+print(f"TEST LSTM MSE:             {lstm_mse:.4f}")
+print(f"noise floor (0.1^2):       {0.1**2:.4f}")
+json.dump({"naive_mse": naive_mse, "lstm_mse": lstm_mse, "best_val_mse": best_va},
+          open("results/lstm_metrics.json", "w"), indent=2)
+torch.save(model.state_dict(), "models/lstm_forecaster.pt")
+
+--- Metrics JSON ---
+{
+  "naive_mse": 0.026445195078849792,
+  "lstm_mse": 0.01422357838600874,
+  "best_val_mse": 0.013857459649443626
+}
+--- Model checkpoint ---
+-rw-rw-r-- 1 ubuntu ubuntu 21K Dec  9 11:59 models/lstm_forecaster.pt
+
+--- Required verification ---
+{'naive_mse': 0.026445195078849792, 'lstm_mse': 0.01422357838600874, 'best_val_mse': 0.013857459649443626}
+Task 7 OK

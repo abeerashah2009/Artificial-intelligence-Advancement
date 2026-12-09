@@ -1,0 +1,25 @@
+===== TASK 8 - STEP 4: API CURL TESTS =====
+2026-12-09T12:05:44+00:00
+
+===== CREATE REAL IMAGE REQUEST =====
+Test image index: 0
+Actual class ID: 9
+Pixel count: 784
+Saved results/request.json
+
+===== HEALTH ENDPOINT =====
+{"status":"ok","input":"input"}
+HTTP 200
+
+===== VALID PREDICTION =====
+{"class_id":9,"label":"Ankle boot","confidence":0.9838}
+HTTP 200
+
+===== INVALID INPUT: 3 PIXELS (EXPECT 422) =====
+{"detail":"expected 784 pixel values, got 3"}
+HTTP 422
+
+===== OPENAPI DOCUMENT =====
+HTTP 200
+API title: Fashion-MNIST classifier
+Paths: /health, /predict

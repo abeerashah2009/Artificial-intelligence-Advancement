@@ -1,0 +1,13 @@
+===== TASK 3 - STEP 1: TRAINING ENGINE =====
+2026-12-09T11:33:20+00:00
+
+PASS: engine.py syntax
+
+===== TRAINING TODO CHECK =====
+PASS: no unfinished TODOs
+
+===== ENGINE FUNCTIONS =====
+6:def train_one_epoch(model, loader, criterion, optimizer, device="cpu"):
+25:def evaluate(model, loader, criterion, device="cpu"):
+38:def predict(model, loader, device="cpu"):
+47:def fit(model, train_loader, val_loader, criterion, optimizer, epochs,

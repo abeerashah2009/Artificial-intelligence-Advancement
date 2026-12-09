@@ -1,0 +1,10 @@
+===== TASK 8 - STEP 1: ONNX EXPORT AND PARITY =====
+2026-12-09T12:01:11+00:00
+exported models/cnn.onnx (1.69 MB), checker passed
+batch-8 output shape (8, 10), max |torch - onnx| = 2.86e-06
+ONNX Runtime batch-1 latency: 0.177 ms
+
+===== ONNX FILE =====
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 12:01 models/cnn.onnx
+
+{"max_abs_diff": 2.86102294921875e-06, "latency_ms": 0.1771917799987932}

@@ -1,0 +1,4 @@
+===== CONFIGURE CPU THREADS =====
+CPU count: 2
+PyTorch threads: 2
+CPU thread verification: PASS

@@ -1,0 +1,20 @@
+===== TASK 7 - STEP 1: SCRIPT AND FORWARD PASS =====
+2026-12-09T11:59:18+00:00
+windows: total=2970 train=2079 val=445 test=446 | X shape (2079, 30, 1)
+parameters: 4513
+epoch 01 val MSE 0.0270 | max grad norm before clipping 1.386
+epoch 05 val MSE 0.0146 | max grad norm before clipping 0.219
+epoch 10 val MSE 0.0155 | max grad norm before clipping 0.220
+epoch 15 val MSE 0.0142 | max grad norm before clipping 0.159
+epoch 20 val MSE 0.0149 | max grad norm before clipping 0.257
+epoch 25 val MSE 0.0141 | max grad norm before clipping 0.147
+epoch 30 val MSE 0.0141 | max grad norm before clipping 0.211
+epoch 35 val MSE 0.0139 | max grad norm before clipping 0.234
+epoch 40 val MSE 0.0143 | max grad norm before clipping 0.227
+TEST naive last-value MSE: 0.0264
+TEST LSTM MSE:             0.0142
+noise floor (0.1^2):       0.0100
+Input shape: (4, 30, 1)
+Output shape: (4, 1)
+Parameters: 4513
+PASS: LSTM forward shape and parameter count

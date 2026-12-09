@@ -1,0 +1,9 @@
+===== TASK 3 - STEP 3: TRAIN MLP BASELINE =====
+2026-12-09T11:34:33+00:00
+MLP parameters: 235146
+epoch 01 | train loss 0.5361 acc 0.8070 | val loss 0.4074 acc 0.8470 | lr 1.00e-03 | 14.8s
+epoch 02 | train loss 0.3890 acc 0.8586 | val loss 0.3729 acc 0.8622 | lr 1.00e-03 | 16.4s
+epoch 03 | train loss 0.3506 acc 0.8713 | val loss 0.3423 acc 0.8726 | lr 1.00e-03 | 17.2s
+epoch 04 | train loss 0.3287 acc 0.8790 | val loss 0.3437 acc 0.8732 | lr 1.00e-03 | 16.1s
+epoch 05 | train loss 0.3119 acc 0.8850 | val loss 0.3377 acc 0.8766 | lr 1.00e-03 | 15.6s
+MLP TEST loss 0.3483 acc 0.8745

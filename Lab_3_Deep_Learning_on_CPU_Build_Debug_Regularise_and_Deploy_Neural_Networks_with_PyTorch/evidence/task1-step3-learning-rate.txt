@@ -1,0 +1,10 @@
+===== TASK 1 - STEP 3: HIGH LEARNING RATE EXPERIMENT =====
+2026-12-09T11:28:23+00:00
+epoch 150  loss nan  w nan  b nan
+FINAL w=nan b=nan loss=nan
+
+===== RESTORE LEARNING RATE TO 0.1 =====
+FINAL w=2.992 b=2.005 loss=0.0096
+
+===== VERIFY LEARNING RATE =====
+lr = 0.1

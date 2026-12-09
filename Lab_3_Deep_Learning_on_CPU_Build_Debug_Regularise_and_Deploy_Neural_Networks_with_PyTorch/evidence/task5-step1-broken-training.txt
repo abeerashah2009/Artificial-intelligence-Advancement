@@ -1,0 +1,5 @@
+===== TASK 5 - STEP 1: BROKEN TRAINING SCRIPT =====
+2026-12-09T11:44:00+00:00
+epoch 1: mean train loss 2.2776 val acc 0.1830
+epoch 2: mean train loss 2.2756 val acc 0.1826
+FINAL_VAL_ACC=0.1826

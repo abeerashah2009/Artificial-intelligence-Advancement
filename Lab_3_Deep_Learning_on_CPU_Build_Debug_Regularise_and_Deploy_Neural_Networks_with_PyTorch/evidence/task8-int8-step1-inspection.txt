@@ -1,0 +1,32 @@
+===== INT8 CHALLENGE - MODEL INSPECTION =====
+2026-12-09T12:07:13+00:00
+ONNX operators: {'Conv': 2, 'Relu': 3, 'MaxPool': 2, 'Flatten': 1, 'Gemm': 2}
+Model size: 1.689 MB
+
+===== DATA LOADER DEFINITION =====
+43-    perm = torch.randperm(len(train_aug), generator=g).tolist()
+44-    val_idx, train_idx = perm[:val_size], perm[val_size:]
+45-    return Subset(train_aug, train_idx), Subset(train_clean, val_idx), test
+46-
+47-
+48:def get_loaders(batch_size: int = 128, augment: bool = False,
+49-                train_subset: int | None = None, seed: int = 42):
+50-    train_ds, val_ds, test_ds = get_datasets(augment=augment, seed=seed)
+51-    if train_subset:
+52-        train_ds = Subset(train_ds, list(range(train_subset)))
+53-    g = torch.Generator().manual_seed(seed)
+54-    train_loader = DataLoader(train_ds, batch_size=batch_size, shuffle=True, generator=g)
+55-    val_loader = DataLoader(val_ds, batch_size=256, shuffle=False)
+56-    test_loader = DataLoader(test_ds, batch_size=256, shuffle=False)
+57-    return train_loader, val_loader, test_loader
+58-
+59-
+60-def get_clean_train_loader(train_subset: int | None = None, batch_size: int = 256, seed: int = 42):
+61-    """Training images WITHOUT augmentation, used to measure the true training accuracy."""
+62-    train_ds, _, _ = get_datasets(augment=False, seed=seed)
+63-    if train_subset:
+64-        train_ds = Subset(train_ds, list(range(train_subset)))
+65-    return DataLoader(train_ds, batch_size=batch_size, shuffle=False)
+
+===== QUANTIZATION PACKAGE =====
+ONNX Runtime dynamic quantization: available

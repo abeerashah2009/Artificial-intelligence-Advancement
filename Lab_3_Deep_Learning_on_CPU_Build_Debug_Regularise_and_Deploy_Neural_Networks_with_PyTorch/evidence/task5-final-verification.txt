@@ -1,0 +1,60 @@
+===== TASK 5 - STEP 4: BUG FIX COMPARISON =====
+2026-12-09T11:46:32+00:00
+
+===== DIFF: ORIGINAL VS FIXED =====
+--- buggy_train.py	2026-12-09 11:44:00.265069053 +0000
++++ fixed_train.py	2026-12-09 11:45:45.414647976 +0000
+@@ -14,7 +14,6 @@
+             nn.Flatten(),
+             nn.Linear(784, 256), nn.ReLU(), nn.Dropout(0.5),
+             nn.Linear(256, 10),
+-            nn.Softmax(dim=1),
+         )
+
+     def forward(self, x):
+@@ -23,22 +22,25 @@
+
+ model = Net()
+ criterion = nn.CrossEntropyLoss()
+-optimizer = torch.optim.SGD(model.parameters(), lr=3.0)
++optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
+
+ for epoch in range(2):
+     model.train()
+     running = 0.0
+     for X, y in train_loader:
++        optimizer.zero_grad()
+         logits = model(X)
+         loss = criterion(logits, y)
+         loss.backward()
+         optimizer.step()
+         running += loss.item()
++    model.eval()
+     correct = n = 0
+-    for X, y in val_loader:
+-        pred = model(X).argmax(1)
+-        correct += (pred == y).sum().item()
+-        n += len(y)
++    with torch.no_grad():
++        for X, y in val_loader:
++            pred = model(X).argmax(1)
++            correct += (pred == y).sum().item()
++            n += len(y)
+     print(f"epoch {epoch+1}: mean train loss {running/len(train_loader):.4f} val acc {correct/n:.4f}")
+
+ acc = correct / n
+
+===== VERIFICATION =====
+0.8494
+Task 5 OK 0.8494
+
+===== SOFTMAX COUNT (EXPECTED 0) =====
+0
+
+===== REQUIRED TRAINING AND VALIDATION CONTROLS =====
+        optimizer.zero_grad()
+    model.eval()
+    with torch.no_grad():
+
+===== FILE CHECKS =====
+PASS: Task 5 evidence files exist

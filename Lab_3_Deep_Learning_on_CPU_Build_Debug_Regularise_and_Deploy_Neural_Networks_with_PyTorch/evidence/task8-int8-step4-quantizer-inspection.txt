@@ -1,0 +1,12 @@
+===== ONNX RUNTIME VERSION =====
+ONNX: 1.16.1
+ONNX Runtime: 1.18.1
+
+quantize_dynamic signature:
+(model_input: Union[str, pathlib.Path, onnx.onnx_ml_pb2.ModelProto], model_output: Union[str, pathlib.Path], op_types_to_quantize=None, per_channel=False, reduce_range=False, weight_type=<QuantType.QInt8: 0>, nodes_to_quantize=None, nodes_to_exclude=None, use_external_data_format=False, extra_options=None)
+
+Quantizer source location:
+/home/ubuntu/Artificial-intelligence-Advancement/Lab_3_Deep_Learning_on_CPU_Build_Debug_Regularise_and_Deploy_Neural_Networks_with_PyTorch/.venv/lib/python3.12/site-packages/onnxruntime/quantization/quantize.py
+
+===== MODEL OPSET =====
+ai.onnx 17

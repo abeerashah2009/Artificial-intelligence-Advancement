@@ -1,0 +1,8 @@
+{
+  "agree": 50,
+  "total": 50,
+  "agreement_percent": 100.0,
+  "minimum_required_percent": 98.0,
+  "status": "PASS",
+  "mismatches": []
+}

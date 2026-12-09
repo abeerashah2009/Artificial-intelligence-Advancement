@@ -1,0 +1,9 @@
+===== TASK 1 - STEP 2: AUTOGRAD AND MANUAL LINEAR REGRESSION =====
+2026-12-09T11:27:49+00:00
+after backward #1: x.grad = 14.0  (analytic dy/dx = 14.0)
+after backward #2: x.grad = 28.0  (analytic dy/dx = 14.0)
+epoch   0  loss 7.0410  w 0.201  b 0.401
+epoch  50  loss 0.0124  w 2.906  b 2.005
+epoch 100  loss 0.0096  w 2.989  b 2.005
+epoch 150  loss 0.0096  w 2.991  b 2.005
+FINAL w=2.992 b=2.005 loss=0.0096

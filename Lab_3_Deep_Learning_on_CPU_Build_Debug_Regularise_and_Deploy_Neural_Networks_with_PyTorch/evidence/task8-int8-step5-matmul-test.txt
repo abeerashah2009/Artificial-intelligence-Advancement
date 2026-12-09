@@ -1,0 +1,6 @@
+===== INT8 MATMUL QUANTIZATION TEST =====
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+ONNX checker: PASS
+Initializer types: {'FLOAT': 8, 'INT8': 4}
+Operators: {'Conv': 2, 'Relu': 3, 'MaxPool': 2, 'Flatten': 1, 'DynamicQuantizeLinear': 2, 'Mul': 4, 'MatMulInteger': 2, 'Cast': 2, 'Add': 2}
+Test model size: 0.484 MB

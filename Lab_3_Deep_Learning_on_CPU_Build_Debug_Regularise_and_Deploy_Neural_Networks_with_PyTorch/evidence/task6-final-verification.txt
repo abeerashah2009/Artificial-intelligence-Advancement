@@ -1,0 +1,27 @@
+===== TASK 6 FINAL VERIFICATION =====
+--- Experiment CSV ---
+name,dropout,wd,augment,scheduler,epochs_run,train_acc,val_acc,gap
+no_reg,0.0,0.0,False,none,8,0.9630,0.8952,0.0678
+reg_aug,0.3,0.05,True,cosine,8,0.8860,0.8650,0.0210
+early_stop,0.0,0.0,False,none,9,0.9630,0.8952,0.0678
+
+--- Model checkpoints ---
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 11:56 models/exp_early_stop.pt
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 11:50 models/exp_no_reg.pt
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 11:53 models/exp_reg_aug.pt
+
+--- Task 6 evidence ---
+-rw-rw-r-- 1 ubuntu ubuntu  836 Dec  9 11:58 evidence/task6-analysis-notes.txt
+-rw-rw-r-- 1 ubuntu ubuntu 1.0K Dec  9 11:50 evidence/task6-exp1-no-reg.txt
+-rw-rw-r-- 1 ubuntu ubuntu 1.1K Dec  9 11:54 evidence/task6-exp2-reg-aug.txt
+-rw-rw-r-- 1 ubuntu ubuntu 1.2K Dec  9 11:57 evidence/task6-exp3-early-stop.txt
+-rw-rw-r-- 1 ubuntu ubuntu  541 Dec  9 11:58 evidence/task6-final-verification.txt
+-rw-rw-r-- 1 ubuntu ubuntu  448 Dec  9 11:47 evidence/task6-step1-experiment-runner.txt
+-rw-rw-r-- 1 ubuntu ubuntu  292 Dec  9 11:58 evidence/task6-step4-comparison.txt
+
+--- Required experiment checks ---
+PASS: all three experiments recorded
+PASS: all three model checkpoints exist
+PASS: regularisation reduced the generalisation gap
+PASS: early stopping stopped at epoch 9
+TASK 6 COMPLETE

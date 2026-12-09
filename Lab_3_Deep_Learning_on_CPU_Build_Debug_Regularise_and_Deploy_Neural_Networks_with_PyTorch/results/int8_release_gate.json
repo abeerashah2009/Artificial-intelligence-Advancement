@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "accuracy_drop_percentage_points": 0.009999999999990905,
+  "size_reduction_ratio": 3.4914989300003105,
+  "latency_ratio_int8_over_fp32": 0.6228925675552293,
+  "int8_initializer_count": 4,
+  "fp32_accuracy_percent": 89.85,
+  "int8_accuracy_percent": 89.84,
+  "fp32_size_mb": 1.688646,
+  "int8_size_mb": 0.483645,
+  "fp32_latency_ms": 0.17094736000672128,
+  "int8_latency_ms": 0.10648183999137473
+}

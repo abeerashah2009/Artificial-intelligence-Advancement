@@ -1,0 +1,8 @@
+===== TASK 6 - STEP 1: EXPERIMENT RUNNER =====
+2026-12-09T11:47:33+00:00
+PASS: syntax
+8:from common import get_clean_train_loader, get_loaders, set_seed
+27:clean_train_loader = get_clean_train_loader(train_subset=args.subset)
+31:optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
+32:scheduler = None if args.scheduler == "none" else \
+33:    torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)

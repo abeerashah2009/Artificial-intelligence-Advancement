@@ -1,0 +1,59 @@
+===== INT8 DOCKER BUILD =====
+2026-12-09T12:12:34+00:00
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 349B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 485.27kB 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/6] COPY app.py model.onnx ./
+#9 DONE 0.1s
+
+#10 [6/6] RUN useradd --create-home appuser
+#10 DONE 0.4s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 exporting manifest sha256:39d6bce48572e771f13f7931054528d6c890a084b7fcec50c0f824a7749c0c37 0.0s done
+#11 exporting config sha256:8a2d09d19501a093db4769d8eccc24ff9500a8537da61b6249b1223ffd903365 0.0s done
+#11 exporting attestation manifest sha256:8a01885cfc6acabb5ea6e4dca69b76334520acdbc10233631c416a3549753bf7 0.0s done
+#11 exporting manifest list sha256:e585127d340fd71ba88d25854291d4f29643d04387ee955eaaa491ab201f27ea 0.0s done
+#11 naming to docker.io/library/fmnist-api-int8:1.0 done
+#11 unpacking to docker.io/library/fmnist-api-int8:1.0 0.1s done
+#11 DONE 0.4s
+
+===== START INT8 CONTAINER =====
+6b558cb0ed78772616cac6c2fbdb56e33257c8a4bc1190544516f36c6f4ce307
+
+===== CONTAINER STATUS =====
+NAMES             STATUS                  PORTS
+fmnist-api-int8   Up Less than a second   0.0.0.0:8001->8000/tcp, [::]:8001->8000/tcp
+fmnist-api        Up 7 minutes            0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+
+===== INT8 HEALTH CHECK =====
+{"status":"ok","input":"input"}

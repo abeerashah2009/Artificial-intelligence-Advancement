@@ -1,0 +1,9 @@
+===== TASK 4 - FINAL VERIFICATION =====
+2026-12-09T11:42:52+00:00
+features[7] MaxPool2d    -> (4, 64, 7, 7)
+output: (4, 10)
+params: 421834
+CNN OK
+CNN accuracy: 89.85 %
+MLP accuracy: 87.45 %
+PASS: Task 4 final verification

@@ -1,0 +1,13 @@
+===== TASK 4 - STEP 2: CNN SHAPE AND PARAMETER TEST =====
+2026-12-09T11:37:40+00:00
+features[0] Conv2d       -> (4, 32, 28, 28)
+features[1] BatchNorm2d  -> (4, 32, 28, 28)
+features[2] ReLU         -> (4, 32, 28, 28)
+features[3] MaxPool2d    -> (4, 32, 14, 14)
+features[4] Conv2d       -> (4, 64, 14, 14)
+features[5] BatchNorm2d  -> (4, 64, 14, 14)
+features[6] ReLU         -> (4, 64, 14, 14)
+features[7] MaxPool2d    -> (4, 64, 7, 7)
+output: (4, 10)
+params: 421834
+CNN OK

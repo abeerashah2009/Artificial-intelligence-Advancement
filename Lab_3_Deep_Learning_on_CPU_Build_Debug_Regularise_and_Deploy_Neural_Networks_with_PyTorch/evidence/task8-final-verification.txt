@@ -1,0 +1,31 @@
+===== TASK 8 FINAL VERIFICATION =====
+2026-12-09T12:06:45+00:00
+
+===== ONNX PARITY =====
+{"max_abs_diff": 2.86102294921875e-06, "latency_ms": 0.1771917799987932}
+===== API AGREEMENT =====
+{
+  "agree": 50,
+  "total": 50,
+  "agreement_percent": 100.0,
+  "mismatches": []
+}
+===== ASSERTIONS =====
+ONNX parity: PASS
+API agreement: PASS (50/50)
+TASK 8 BASE IMPLEMENTATION: PASS
+
+===== RUNNING CONTAINER =====
+CONTAINER ID   IMAGE            COMMAND                  CREATED              STATUS              PORTS                                         NAMES
+16a68704419e   fmnist-api:1.0   "uvicorn app:app --h…"   About a minute ago   Up About a minute   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   fmnist-api
+
+===== API HEALTH =====
+{"status":"ok","input":"input"}
+
+===== EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu  795 Dec  9 12:06 evidence/task8-final-verification.txt
+-rw-rw-r-- 1 ubuntu ubuntu  385 Dec  9 12:01 evidence/task8-step1-onnx-export.txt
+-rw-rw-r-- 1 ubuntu ubuntu 1.3K Dec  9 12:03 evidence/task8-step2-api-files.txt
+-rw-rw-r-- 1 ubuntu ubuntu  11K Dec  9 12:05 evidence/task8-step3-docker-build-run.txt
+-rw-rw-r-- 1 ubuntu ubuntu  562 Dec  9 12:05 evidence/task8-step4-api-curl-tests.txt
+-rw-rw-r-- 1 ubuntu ubuntu  273 Dec  9 12:06 evidence/task8-step5-api-agreement.txt

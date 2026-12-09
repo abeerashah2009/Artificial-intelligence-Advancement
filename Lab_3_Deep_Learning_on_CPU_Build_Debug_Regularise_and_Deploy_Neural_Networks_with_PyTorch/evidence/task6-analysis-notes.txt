@@ -1,0 +1,20 @@
+TASK 6 - ANALYSIS NOTES
+
+1. Largest generalisation gap:
+The no_reg and early_stop runs had the largest gap at 6.78 percentage
+points. The reg_aug run reduced the gap to 2.10 percentage points.
+
+2. Regularisation impact:
+Dropout, weight decay, data augmentation and cosine annealing were used
+together in reg_aug. Its validation accuracy was 86.50%, with a smaller
+training-validation gap. A smaller gap indicates less overfitting, but
+does not automatically mean higher validation accuracy.
+
+3. Early stopping:
+Early stopping stopped at epoch 9 instead of the maximum 15 epochs,
+saving 6 epochs. Its best validation accuracy was 89.52%.
+
+4. Patience:
+A patience of 1 can stop training after one validation dip, even if
+validation performance might improve in a later epoch. A patience of 2
+allows more room for short-term fluctuations.

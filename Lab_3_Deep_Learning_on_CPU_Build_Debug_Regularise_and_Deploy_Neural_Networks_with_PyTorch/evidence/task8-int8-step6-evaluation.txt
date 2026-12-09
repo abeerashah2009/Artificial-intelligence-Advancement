@@ -1,0 +1,20 @@
+===== INT8 CHALLENGE - STEP 6: MODEL EVALUATION =====
+2026-12-09T12:10:14+00:00
+
+FP32
+Accuracy: 89.850%
+Batch-1 latency: 0.1709 ms
+Size: 1.689 MB
+Test samples: 10000
+
+INT8
+Accuracy: 89.840%
+Batch-1 latency: 0.1065 ms
+Size: 0.484 MB
+Test samples: 10000
+
+===== COMPARISON =====
+Accuracy drop: 0.010 percentage points
+Size reduction: 3.49x
+Latency ratio INT8/FP32: 0.62x
+Saved: results/onnx_int8_comparison.json

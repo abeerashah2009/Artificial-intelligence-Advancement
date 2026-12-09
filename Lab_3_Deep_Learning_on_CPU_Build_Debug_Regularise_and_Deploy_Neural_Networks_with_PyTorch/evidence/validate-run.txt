@@ -1,0 +1,40 @@
+===== LAB VALIDATION STARTED =====
+
+===== REQUIRED FILES =====
+PASS: README.md
+PASS: models/cnn_best.pt
+PASS: models/cnn.onnx
+PASS: models/cnn_int8.onnx
+PASS: models/lstm_forecaster.pt
+PASS: results/linreg.json
+PASS: results/mlp_metrics.json
+PASS: results/cnn_metrics.json
+PASS: results/lstm_metrics.json
+PASS: results/onnx_parity.json
+PASS: results/int8_release_gate.json
+PASS: results/api_agreement.json
+PASS: results/api_agreement_int8.json
+PASS: serve/app.py
+PASS: serve-int8/app.py
+
+===== TASK EVIDENCE =====
+PASS: Task 1 (4 evidence files)
+PASS: Task 2 (3 evidence files)
+PASS: Task 3 (3 evidence files)
+PASS: Task 4 (5 evidence files)
+PASS: Task 5 (4 evidence files)
+PASS: Task 6 (7 evidence files)
+PASS: Task 7 (2 evidence files)
+PASS: Task 8 (17 evidence files)
+
+===== JSON AND METRICS =====
+PASS: All result JSON files
+PASS: ONNX parity
+PASS: INT8 release gate
+PASS: api_agreement.json
+PASS: api_agreement_int8.json
+
+===== PYTHON SYNTAX =====
+PASS: Python syntax (20 files)
+
+===== VALIDATION COMPLETE: PASS =====

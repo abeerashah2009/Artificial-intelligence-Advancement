@@ -1,0 +1,10 @@
+===== TASK 3 - STEP 2: MLP MODEL =====
+2026-12-09T11:34:00+00:00
+
+PASS: models.py syntax
+
+Parameter count: 235146
+Input shape: (8, 1, 28, 28)
+Output shape: (8, 10)
+Output contains raw logits: True
+PASS: MLP architecture and output verified.

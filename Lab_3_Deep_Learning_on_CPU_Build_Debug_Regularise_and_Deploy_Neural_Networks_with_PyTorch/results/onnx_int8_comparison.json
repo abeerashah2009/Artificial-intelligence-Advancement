@@ -1,0 +1,16 @@
+{
+  "fp32": {
+    "model": "models/cnn.onnx",
+    "accuracy_percent": 89.85,
+    "latency_batch1_ms": 0.17094736000672128,
+    "size_mb": 1.688646,
+    "test_samples": 10000
+  },
+  "int8": {
+    "model": "models/cnn_int8_matmul_test.onnx",
+    "accuracy_percent": 89.84,
+    "latency_batch1_ms": 0.10648183999137473,
+    "size_mb": 0.483645,
+    "test_samples": 10000
+  }
+}

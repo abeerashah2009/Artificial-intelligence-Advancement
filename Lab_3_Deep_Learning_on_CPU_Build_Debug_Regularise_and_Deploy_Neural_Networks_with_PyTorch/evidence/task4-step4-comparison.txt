@@ -1,0 +1,7 @@
+===== TASK 4 - STEP 4: CNN VS MLP COMPARISON =====
+2026-12-09T11:42:52+00:00
+MLP test accuracy: 0.8745 (87.45%)
+CNN test accuracy: 0.8985 (89.85%)
+Improvement: 2.40 percentage points
+CNN parameters: 421834
+PASS: CNN meets accuracy target and beats MLP

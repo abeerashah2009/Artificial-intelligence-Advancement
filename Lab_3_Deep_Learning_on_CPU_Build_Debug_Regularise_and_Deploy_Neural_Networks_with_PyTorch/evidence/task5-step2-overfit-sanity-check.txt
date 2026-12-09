@@ -1,0 +1,10 @@
+===== TASK 5 - STEP 2: INITIAL LOSS AND BATCH OVERFIT =====
+2026-12-09T11:45:15+00:00
+logits head  step   0 loss 2.3142
+logits head  step 100 loss 0.0007
+logits head  step 300 loss 0.0002
+softmax head step   0 loss 2.3023
+softmax head step 100 loss 1.5223
+softmax head step 300 loss 1.5222
+expected initial loss ln(10) = 2.3026
+theoretical floor with a softmax head = 1.4612

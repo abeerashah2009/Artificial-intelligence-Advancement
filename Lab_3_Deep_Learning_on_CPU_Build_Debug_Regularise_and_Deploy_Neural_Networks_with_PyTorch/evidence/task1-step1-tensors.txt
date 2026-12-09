@@ -1,0 +1,7 @@
+===== TASK 1 - STEP 1: TENSOR SHAPES AND BROADCASTING =====
+2026-12-09T11:26:59+00:00
+x shape:               (3, 4)
+x.T @ x shape:         (4, 4)
+broadcast add, row 0:  [1.0, 3.0, 5.0, 7.0]
+flattened batch:       (32, 784)
+per-channel mean shape: (1,)

@@ -1,0 +1,15 @@
+===== INT8 API DEPLOYMENT FILES =====
+2026-12-09T12:11:49+00:00
+
+total 488K
+-rw-rw-r-- 1 ubuntu ubuntu  310 Dec  9 12:11 Dockerfile
+-rw-rw-r-- 1 ubuntu ubuntu 1.3K Dec  9 12:11 app.py
+-rw-rw-r-- 1 ubuntu ubuntu 473K Dec  9 12:11 model.onnx
+-rw-rw-r-- 1 ubuntu ubuntu   83 Dec  9 12:11 requirements.txt
+
+===== MODEL VALIDATION =====
+188132810ea5d8a22f79054d7b3fa7da907d4c11c60ded320ed16b30610be758  models/cnn_int8.onnx
+188132810ea5d8a22f79054d7b3fa7da907d4c11c60ded320ed16b30610be758  serve-int8/model.onnx
+
+===== API MODEL CONFIGURATION =====
+10:sess = ort.InferenceSession("model.onnx", providers=["CPUExecutionProvider"])

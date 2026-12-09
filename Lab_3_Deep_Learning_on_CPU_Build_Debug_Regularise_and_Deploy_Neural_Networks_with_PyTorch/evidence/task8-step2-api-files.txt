@@ -1,0 +1,27 @@
+===== TASK 8 - STEP 2: API PREPROCESSING AND DOCKER FILES =====
+2026-12-09T12:01:59+00:00
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/Artificial-intelligence-Advancement/Lab_3_Deep_Learning_on_CPU_Build_Debug_Regularise_and_Deploy_Neural_Networks_with_PyTorch/serve/app.py", line 3, in <module>
+    from fastapi import FastAPI, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+===== DOCKER FILES =====
+total 1.7M
+-rw-rw-r-- 1 ubuntu ubuntu  310 Dec  9 12:01 Dockerfile
+drwxrwxr-x 2 ubuntu ubuntu 4.0K Dec  9 12:01 __pycache__
+-rw-rw-r-- 1 ubuntu ubuntu 1.3K Dec  9 12:01 app.py
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 12:01 model.onnx
+-rw-rw-r-- 1 ubuntu ubuntu   83 Dec  9 12:01 requirements.txt
+
+===== TASK 8 STEP 2 CORRECTED CHECK =====
+2026-12-09T12:02:30+00:00
+Host FastAPI import is not available; dependencies will be installed inside Docker.
+Python syntax: PASS
+Preprocessing test: see successful output above.
+Shape: (1, 1, 28, 28)
+Dtype: float32
+First pixel: 0.6062323
+PASS: preprocessing shape, dtype and normalisation

@@ -1,0 +1,12 @@
+===== TASK 6 - EXPERIMENT 1: NO REGULARISATION =====
+2026-12-09T11:48:27+00:00
+{'name': 'no_reg', 'dropout': 0.0, 'wd': 0.0, 'augment': False, 'scheduler': 'none', 'lr': 0.001, 'epochs': 8, 'subset': 10000, 'patience': None}
+epoch 01 | train loss 0.6345 acc 0.7731 | val loss 0.4528 acc 0.8342 | lr 1.00e-03 | 17.8s
+epoch 02 | train loss 0.3727 acc 0.8649 | val loss 0.4057 acc 0.8576 | lr 1.00e-03 | 16.6s
+epoch 03 | train loss 0.3079 acc 0.8881 | val loss 0.4003 acc 0.8586 | lr 1.00e-03 | 16.3s
+epoch 04 | train loss 0.2707 acc 0.9029 | val loss 0.3996 acc 0.8636 | lr 1.00e-03 | 16.3s
+epoch 05 | train loss 0.2292 acc 0.9156 | val loss 0.3861 acc 0.8606 | lr 1.00e-03 | 15.9s
+epoch 06 | train loss 0.2082 acc 0.9216 | val loss 0.3755 acc 0.8778 | lr 1.00e-03 | 18.9s
+epoch 07 | train loss 0.1640 acc 0.9401 | val loss 0.3209 acc 0.8952 | lr 1.00e-03 | 15.5s
+epoch 08 | train loss 0.1426 acc 0.9499 | val loss 0.3542 acc 0.8800 | lr 1.00e-03 | 16.0s
+RESULT no_reg: train_acc=0.9630 val_acc=0.8952 gap=0.0678 epochs_run=8

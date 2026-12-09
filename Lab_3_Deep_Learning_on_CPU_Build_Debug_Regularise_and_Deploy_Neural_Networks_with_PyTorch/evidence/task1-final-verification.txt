@@ -1,0 +1,16 @@
+===== TASK 1 FINAL VERIFICATION =====
+2026-12-09T11:28:48+00:00
+{'w': 2.991502285003662, 'b': 2.0045955181121826, 'loss': 0.009579343721270561}
+Task 1 OK
+
+===== PYTHON SYNTAX CHECK =====
+Syntax check: PASS
+
+===== EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu 234 Dec  9 11:28 evidence/task1-final-verification.txt
+-rw-rw-r-- 1 ubuntu ubuntu 252 Dec  9 11:27 evidence/task1-step1-tensors.txt
+-rw-rw-r-- 1 ubuntu ubuntu 407 Dec  9 11:27 evidence/task1-step2-autograd.txt
+-rw-rw-r-- 1 ubuntu ubuntu 265 Dec  9 11:28 evidence/task1-step3-learning-rate.txt
+
+===== RESULT FILE =====
+{"w": 2.991502285003662, "b": 2.0045955181121826, "loss": 0.009579343721270561}

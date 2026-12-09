@@ -1,0 +1,12 @@
+===== TASK 6 - EXPERIMENT 2: REGULARISATION + AUGMENTATION =====
+2026-12-09T11:51:23+00:00
+{'name': 'reg_aug', 'dropout': 0.3, 'wd': 0.05, 'augment': True, 'scheduler': 'cosine', 'lr': 0.001, 'epochs': 8, 'subset': 10000, 'patience': None}
+epoch 01 | train loss 0.9278 acc 0.6587 | val loss 0.5593 acc 0.7740 | lr 1.00e-03 | 18.4s
+epoch 02 | train loss 0.6148 acc 0.7712 | val loss 0.5202 acc 0.8018 | lr 9.62e-04 | 19.7s
+epoch 03 | train loss 0.5444 acc 0.7983 | val loss 0.4515 acc 0.8320 | lr 8.54e-04 | 18.2s
+epoch 04 | train loss 0.4977 acc 0.8150 | val loss 0.4450 acc 0.8312 | lr 6.91e-04 | 17.1s
+epoch 05 | train loss 0.4616 acc 0.8295 | val loss 0.4021 acc 0.8484 | lr 5.00e-04 | 18.9s
+epoch 06 | train loss 0.4295 acc 0.8455 | val loss 0.3774 acc 0.8612 | lr 3.09e-04 | 17.7s
+epoch 07 | train loss 0.4113 acc 0.8519 | val loss 0.3671 acc 0.8650 | lr 1.46e-04 | 18.0s
+epoch 08 | train loss 0.3921 acc 0.8587 | val loss 0.3608 acc 0.8650 | lr 3.81e-05 | 16.8s
+RESULT reg_aug: train_acc=0.8860 val_acc=0.8650 gap=0.0210 epochs_run=8

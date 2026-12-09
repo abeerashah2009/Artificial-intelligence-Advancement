@@ -1,0 +1,41 @@
+===== TASK 8 INT8 CHALLENGE FINAL VERIFICATION =====
+2026-12-09T12:14:42+00:00
+
+===== RELEASE GATE =====
+{
+  "status": "PASS",
+  "accuracy_drop_percentage_points": 0.009999999999990905,
+  "size_reduction_ratio": 3.4914989300003105,
+  "latency_ratio_int8_over_fp32": 0.6228925675552293,
+  "int8_initializer_count": 4,
+  "fp32_accuracy_percent": 89.85,
+  "int8_accuracy_percent": 89.84,
+  "fp32_size_mb": 1.688646,
+  "int8_size_mb": 0.483645,
+  "fp32_latency_ms": 0.17094736000672128,
+  "int8_latency_ms": 0.10648183999137473
+}
+===== INT8 API AGREEMENT =====
+{
+  "agree": 50,
+  "total": 50,
+  "agreement_percent": 100.0,
+  "minimum_required_percent": 98.0,
+  "status": "PASS",
+  "mismatches": []
+}
+===== BOTH API HEALTH CHECKS =====
+{"status":"ok","input":"input"}
+{"status":"ok","input":"input"}
+
+===== RUNNING CONTAINERS =====
+NAMES             STATUS         PORTS
+fmnist-api-int8   Up 2 minutes   0.0.0.0:8001->8000/tcp, [::]:8001->8000/tcp
+fmnist-api        Up 9 minutes   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+
+===== MODEL SIZES =====
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 12:01 models/cnn.onnx
+-rw-rw-r-- 1 ubuntu ubuntu 473K Dec  9 12:09 models/cnn_int8.onnx
+
+===== INT8 API IMAGE =====
+Image ID: sha256:e585127d340fd71ba88d25854291d4f29643d04387ee955eaaa491ab201f27ea | Size: 442268324 bytes

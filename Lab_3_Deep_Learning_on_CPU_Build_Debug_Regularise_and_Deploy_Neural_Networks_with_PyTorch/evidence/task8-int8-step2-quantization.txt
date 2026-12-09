@@ -1,0 +1,12 @@
+===== INT8 CHALLENGE - STEP 2: QUANTIZATION =====
+2026-12-09T12:08:06+00:00
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+INT8 ONNX checker: PASS
+Operators: {'Conv': 2, 'Relu': 3, 'MaxPool': 2, 'Flatten': 1, 'MatMul': 2, 'Add': 2}
+FP32 size: 1.689 MB
+INT8 size: 1.690 MB
+Size reduction: 1.00x
+
+===== MODEL FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 12:01 models/cnn.onnx
+-rw-rw-r-- 1 ubuntu ubuntu 1.7M Dec  9 12:08 models/cnn_int8.onnx

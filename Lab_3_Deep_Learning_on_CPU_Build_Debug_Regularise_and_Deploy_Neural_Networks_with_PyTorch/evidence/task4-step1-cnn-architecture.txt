@@ -1,0 +1,5 @@
+===== TASK 4 - STEP 1: CNN ARCHITECTURE =====
+2026-12-09T11:37:30+00:00
+PASS: models.py syntax
+8:class MLP(nn.Module):
+22:class CNN(nn.Module):

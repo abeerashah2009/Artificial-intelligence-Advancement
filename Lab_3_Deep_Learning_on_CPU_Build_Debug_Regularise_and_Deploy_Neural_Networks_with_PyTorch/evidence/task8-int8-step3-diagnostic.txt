@@ -1,0 +1,33 @@
+===== INT8 QUANTIZATION DIAGNOSTIC =====
+
+--- models/cnn.onnx ---
+Initializer types: {'FLOAT': 8}
+Initializer raw bytes: 1686568
+Nodes:
+Conv inputs= ['input', 'onnx::Conv_32', 'onnx::Conv_33'] outputs= ['/features/features.0/Conv_output_0']
+Relu inputs= ['/features/features.0/Conv_output_0'] outputs= ['/features/features.2/Relu_output_0']
+MaxPool inputs= ['/features/features.2/Relu_output_0'] outputs= ['/features/features.3/MaxPool_output_0']
+Conv inputs= ['/features/features.3/MaxPool_output_0', 'onnx::Conv_35', 'onnx::Conv_36'] outputs= ['/features/features.4/Conv_output_0']
+Relu inputs= ['/features/features.4/Conv_output_0'] outputs= ['/features/features.6/Relu_output_0']
+MaxPool inputs= ['/features/features.6/Relu_output_0'] outputs= ['/features/features.7/MaxPool_output_0']
+Flatten inputs= ['/features/features.7/MaxPool_output_0'] outputs= ['/classifier/classifier.0/Flatten_output_0']
+Gemm inputs= ['/classifier/classifier.0/Flatten_output_0', 'classifier.1.weight', 'classifier.1.bias'] outputs= ['/classifier/classifier.1/Gemm_output_0']
+Relu inputs= ['/classifier/classifier.1/Gemm_output_0'] outputs= ['/classifier/classifier.2/Relu_output_0']
+Gemm inputs= ['/classifier/classifier.2/Relu_output_0', 'classifier.4.weight', 'classifier.4.bias'] outputs= ['logits']
+
+--- models/cnn_int8.onnx ---
+Initializer types: {'FLOAT': 8}
+Initializer raw bytes: 1686568
+Nodes:
+Conv inputs= ['input', 'onnx::Conv_32', 'onnx::Conv_33'] outputs= ['/features/features.0/Conv_output_0']
+Relu inputs= ['/features/features.0/Conv_output_0'] outputs= ['/features/features.2/Relu_output_0']
+MaxPool inputs= ['/features/features.2/Relu_output_0'] outputs= ['/features/features.3/MaxPool_output_0']
+Conv inputs= ['/features/features.3/MaxPool_output_0', 'onnx::Conv_35', 'onnx::Conv_36'] outputs= ['/features/features.4/Conv_output_0']
+Relu inputs= ['/features/features.4/Conv_output_0'] outputs= ['/features/features.6/Relu_output_0']
+MaxPool inputs= ['/features/features.6/Relu_output_0'] outputs= ['/features/features.7/MaxPool_output_0']
+Flatten inputs= ['/features/features.7/MaxPool_output_0'] outputs= ['/classifier/classifier.0/Flatten_output_0']
+MatMul inputs= ['/classifier/classifier.0/Flatten_output_0', 'classifier.1.weight'] outputs= ['/classifier/classifier.1/Gemm_output_0_MatMul']
+Add inputs= ['/classifier/classifier.1/Gemm_output_0_MatMul', 'classifier.1.bias'] outputs= ['/classifier/classifier.1/Gemm_output_0']
+Relu inputs= ['/classifier/classifier.1/Gemm_output_0'] outputs= ['/classifier/classifier.2/Relu_output_0']
+MatMul inputs= ['/classifier/classifier.2/Relu_output_0', 'classifier.4.weight'] outputs= ['logits_MatMul']
+Add inputs= ['logits_MatMul', 'classifier.4.bias'] outputs= ['logits']

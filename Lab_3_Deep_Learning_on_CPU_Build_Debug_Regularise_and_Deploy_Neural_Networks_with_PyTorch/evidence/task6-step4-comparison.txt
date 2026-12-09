@@ -1,0 +1,9 @@
+===== TASK 6 - EXPERIMENT COMPARISON =====
+no_reg       train=96.30% val=89.52% gap=6.78% epochs=8
+reg_aug      train=88.60% val=86.50% gap=2.10% epochs=8
+early_stop   train=96.30% val=89.52% gap=6.78% epochs=9
+
+Gap reduction: 4.68 percentage points
+Early-stopping epochs saved: 6
+
+Task 6 OK

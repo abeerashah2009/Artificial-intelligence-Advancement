@@ -1,0 +1,14 @@
+===== TASK 6 - EXPERIMENT 3: EARLY STOPPING =====
+2026-12-09T11:54:44+00:00
+{'name': 'early_stop', 'dropout': 0.0, 'wd': 0.0, 'augment': False, 'scheduler': 'none', 'lr': 0.001, 'epochs': 15, 'subset': 10000, 'patience': 2}
+epoch 01 | train loss 0.6345 acc 0.7731 | val loss 0.4528 acc 0.8342 | lr 1.00e-03 | 17.7s
+epoch 02 | train loss 0.3727 acc 0.8649 | val loss 0.4057 acc 0.8576 | lr 1.00e-03 | 15.6s
+epoch 03 | train loss 0.3079 acc 0.8881 | val loss 0.4003 acc 0.8586 | lr 1.00e-03 | 15.8s
+epoch 04 | train loss 0.2707 acc 0.9029 | val loss 0.3996 acc 0.8636 | lr 1.00e-03 | 16.7s
+epoch 05 | train loss 0.2292 acc 0.9156 | val loss 0.3861 acc 0.8606 | lr 1.00e-03 | 17.3s
+epoch 06 | train loss 0.2082 acc 0.9216 | val loss 0.3755 acc 0.8778 | lr 1.00e-03 | 15.6s
+epoch 07 | train loss 0.1640 acc 0.9401 | val loss 0.3209 acc 0.8952 | lr 1.00e-03 | 16.8s
+epoch 08 | train loss 0.1426 acc 0.9499 | val loss 0.3542 acc 0.8800 | lr 1.00e-03 | 15.7s
+epoch 09 | train loss 0.1171 acc 0.9592 | val loss 0.3514 acc 0.8892 | lr 1.00e-03 | 17.4s
+early stopping at epoch 9 (best val acc 0.8952)
+RESULT early_stop: train_acc=0.9630 val_acc=0.8952 gap=0.0678 epochs_run=9

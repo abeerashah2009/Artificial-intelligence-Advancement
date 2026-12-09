@@ -1,0 +1,166 @@
+===== TASK 8 - STEP 3: DOCKER BUILD =====
+2026-12-09T12:03:54+00:00
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 349B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 ...
+
+#4 [internal] load build context
+#4 transferring context: 1.69MB 0.1s done
+#4 DONE 0.2s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.0s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.1s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 4.19MB / 12.12MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.3s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 5.24MB / 29.84MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.1s done
+#5 DONE 1.8s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+#5 DONE 2.5s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#5 DONE 2.5s
+
+#6 [2/6] WORKDIR /app
+#6 DONE 0.3s
+
+#7 [3/6] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 2.336 Collecting onnxruntime==1.18.1 (from -r requirements.txt (line 1))
+#8 2.359   Downloading onnxruntime-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.3 kB)
+#8 2.650 Collecting numpy==1.26.4 (from -r requirements.txt (line 2))
+#8 2.653   Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#8 2.742 Collecting fastapi==0.110.3 (from -r requirements.txt (line 3))
+#8 2.748   Downloading fastapi-0.110.3-py3-none-any.whl.metadata (24 kB)
+#8 2.970 Collecting pydantic==2.7.4 (from -r requirements.txt (line 4))
+#8 2.985   Downloading pydantic-2.7.4-py3-none-any.whl.metadata (109 kB)
+#8 3.135 Collecting uvicorn==0.29.0 (from -r requirements.txt (line 5))
+#8 3.149   Downloading uvicorn-0.29.0-py3-none-any.whl.metadata (6.3 kB)
+#8 3.199 Collecting coloredlogs (from onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 3.205   Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+#8 3.245 Collecting flatbuffers (from onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 3.264   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+#8 3.373 Collecting packaging (from onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 3.383   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#8 4.309 Collecting protobuf (from onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 4.328   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#8 4.383 Collecting sympy (from onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 4.399   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#8 4.503 Collecting starlette<0.38.0,>=0.37.2 (from fastapi==0.110.3->-r requirements.txt (line 3))
+#8 4.508   Downloading starlette-0.37.2-py3-none-any.whl.metadata (5.9 kB)
+#8 4.622 Collecting typing-extensions>=4.8.0 (from fastapi==0.110.3->-r requirements.txt (line 3))
+#8 4.627   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 4.638 Collecting annotated-types>=0.4.0 (from pydantic==2.7.4->-r requirements.txt (line 4))
+#8 4.644   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 5.549 Collecting pydantic-core==2.18.4 (from pydantic==2.7.4->-r requirements.txt (line 4))
+#8 5.557   Downloading pydantic_core-2.18.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.5 kB)
+#8 5.590 Collecting click>=7.0 (from uvicorn==0.29.0->-r requirements.txt (line 5))
+#8 5.594   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 5.608 Collecting h11>=0.8 (from uvicorn==0.29.0->-r requirements.txt (line 5))
+#8 5.612   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 5.666 Collecting anyio<5,>=3.4.0 (from starlette<0.38.0,>=0.37.2->fastapi==0.110.3->-r requirements.txt (line 3))
+#8 5.671   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#8 5.699 Collecting humanfriendly>=9.1 (from coloredlogs->onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 5.708   Downloading humanfriendly-10.1-py2.py3-none-any.whl.metadata (9.2 kB)
+#8 5.728 Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime==1.18.1->-r requirements.txt (line 1))
+#8 5.733   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#8 5.751 Collecting idna>=2.8 (from anyio<5,>=3.4.0->starlette<0.38.0,>=0.37.2->fastapi==0.110.3->-r requirements.txt (line 3))
+#8 5.759   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#8 5.784 Downloading onnxruntime-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.8 MB)
+#8 5.825    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 181.5 MB/s eta 0:00:00
+#8 5.829 Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+#8 5.877    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 401.0 MB/s eta 0:00:00
+#8 5.882 Downloading fastapi-0.110.3-py3-none-any.whl (91 kB)
+#8 5.886 Downloading pydantic-2.7.4-py3-none-any.whl (409 kB)
+#8 5.891 Downloading uvicorn-0.29.0-py3-none-any.whl (60 kB)
+#8 5.895 Downloading pydantic_core-2.18.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+#8 5.907    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 270.7 MB/s eta 0:00:00
+#8 5.909 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 5.912 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 5.916 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 5.921 Downloading starlette-0.37.2-py3-none-any.whl (71 kB)
+#8 5.925 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 5.929 Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+#8 5.932 Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+#8 5.936 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#8 5.940 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#8 5.945 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#8 5.970    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 282.9 MB/s eta 0:00:00
+#8 5.975 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#8 5.979 Downloading humanfriendly-10.1-py2.py3-none-any.whl (86 kB)
+#8 5.985 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#8 5.991    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 363.9 MB/s eta 0:00:00
+#8 5.995 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#8 6.225 Installing collected packages: mpmath, flatbuffers, typing-extensions, sympy, protobuf, packaging, numpy, idna, humanfriendly, h11, click, annotated-types, uvicorn, pydantic-core, coloredlogs, anyio, starlette, pydantic, onnxruntime, fastapi
+#8 22.41 Successfully installed annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 coloredlogs-15.0.1 fastapi-0.110.3 flatbuffers-25.12.19 h11-0.16.0 humanfriendly-10.1 idna-3.21 mpmath-1.3.0 numpy-1.26.4 onnxruntime-1.18.1 packaging-26.4 protobuf-7.36.2 pydantic-2.7.4 pydantic-core-2.18.4 starlette-0.37.2 sympy-1.14.0 typing-extensions-4.16.0 uvicorn-0.29.0
+#8 22.42 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 22.49 
+#8 22.49 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 22.49 [notice] To update, run: pip install --upgrade pip
+#8 DONE 23.5s
+
+#9 [5/6] COPY app.py model.onnx ./
+#9 DONE 0.1s
+
+#10 [6/6] RUN useradd --create-home appuser
+#10 DONE 0.3s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 10.3s done
+#11 exporting manifest sha256:72a174a19644090d8a840cefbda57e1436bbf194208827edd59c289d630a3238 0.0s done
+#11 exporting config sha256:e0c61e80e22a47d2e75ec7bcf0f127b99e047b93de06b4b982ba92e934b77d9e 0.0s done
+#11 exporting attestation manifest sha256:093b74b703201a8c1eba1825555a7759abe674ceded7a0b19132b39d90c369b0 0.0s done
+#11 exporting manifest list sha256:baf9d260c4417811fd07f1a2125056c6fbc7b8204e7d7bc745f61cbf8fc8cf97 done
+#11 naming to docker.io/library/fmnist-api:1.0 done
+#11 unpacking to docker.io/library/fmnist-api:1.0
+#11 unpacking to docker.io/library/fmnist-api:1.0 4.6s done
+#11 DONE 15.0s
+
+===== BUILT IMAGE =====
+IMAGE            ID             DISK USAGE   CONTENT SIZE   EXTRA
+fmnist-api:1.0   baf9d260c441        445MB          102MB        
+
+===== START CONTAINER =====
+16a68704419e202971812d6228a972254d23739c8e16a5fa3685f6baead285ca
+
+===== WAIT FOR HEALTH =====
+curl: (22) The requested URL returned error: 502
+{"status":"ok","input":"input"}
+
+===== CONTAINER STATUS =====
+CONTAINER ID   IMAGE            COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+16a68704419e   fmnist-api:1.0   "uvicorn app:app --h…"   2 seconds ago   Up 2 seconds   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   fmnist-api
+
+===== CONTAINER LOGS =====
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:40156 - "GET /health HTTP/1.1" 200 OK
