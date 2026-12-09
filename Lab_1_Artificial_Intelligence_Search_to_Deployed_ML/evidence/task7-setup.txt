@@ -1,0 +1,14 @@
+===== TASK 7.1: RESPONSIBLE AI SCRIPT SETUP =====
+2026-12-09T06:30:53+00:00
+
+===== SCRIPT FILE =====
+-rw-rw-r-- 1 ubuntu ubuntu 6.1K Dec  9 06:20 src/responsible_ai.py
+
+===== MODEL AND REPORT OUTPUTS =====
+-rw-rw-r-- 1 ubuntu ubuntu 5.4K Dec  9 06:20 models/loan_model_fair.joblib
+-rw-rw-r-- 1 ubuntu ubuntu  429 Dec  9 06:20 models/model_meta.json
+-rw-rw-r-- 1 ubuntu ubuntu 1.6K Dec  9 06:20 reports/fairness.json
+-rw-rw-r-- 1 ubuntu ubuntu 1.4K Dec  9 06:20 reports/model_card.md
+
+===== PYTHON SYNTAX CHECK =====
+Syntax check: PASS

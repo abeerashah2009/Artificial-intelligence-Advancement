@@ -1,0 +1,26 @@
+===== TASK 6.2: UNSCALED DATA CHECK =====
+Feature standard deviations:
+monthly_spend       126.17
+visits_per_month      2.86
+avg_basket           70.18
+tenure_months        21.20
+
+Feature variances (distance contribution scale):
+monthly_spend       15918.73
+visits_per_month        8.18
+avg_basket           4925.77
+tenure_months         449.62
+
+Unscaled results:
+ k      inertia   silhouette
+ 2    7860939.7       0.6418
+ 3    4644002.6       0.6577
+ 4    2834410.5       0.6819
+ 5    2125161.3       0.6578
+ 6    1628533.4       0.6590
+ 7    1352238.6       0.4899
+ 8    1094880.4       0.4828
+
+Best k without scaling: 4
+Unscaled ARI: 0.6233
+Scaled ARI from Task 6.1: 0.993

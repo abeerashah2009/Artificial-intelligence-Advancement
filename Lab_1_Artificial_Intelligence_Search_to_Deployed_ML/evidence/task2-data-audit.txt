@@ -1,0 +1,29 @@
+===== TASK 2.2: LOAN DATA AUDIT =====
+Raw shape: (5040, 10)
+Duplicate rows: 40
+Shape after de-duplication: (5000, 10)
+
+Missing values (after de-duplication):
+                count  pct
+income            200  4.0
+credit_score      150  3.0
+years_employed    100  2.0
+
+Overall default rate: 0.398
+
+Default rate by gender:
+gender
+F    0.431
+M    0.366
+Name: default, dtype: float64
+
+Correlation of numeric features with the target:
+credit_score     -0.288
+years_employed   -0.114
+age              -0.041
+income            0.009
+existing_debt     0.183
+loan_amount       0.199
+Name: default, dtype: float64
+
+wrote data/loans_clean.csv

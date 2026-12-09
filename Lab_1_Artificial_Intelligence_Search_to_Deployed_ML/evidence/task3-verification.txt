@@ -1,0 +1,7 @@
+===== SAVE VERIFICATION EVIDENCE =====
+0.7415
+0.5
+Task 3 OK
+-rw-rw-r-- 1 ubuntu ubuntu 4.9K Dec  9 06:05 models/baseline_logreg.joblib
+-rw-rw-r-- 1 ubuntu ubuntu  247 Dec  9 06:05 reports/baseline_metrics.json
+-rw-rw-r-- 1 ubuntu ubuntu 1.1K Dec  9 06:06 reports/task3-interpretation.txt

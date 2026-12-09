@@ -1,0 +1,10 @@
+===== TASK 5.2: MISCLASSIFIED TICKETS =====
+Total misclassified: 31
+Showing up to 6 errors:
+
+true=account   pred=shipping  | Hi team, my account was locked after failed logins. Also, the box arrived damaged. I tried again this morning. Can you fix this today?
+true=technical pred=account   | Dear support, the API returns a timeout. Also, I forgot my password and cannot reset it. Thanks.
+true=account   pred=shipping  | Urgent: how do I enable two factor authentication. Also, the box arrived damaged. Can you fix this today?
+true=shipping  pred=account   | my parcel has not arrived yet. Also, I forgot my password and cannot reset it. I tried again this morning. Thanks.
+true=account   pred=shipping  | Dear support, the tracking number does not work. I have been a customer for years. Thanks.
+true=account   pred=technical | Hi team, my account was locked after failed logins. Also, the app crashes when I open it. I tried again this morning. Thanks.

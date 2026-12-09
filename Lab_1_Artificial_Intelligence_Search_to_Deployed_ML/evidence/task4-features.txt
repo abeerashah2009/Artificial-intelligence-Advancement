@@ -1,0 +1,7 @@
+===== TASK 4.1: FEATURE MODULE CREATED =====
+13 src/features.py
+   debt_to_income  loan_to_income
+0             0.5             0.2
+1             NaN             NaN
+2             NaN             NaN
+add_features OK

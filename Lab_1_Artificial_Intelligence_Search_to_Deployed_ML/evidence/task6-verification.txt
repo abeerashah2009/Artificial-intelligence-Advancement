@@ -1,0 +1,11 @@
+===== TASK 6 FINAL VERIFICATION =====
+Best k: 4
+Scaled ARI: 0.9933
+Cluster sizes:
+cluster
+0    300
+1    299
+2    299
+3    302
+
+Task 6 OK

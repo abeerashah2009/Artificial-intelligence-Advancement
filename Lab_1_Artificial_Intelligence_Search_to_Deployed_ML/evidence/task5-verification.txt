@@ -1,0 +1,12 @@
+===== TASK 5 VERIFICATION =====
+CV macro-F1: {'naive_bayes': 0.9187, 'logreg': 0.932}
+Selected model: logreg
+Test accuracy: 0.9225
+Test macro-F1: 0.9226
+New ticket predictions:
+billing | expected: billing
+technical | expected: technical
+account | expected: account
+shipping | expected: shipping
+
+Task 5 OK

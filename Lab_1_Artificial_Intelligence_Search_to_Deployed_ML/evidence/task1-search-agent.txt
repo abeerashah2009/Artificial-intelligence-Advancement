@@ -1,0 +1,35 @@
+===== TASK 1.2: INITIAL SEARCH AGENT RUN =====
+python: can't open file '/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/search_agent.py': [Errno 2] No such file or directory
+Initial run exit code: 2
+BFS             path cost:  30  nodes expanded:  176
+UCS (h=0)       path cost:  30  nodes expanded:  176
+Traceback (most recent call last):
+  File "/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/search_agent.py", line 107, in <module>
+    path, cost, expanded = fn()
+                           ^^^^
+  File "/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/search_agent.py", line 103, in <lambda>
+    'astar': ('A* (Manhattan)', lambda: astar(grid, START, GOAL, manhattan)),
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/search_agent.py", line 65, in astar
+    h0 = h(start, goal)
+         ^^^^^^^^^^^^^^
+  File "/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/search_agent.py", line 60, in manhattan
+    raise NotImplementedError('implement the Manhattan heuristic')
+NotImplementedError: implement the Manhattan heuristic
+===== TASK 1.4: BFS UCS A* RESULTS =====
+BFS             path cost:  30  nodes expanded:  176
+UCS (h=0)       path cost:  30  nodes expanded:  176
+A* (Manhattan)  path cost:  30  nodes expanded:   31
+
+S...................
+*...................
+*.################..
+*.################..
+*...................
+*...................
+*.################..
+*.################..
+*...................
+*...................
+*...................
+*******************G

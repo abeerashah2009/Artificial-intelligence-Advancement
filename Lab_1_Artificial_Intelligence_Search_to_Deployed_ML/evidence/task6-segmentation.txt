@@ -1,0 +1,30 @@
+===== TASK 6.1: K-MEANS SEGMENTATION =====
+ k    inertia silhouette
+ 2     2657.9     0.4754
+ 3      962.9     0.6380
+ 4      517.7     0.6681
+ 5      387.4     0.6115
+ 6      328.9     0.5345
+ 7      297.1     0.5087
+ 8      270.1     0.4281
+
+Best k by silhouette: 4
+
+Cluster profiles (original units):
+         monthly_spend  visits_per_month  avg_basket  tenure_months  size
+cluster
+0                266.0               1.5       180.2           31.0   300
+1                 70.1               5.9        11.9           23.9   299
+2                284.0               8.0        35.6           59.8   299
+3                 39.2               2.0        19.9            3.1   302
+
+Adjusted Rand Index vs hidden true segments: 0.993
+cluster                    0    1    2    3
+true_segment
+bargain_hunters            0  298    0    2
+loyal_families             0    1  299    0
+new_browsers               0    0    0  300
+occasional_big_spenders  300    0    0    0
+
+PCA explained variance ratio (2 components): [0.537 0.406] total = 0.943
+wrote reports/segments.json

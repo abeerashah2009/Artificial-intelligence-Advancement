@@ -1,0 +1,16 @@
+===== TASK 4.2: OVERFITTING EXPERIMENT =====
+ depth  train_auc  val_auc    gap
+     1      0.647    0.631  0.016
+     2      0.716    0.698  0.017
+     3      0.749    0.729  0.021
+     4      0.772    0.739  0.033
+     6      0.822    0.712  0.110
+     8      0.884    0.685  0.199
+    12      0.982    0.623  0.358
+  None      1.000    0.602  0.398
+
+Best depth by validation AUC: 4
+===== VERIFY OVERFIT REPORT =====
+Unrestricted tree: {'depth': None, 'train_auc': 1.0, 'val_auc': 0.6016, 'gap': 0.3984}
+Best validation depth: 4
+Task 4.2 OK

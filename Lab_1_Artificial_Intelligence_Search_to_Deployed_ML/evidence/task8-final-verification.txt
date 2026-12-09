@@ -1,0 +1,10 @@
+Task 8.7-8.8: Port conflict and final API verification
+2026-12-09T06:28:40+00:00
+LISTEN 0      4096         0.0.0.0:8000      0.0.0.0:*    users:(("docker-proxy",pid=76534,fd=8))
+LISTEN 0      4096            [::]:8000         [::]:*    users:(("docker-proxy",pid=76540,fd=8))
+HTTP 200
+Health: healthy
+10001
+INFO:     172.17.0.1:35202 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35210 - "POST /predict/batch HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35218 - "POST /predict HTTP/1.1" 422 Unprocessable Entity

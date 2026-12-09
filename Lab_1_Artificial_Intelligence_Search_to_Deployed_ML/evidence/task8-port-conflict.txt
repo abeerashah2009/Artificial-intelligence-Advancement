@@ -1,0 +1,4 @@
+67e16ddaf6ebd9d10730c2c4686e6314dbaa8729317755ae6db8bf78c6f10045
+docker: Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint loan-api-2 (3c2986c29c22e64b947146c95ac28f017f493585d3a34731a047f454753d40f8): Bind for :::8000 failed: port is already allocated
+
+Run 'docker run --help' for more information

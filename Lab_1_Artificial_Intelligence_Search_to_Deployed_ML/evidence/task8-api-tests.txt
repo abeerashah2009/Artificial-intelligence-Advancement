@@ -1,0 +1,47 @@
+Task 8.6: API request and validation tests
+2026-12-09T06:27:19+00:00
+===== HEALTH =====
+{
+  "status": "ok",
+  "model": "loan-default-risk",
+  "model_version": "1.0.0",
+  "estimator": "LogisticRegression",
+  "sklearn_version": "1.3.2"
+}
+===== LOW RISK =====
+{
+  "default_probability": 0.0045,
+  "threshold": 0.16,
+  "decision": "approve",
+  "model_version": "1.0.0"
+}
+===== HIGH RISK =====
+{
+  "default_probability": 0.9538,
+  "threshold": 0.16,
+  "decision": "refer",
+  "model_version": "1.0.0"
+}
+===== BATCH =====
+{
+  "results": [
+    {
+      "default_probability": 0.0045,
+      "threshold": 0.16,
+      "decision": "approve",
+      "model_version": "1.0.0"
+    },
+    {
+      "default_probability": 0.9538,
+      "threshold": 0.16,
+      "decision": "refer",
+      "model_version": "1.0.0"
+    }
+  ]
+}
+===== INVALID INPUT HTTP STATUS =====
+HTTP 422
+===== OPENAPI PATHS =====
+/health
+/predict
+/predict/batch

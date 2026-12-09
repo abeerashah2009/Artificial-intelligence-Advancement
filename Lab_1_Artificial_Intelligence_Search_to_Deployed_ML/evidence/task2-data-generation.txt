@@ -1,0 +1,5 @@
+===== TASK 2.1: GENERATE SYNTHETIC DATASETS =====
+python: can't open file '/home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/src/generate_data.py': [Errno 2] No such file or directory
+wrote loans.csv      rows=5040
+wrote tickets.csv    rows=2000
+wrote customers.csv  rows=1200

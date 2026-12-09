@@ -1,0 +1,3 @@
+===== S.4 COMMON MODULE VERIFICATION =====
+common OK, root = /home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML
+Helper functions imported successfully

@@ -1,0 +1,3 @@
+===== TASK 7.2: GROUP METRICS UNIT TEST =====
+{'A': {'n': 2, 'approval_rate': 0.5, 'tpr': 1.0, 'fpr': 0.0}, 'B': {'n': 2, 'approval_rate': 0.5, 'tpr': 0.0, 'fpr': 1.0}}
+group_metrics OK

@@ -1,0 +1,23 @@
+Observed default rate in TEST labels by gender: {'F': 0.434, 'M': 0.358}
+
+=== original model (uses gender) ===  AUC=0.7614  cost=557.0  threshold=0.13
+  F: n=525  approval=0.107 TPR=0.952 FPR=0.848
+  M: n=475  approval=0.179 TPR=0.971 FPR=0.738
+  disparate impact=0.596  TPR gap=0.019
+
+=== candidate model (gender excluded) ===  AUC=0.7597  cost=552.0  threshold=0.16
+  F: n=525  approval=0.202 TPR=0.917 FPR=0.707
+  M: n=475  approval=0.185 TPR=0.971 FPR=0.728
+  disparate impact=0.918  TPR gap=0.054
+
+Permutation importance (drop in ROC AUC when a feature is shuffled):
+  loan_amount      0.1145 +/- 0.0107
+  credit_score     0.1014 +/- 0.0085
+  income           0.1002 +/- 0.0104
+  existing_debt    0.0782 +/- 0.0099
+  years_employed   0.0116 +/- 0.0030
+  region           0.0031 +/- 0.0019
+  age              0.0023 +/- 0.0019
+
+wrote models/loan_model_fair.joblib, models/model_meta.json,
+      reports/fairness.json, reports/model_card.md

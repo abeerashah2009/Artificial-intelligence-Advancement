@@ -1,0 +1,44 @@
+TASK 7: RESPONSIBLE AI DISCUSSION
+
+1. Fairness versus predictive performance
+The original model had a disparate impact (DI) of 0.596.
+After excluding gender, the candidate model's DI increased to 0.918,
+an improvement of 0.322.
+
+The candidate AUC decreased slightly from 0.7614 to 0.7597,
+a difference of 0.0017. Business cost improved from 557 to 552.
+Therefore, on this synthetic test set, excluding gender improved
+approval-rate parity without sacrificing much predictive performance.
+
+However, the equal opportunity TPR gap increased from 0.019 to 0.054.
+Fairness is multi-dimensional: better approval-rate parity does not
+automatically mean equal opportunity.
+
+2. Proxy variables and additional checks
+Removing gender does not guarantee fairness in real-world data.
+Features such as postcode, occupation, name-derived information or
+other correlated attributes may act as proxies.
+
+Additional checks should include:
+- Test how accurately the remaining features can predict gender.
+- Examine correlations and associations between sensitive attributes
+  and the remaining features.
+- Compare approval rates, TPR and FPR across groups and intersectional
+  groups, such as gender combined with age bands or regions.
+- Perform counterfactual and proxy-feature audits.
+- Review features with domain experts and remove unjustified proxies.
+
+3. Correlated features and permutation importance
+Permutation importance measures how much model performance changes
+when one feature is shuffled. It measures model dependence, not causation.
+
+When features such as loan_amount and income are correlated, they may
+contain overlapping information. Shuffling one feature may have limited
+impact because the other correlated feature still provides similar
+information. Their importance can therefore be split or understated.
+
+Conclusion:
+The gender-excluded candidate improved the approval-rate DI on this
+synthetic dataset. It still requires further fairness testing,
+validation on representative real-world data, human oversight and
+ongoing monitoring before any deployment.

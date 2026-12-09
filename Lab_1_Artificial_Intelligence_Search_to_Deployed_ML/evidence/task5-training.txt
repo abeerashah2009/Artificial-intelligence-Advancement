@@ -1,0 +1,43 @@
+===== TASK 5.1: TRAIN TICKET CLASSIFIER =====
+category
+billing      503
+account      501
+technical    500
+shipping     496
+
+Example ticket: Dear support, my credit card was billed after I cancelled. I have been a customer for years. -> billing
+
+CV macro-F1 naive_bayes  0.9187
+CV macro-F1 logreg       0.9320
+
+Selected: logreg   vocabulary size: 399
+              precision    recall  f1-score   support
+
+     account      0.912     0.930     0.921       100
+     billing      0.957     0.891     0.923       101
+    shipping      0.880     0.960     0.918        99
+   technical      0.948     0.910     0.929       100
+
+    accuracy                          0.922       400
+   macro avg      0.924     0.923     0.923       400
+weighted avg      0.924     0.922     0.923       400
+
+Confusion matrix (rows=true, cols=pred): ['account', 'billing', 'shipping', 'technical']
+[[93  2  4  1]
+ [ 0 90  7  4]
+ [ 3  1 95  0]
+ [ 6  1  2 91]]
+
+Most predictive terms per class:
+  account    account, password reset, reset, password, forgot, forgot password
+  billing    invoice wrong, invoice, hello did, wrong, subscription, twice
+  shipping   arrived, showed, courier, courier showed, parcel arrived, parcel
+  technical  slow, website slow, website, slow today, app, crashes open
+
+New tickets:
+  [billing  ] (expected billing  ) I was billed twice this month and want a refund
+  [technical] (expected technical) The mobile app keeps crashing after the latest update
+  [account  ] (expected account  ) I cannot log in because my password reset email never came
+  [shipping ] (expected shipping ) Where is my package? Tracking shows nothing for a week
+
+wrote models/ticket_clf.joblib and reports/ticket_metrics.json

@@ -1,0 +1,21 @@
+Task 3.2: Baseline Model Interpretation
+
+1. Why is accuracy a poor headline metric?
+Accuracy hides the model's failure to identify the minority class.
+The dummy model achieves 60.2% accuracy but catches zero defaulters.
+In lending risk assessment, missing actual defaulters can be costly.
+Recall, precision, F1 and ROC AUC provide more useful information.
+
+2. Which metrics should be reported to a risk committee?
+I would report ROC AUC, recall, precision and F1 together.
+ROC AUC measures how well the model separates the two classes
+across thresholds. Recall shows how many actual defaulters are caught.
+Precision shows how many predicted defaulters are actually defaulters.
+The committee should also review the confusion matrix and business
+costs before selecting an operating threshold.
+
+3. Hypothesis for Task 4:
+The ratio of existing debt and loan amount to income may describe
+repayment risk better than raw values alone. I hypothesize that
+engineered debt-to-income and loan-to-income features, combined
+with suitable model tuning, will improve predictive performance.

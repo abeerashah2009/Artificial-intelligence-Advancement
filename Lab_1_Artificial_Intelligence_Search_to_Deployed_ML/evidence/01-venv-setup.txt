@@ -1,0 +1,5 @@
+===== S.2 VIRTUAL ENVIRONMENT =====
+===== PYTHON VERSION =====
+Python 3.12.3
+===== PIP VERSION =====
+pip 24.0 from /home/ubuntu/Artificial-intelligence-Advancement/Lab_1_Artificial_Intelligence_Search_to_Deployed_ML/.venv/lib/python3.12/site-packages/pip (python 3.12)
