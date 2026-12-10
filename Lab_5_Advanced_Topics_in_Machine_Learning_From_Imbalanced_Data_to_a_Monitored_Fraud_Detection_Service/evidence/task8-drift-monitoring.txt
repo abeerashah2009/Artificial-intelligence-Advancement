@@ -1,0 +1,47 @@
+TASK 8: DRIFT MONITORING AND THE RETRAIN DECISION
+
+CONTROL BATCH
+Rows: 5000
+Fraud rate: 0.0300
+Amount PSI: 0.003
+Hour PSI: 0.003
+Account age PSI: 0.003
+Transaction count PSI: 0.001
+Distance PSI: 0.002
+Average amount PSI: 0.001
+Merchant category PSI: 0.002
+Channel PSI: 0.000
+PR-AUC: 0.1805
+Reference PR-AUC: 0.2316
+PR-AUC drop: 0.0511
+Recall: 0.720
+Precision: 0.075
+Decision: OK
+
+DRIFT BATCH
+Rows: 5000
+Fraud rate: 0.0448
+Amount PSI: 0.390
+Hour PSI: 0.002
+Account age PSI: 0.001
+Transaction count PSI: 0.267
+Distance PSI: 0.002
+Average amount PSI: 0.002
+Merchant category PSI: 0.001
+Channel PSI: 0.344
+PR-AUC: 0.1531
+Reference PR-AUC: 0.2316
+PR-AUC drop: 0.0785
+Recall: 0.821
+Precision: 0.077
+Decision: RETRAIN
+
+DRIFT ALERTS
+PSI(amount) = 0.390 >= 0.25
+PSI(txn_count_24h) = 0.267 >= 0.25
+PSI(channel) = 0.344 >= 0.25
+
+RESULT
+Control batch returned OK.
+Drift batch returned RETRAIN.
+Reports saved as reports/drift_control.json and reports/drift_drift.json.

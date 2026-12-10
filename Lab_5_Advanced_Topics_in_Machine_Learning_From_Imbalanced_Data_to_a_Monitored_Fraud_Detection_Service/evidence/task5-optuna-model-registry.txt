@@ -1,0 +1,60 @@
+TASK 5: Bayesian Hyperparameter Optimisation and Model Registry
+Date: 2026-12-10
+
+1. OPTUNA STUDY
+Study name: xgb-fraud
+Storage: SQLite ($LAB/optuna.db)
+Sampler: TPE
+Pruner: MedianPruner
+Requested trials: 30
+Total trials: 30
+Completed trials: 20
+Pruned trials: 10
+Best CV PR-AUC: 0.1700321837
+
+2. BEST HYPERPARAMETERS
+n_estimators: 500
+max_depth: 2
+learning_rate: 0.0261593678
+subsample: 0.6010004902
+colsample_bytree: 0.5179576183
+min_child_weight: 18
+reg_lambda: 5.3521519171
+scale_pos_weight: 10.4465187641
+
+3. PARAMETER IMPORTANCE
+learning_rate: 0.313
+max_depth: 0.301
+min_child_weight: 0.139
+colsample_bytree: 0.112
+scale_pos_weight: 0.054
+subsample: 0.050
+n_estimators: 0.028
+reg_lambda: 0.003
+
+4. COST-OPTIMAL THRESHOLD AND TEST RESULTS
+OOF decision threshold: 0.23
+Test PR-AUC: 0.231612
+Test ROC-AUC: 0.8425
+Test precision: 0.087
+Test recall: 0.778
+Test cost at threshold 0.50: 23145
+Test cost at threshold 0.23: 15795
+
+5. MLFLOW MODEL REGISTRY
+Registered model: fraud-detector
+Registered version: 1
+Alias: champion
+Run ID: 987fd1f10b0e460ea9cc3e496737c575
+MLflow tuning metrics and champion alias verified successfully.
+
+6. VALIDATION
+Python script syntax: passed
+Optuna study inspection: passed
+MLflow registered model alias: passed
+MLflow tuning metrics: verified
+Model registration: successful
+
+NOTE
+MLflow emitted an integer-column schema warning during model logging.
+The model registered successfully; inference schema compatibility should be checked during serving.

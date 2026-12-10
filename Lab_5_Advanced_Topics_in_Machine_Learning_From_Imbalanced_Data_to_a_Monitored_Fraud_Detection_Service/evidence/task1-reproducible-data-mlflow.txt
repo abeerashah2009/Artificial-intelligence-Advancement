@@ -1,0 +1,39 @@
+TASK 1 - REPRODUCIBLE DATA AND MLFLOW
+Thu Dec 10 06:54:31 UTC 2026
+
+===== PYTHON MODULE CHECK =====
+PASS
+
+===== DETERMINISM CHECK =====
+PASS: same seed produces identical data
+
+===== MLFLOW HEALTH =====
+OK
+
+===== CSV LINE COUNTS =====
+  24001 data/train.csv
+   6001 data/test.csv
+  30002 total
+
+===== DATA PROFILE =====
+{
+  "rows": 30000,
+  "columns": 10,
+  "fraud_rate": 0.030833333333333334,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "fraud_train_rate": 0.030833333333333334,
+  "fraud_test_rate": 0.030833333333333334,
+  "missing_values": {
+    "merchant_category": 598,
+    "distance_from_home_km": 927
+  },
+  "seed": 42
+}
+===== MLFLOW METRICS =====
+fraud_rate=0.030833333333333334
+train_rows=24000.0
+test_rows=6000.0
+
+===== SQLITE DATABASE =====
+-rw-r--r-- 1 ubuntu docker 220K Dec 10 06:53 mlflow.db

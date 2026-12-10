@@ -1,0 +1,20 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local experiment databases and artifacts
+mlflow.db
+mlflow.db-*
+optuna.db
+mlartifacts/
+mlruns/
+
+# Generated datasets
+data/*.csv
+
+# Logs and temporary files
+*.log
+*.out
+.tmp/

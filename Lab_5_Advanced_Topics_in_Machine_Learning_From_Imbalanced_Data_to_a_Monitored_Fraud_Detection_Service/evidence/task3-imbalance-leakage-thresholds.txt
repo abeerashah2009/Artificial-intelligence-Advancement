@@ -1,0 +1,62 @@
+TASK 3: Imbalanced Learning, Leakage and Cost-Sensitive Thresholds
+Date: 2026-12-10
+
+1. IMPLEMENTATION
+- Created src/imbalance.py
+- Created src/costs.py
+- Created src/threshold.py
+- Python syntax check passed for threshold.py.
+- Imbalance script executed successfully.
+
+2. FIVE-FOLD CROSS-VALIDATION RESULTS
+
+Strategy          PR-AUC    ROC-AUC   Precision   Recall
+lr_plain          0.1415    0.7899     0.2067    0.0068
+lr_balanced       0.1394    0.7922     0.0808    0.7243
+lr_smote          0.1397    0.7911     0.0815    0.7216
+lr_smote_LEAKY    0.7944    0.8100     0.7440    0.7504
+
+Note: lr_smote_LEAKY oversamples before cross-validation.
+Its inflated PR-AUC is a leakage demonstration, not a valid
+estimate of generalization performance.
+
+3. BUSINESS COST FUNCTION TESTS
+
+Test data:
+y_true = [1, 0, 1, 0]
+y_prob = [0.9, 0.6, 0.2, 0.1]
+COST_FN = 200
+COST_FP = 5
+
+Cost at threshold 0.50: 205.0
+Best threshold: 0.11
+Best cost: 5.0
+Cost function tests: PASSED
+
+4. OUT-OF-FOLD THRESHOLD OPTIMIZATION
+
+Training rows evaluated: 24000
+Cost at threshold 0.50: 71310
+Best threshold: 0.49
+Cost at best threshold: 70535
+Cost saving: 1.1%
+Theoretical Bayes threshold for calibrated probabilities: 0.024
+
+5. MLFLOW VERIFICATION
+
+Experiment: fraud-detection
+
+Imbalance runs:
+lr_smote_LEAKY  PR-AUC=0.7944472077450331
+lr_smote        PR-AUC=0.13966176494719904
+lr_balanced     PR-AUC=0.13941871668146516
+lr_plain        PR-AUC=0.1415157089834655
+
+Threshold run:
+lr_balanced_cost_threshold
+oof_cost_at_0_5=71310.0
+oof_best_cost=70535.0
+best_threshold=0.49
+
+All four imbalance runs and the threshold run were
+confirmed in MLflow. Logged values match terminal results.

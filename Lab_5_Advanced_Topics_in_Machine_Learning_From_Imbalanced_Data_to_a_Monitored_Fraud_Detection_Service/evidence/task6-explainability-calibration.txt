@@ -1,0 +1,83 @@
+TASK 6: Explainability and Probability Calibration
+Date: 2026-12-10
+
+1. CONTRIBUTION AGGREGATION
+File: src/explain_utils.py
+Raw feature mapping: passed
+One-hot contribution aggregation: passed
+Expected test output:
+amount merchant_category
+{'amount': 1.0, 'channel': 0.4}
+
+2. GLOBAL FEATURE IMPORTANCE
+Permutation importance (PR-AUC drop):
+amount: 0.08966
+hour: 0.08841
+channel: 0.08006
+distance_from_home_km: 0.06824
+merchant_category: 0.04556
+txn_count_24h: 0.04104
+account_age_days: 0.03931
+avg_amount_30d: 0.02651
+
+Mean absolute SHAP (log-odds):
+channel: 0.45111
+hour: 0.44672
+amount: 0.37482
+distance_from_home_km: 0.35312
+account_age_days: 0.34024
+merchant_category: 0.27626
+txn_count_24h: 0.26690
+avg_amount_30d: 0.20030
+
+3. SHAP ADDITIVITY
+Exact XGBoost TreeSHAP used pred_contribs=True.
+Additivity check: True
+Sum of contributions equals model output margin within tolerance.
+
+4. LOCAL EXPLANATION
+Highest-risk test transaction: row 5651
+Predicted fraud probability: 0.924
+Transaction details:
+amount: 235.33
+hour: 3
+account_age_days: 87
+txn_count_24h: 5
+distance_from_home_km: 6.41
+avg_amount_30d: 67.39
+merchant_category: online_gaming
+channel: web
+
+Bias (expected log-odds): -1.057
+Top contributions:
+num__amount: +1.284
+num__hour: +0.696
+cat__merchant_category_online_gaming: +0.661
+num__account_age_days: +0.596
+cat__channel_web: +0.587
+num__txn_count_24h: +0.370
+
+5. PROBABILITY CALIBRATION
+Method: Isotonic calibration, 3-fold CV
+Observed fraud rate: 0.03083
+Mean raw probability: 0.18883
+Mean calibrated probability: 0.03053
+Brier raw: 0.063075
+Brier calibrated: 0.026639
+PR-AUC raw: 0.2316
+PR-AUC calibrated: 0.2277
+
+6. MLFLOW
+Run name: champion_explain_calibration
+Run ID: 58fc498d982746d6a2e67506fda917f5
+Task tag: explain
+Brier raw and calibrated metrics logged.
+SHAP additivity metric logged: 1.0
+JSON report artifact logged successfully.
+
+7. VALIDATION
+Python syntax check: passed
+Contribution aggregation test: passed
+SHAP additivity check: passed
+Explanation report JSON: verified
+MLflow explain run: verified

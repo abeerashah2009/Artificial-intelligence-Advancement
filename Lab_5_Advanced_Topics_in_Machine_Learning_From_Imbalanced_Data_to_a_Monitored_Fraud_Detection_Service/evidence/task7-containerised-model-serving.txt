@@ -1,0 +1,52 @@
+TASK 7 — CONTAINERISED MODEL SERVING
+=====================================
+
+Model export:
+- Model: fraud-detector
+- Registry version: 1
+- Run ID: 987fd1f10b0e460ea9cc3e496737c575
+- Decision threshold: 0.23
+- Test PR-AUC: 0.23161202325020996
+- Export files: models/fraud_model.joblib, models/model_meta.json
+
+API:
+- Framework: FastAPI
+- Endpoint: POST /predict
+- Health endpoint: GET /health
+- Metadata endpoint: GET /metadata
+- Strict input validation: enabled
+- Optional missing fields: accepted
+- Non-finite distance value: rejected with HTTP 422
+
+Docker:
+- Image: fraud-api:1.0
+- Container: fraud-api
+- Port: 127.0.0.1:8000
+- Memory limit: 1 GB
+- Runtime status: Up (healthy)
+
+Health response:
+{"status":"ok","model_name":"fraud-detector","model_version":"1"}
+
+Metadata:
+- Model version: 1
+- Active threshold: 0.23
+- Test PR-AUC: 0.23161202325020996
+
+Sample prediction:
+- Transaction 1 probability: 0.042082346975803375
+- Transaction 1 decision: false
+- Transaction 2 probability: 0.9928461909294128
+- Transaction 2 decision: true
+
+Validation tests:
+- Invalid hour: HTTP 422
+- NaN distance_from_home_km: HTTP 422
+- Missing optional fields: accepted
+
+Training/serving parity:
+- Test rows compared: 20
+- Maximum absolute difference: 0.00e+00
+- Result: MATCH
+
+Final result: PASS

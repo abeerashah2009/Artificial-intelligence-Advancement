@@ -1,0 +1,55 @@
+TASK 4: Ensemble Methods - Bagging, Boosting and Stacking
+Date: 2026-12-10
+
+1. IMPLEMENTATION
+- Created src/ensembles.py
+- Python syntax check passed.
+- Five models trained using 3-fold stratified CV.
+- Held-out test set used for final evaluation.
+- All five models completed successfully.
+
+2. MODEL RESULTS
+
+Model                    CV PR-AUC    CV STD    Test PR-AUC   Test ROC-AUC
+stacking_lr_rf_xgb       0.1625       0.0355    0.1982        0.8340
+random_forest            0.1397       0.0230    0.1517        0.8137
+logreg_balanced          0.1373       0.0253    0.1872        0.8287
+hist_gradient_boosting   0.1355       0.0249    0.1763        0.8211
+xgboost                  0.1342       0.0261    0.1862        0.8136
+
+3. ANALYSIS
+
+Q1. Is the gap between boosting and stacking larger than CV standard deviation?
+No. Stacking's CV PR-AUC is 0.1625, while the best boosting model,
+Hist Gradient Boosting, is 0.1355. The gap is 0.0270, smaller
+than stacking's CV standard deviation of 0.0355. The improvement
+is not clearly larger than the observed variation.
+
+Q2. Why can Random Forest trail boosting?
+Random Forest uses bagging to reduce variance, but may retain
+higher bias. Boosting trains trees sequentially to correct earlier
+errors and can reduce bias. In this experiment, Random Forest
+outperformed both boosting models on CV PR-AUC.
+
+Q3. Why is ROC-AUC less sensitive to class imbalance?
+ROC-AUC measures positive ranking against negative ranking using
+true-positive and false-positive rates. PR-AUC focuses on precision
+and recall for the minority positive class, so it is more sensitive
+to low positive-class prevalence.
+
+4. MLFLOW VERIFICATION
+Experiment: fraud-detection
+Task tag: ensembles
+Verified five runs:
+- stacking_lr_rf_xgb
+- random_forest
+- logreg_balanced
+- hist_gradient_boosting
+- xgboost
+
+MLflow metrics matched the terminal results.
+
+5. CONCLUSION
+Stacking achieved the highest CV PR-AUC and test PR-AUC.
+Its improvement over the boosting models should be interpreted
+with the observed cross-validation variation in mind.

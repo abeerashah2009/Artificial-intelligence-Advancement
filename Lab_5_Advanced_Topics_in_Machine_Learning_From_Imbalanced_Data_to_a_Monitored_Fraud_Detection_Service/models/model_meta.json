@@ -1,0 +1,18 @@
+{
+  "model_name": "fraud-detector",
+  "model_version": "1",
+  "run_id": "987fd1f10b0e460ea9cc3e496737c575",
+  "threshold": 0.23,
+  "test_pr_auc": 0.23161202325020996,
+  "features": [
+    "amount",
+    "hour",
+    "account_age_days",
+    "txn_count_24h",
+    "distance_from_home_km",
+    "avg_amount_30d",
+    "merchant_category",
+    "channel"
+  ],
+  "exported_at": "2026-12-10T07:10:16.230008+00:00"
+}

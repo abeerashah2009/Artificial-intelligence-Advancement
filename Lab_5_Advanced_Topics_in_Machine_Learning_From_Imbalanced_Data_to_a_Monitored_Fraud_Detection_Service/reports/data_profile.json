@@ -1,0 +1,14 @@
+{
+  "rows": 30000,
+  "columns": 10,
+  "fraud_rate": 0.030833333333333334,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "fraud_train_rate": 0.030833333333333334,
+  "fraud_test_rate": 0.030833333333333334,
+  "missing_values": {
+    "merchant_category": 598,
+    "distance_from_home_km": 927
+  },
+  "seed": 42
+}

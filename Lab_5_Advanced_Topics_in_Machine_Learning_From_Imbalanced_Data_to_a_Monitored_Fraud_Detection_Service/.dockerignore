@@ -1,0 +1,9 @@
+.venv
+mlartifacts
+mlruns
+data
+reports
+*.db
+*.out
+__pycache__
+.git
