@@ -1,0 +1,56 @@
+TASK 4: DIAGNOSING TRAINING FAILURES
+====================================
+
+PART A: VANISHING GRADIENTS
+---------------------------
+Experiment: 10-hidden-layer neural networks, width 128.
+
+Sigmoid:
+- First-layer gradient: 1.3148846456090268e-08
+- Output-layer gradient: 0.4235742390155792
+- Gradient ratio: 3.104260185097482e-08
+
+ReLU + Kaiming:
+- First-layer gradient: 6.942408561706543
+- Output-layer gradient: 9.528524398803711
+- Gradient ratio: 0.7285922007586138
+
+ReLU + BatchNorm:
+- First-layer gradient: 7.5580549240112305
+- Output-layer gradient: 0.6021520495414734
+- Gradient ratio: 12.551738269041078
+
+Result:
+Sigmoid showed vanishing gradients. ReLU + Kaiming preserved
+gradient magnitude in this experiment.
+
+PART B: BROKEN TRAINING SCRIPT
+------------------------------
+The original broken script was executed and its training/evaluation
+failure was reproduced.
+
+Five bugs identified and fixed:
+1. Images and labels were shuffled independently.
+   Fix: Use one DataLoader with the paired TensorDataset.
+2. Softmax was applied before CrossEntropyLoss.
+   Fix: Remove the Softmax layer and use raw logits.
+3. Gradients accumulated between batches.
+   Fix: Call optimizer.zero_grad() before each forward pass.
+4. Predictions used the wrong dimension.
+   Fix: Use logits.argmax(dim=1).
+5. Evaluation used training mode and tracked gradients.
+   Fix: Use model.eval() and @torch.no_grad().
+
+FINAL VALIDATION
+----------------
+Validation accuracy: 0.8340 (83.40%)
+Required validation accuracy: >= 0.82
+Evaluation deterministic: True
+
+Automated checks:
+- Gradient-flow comparison: PASSED
+- Validation accuracy threshold: PASSED
+- Deterministic evaluation: PASSED
+- Final result: Task 4 OK
+
+STATUS: PASSED

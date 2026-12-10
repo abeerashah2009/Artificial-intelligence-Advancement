@@ -1,0 +1,100 @@
+TASK 6: A Convolutional Network with BatchNorm, Cosine LR and Error Analysis
+==========================================================================
+
+1. ARCHITECTURE VERIFICATION
+----------------------------
+Input shape:                 (2, 1, 28, 28)
+Feature output shape:        (2, 32, 7, 7)
+Logits output shape:         (2, 10)
+CNN trainable parameters:    218,682
+MLP trainable parameters:    235,146
+Architecture check:         PASSED
+
+2. TRAINING CONFIGURATION
+-------------------------
+Model: SmallCNN
+Optimizer: AdamW
+Initial learning rate: 0.002
+Weight decay: 0.0001
+Scheduler: CosineAnnealingLR
+Cosine scheduler T_max: 8
+Maximum epochs: 8
+Early stopping patience: 3
+Batch size: 128
+Random seed: 42
+Training device: CPU
+
+3. CNN TRAINING RESULTS
+-----------------------
+Epoch 1: train loss 0.5056, train acc 0.8165, val loss 0.3788, val acc 0.8566, lr 2.00e-03
+Epoch 2: train loss 0.3394, train acc 0.8779, val loss 0.2665, val acc 0.9008, lr 1.92e-03
+Epoch 3: train loss 0.2915, train acc 0.8952, val loss 0.2432, val acc 0.9106, lr 1.71e-03
+Epoch 4: train loss 0.2598, train acc 0.9059, val loss 0.2273, val acc 0.9188, lr 1.38e-03
+Epoch 5: train loss 0.2363, train acc 0.9143, val loss 0.2172, val acc 0.9238, lr 1.00e-03
+Epoch 6: train loss 0.2163, train acc 0.9223, val loss 0.2052, val acc 0.9266, lr 6.17e-04
+Epoch 7: train loss 0.1982, train acc 0.9297, val loss 0.1992, val acc 0.9292, lr 2.93e-04
+Epoch 8: train loss 0.1880, train acc 0.9325, val loss 0.1980, val acc 0.9304, lr 7.61e-05
+
+Test loss: 0.2036
+Test accuracy: 0.9268 (92.68%)
+
+4. PER-CLASS TEST ACCURACY
+--------------------------
+Shirt:        0.733
+Pullover:     0.890
+T-shirt/top:  0.892
+Coat:         0.914
+Dress:        0.933
+Ankle boot:   0.969
+Sneaker:      0.978
+Trouser:      0.984
+Sandal:       0.985
+Bag:          0.990
+
+Most confused pair:
+True class: Shirt
+Predicted class: T-shirt/top
+Confusion count: 106
+
+5. MLP VS CNN COMPARISON
+------------------------
+MLP parameters: 235,146
+MLP test accuracy: 0.8822 (88.22%)
+
+CNN parameters: 218,682
+CNN test accuracy: 0.9268 (92.68%)
+
+CNN parameter reduction: 16,464
+CNN accuracy improvement: 4.46 percentage points
+
+6. ANALYSIS
+-----------
+The CNN achieved higher test accuracy while using fewer trainable parameters
+than the MLP. Convolutions exploit local image structure and weight sharing.
+Batch normalization supports stable training, while pooling reduces spatial
+dimensions. The cosine learning-rate schedule reduced the learning rate
+throughout training.
+
+The largest remaining classification weakness was Shirt, with the most
+frequent confusion being Shirt predicted as T-shirt/top.
+
+7. GENERATED OUTPUTS
+--------------------
+src/models.py
+src/train_cnn.py
+models/cnn_best.pt
+runs/cnn_history.json
+runs/cnn_result.json
+runs/curves.png
+
+8. AUTOMATED VERIFICATION
+-------------------------
+Parameter count check: PASSED
+CNN test accuracy >= 0.89: PASSED
+CNN test accuracy greater than MLP: PASSED
+Per-class results present: PASSED
+Most-confused pair present: PASSED
+Learning curve PNG generated: PASSED
+
+Task 6 verification output: Task 6 OK
+STATUS: PASSED

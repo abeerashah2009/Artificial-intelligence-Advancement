@@ -1,0 +1,66 @@
+TASK 5: OVERFITTING AND REGULARISATION
+======================================
+
+EXPERIMENT
+----------
+Dataset: Fashion-MNIST
+Training subset: 2,000 images
+Model: MLP (235,146 trainable parameters)
+Maximum epochs: 40
+
+RESULTS
+-------
+
+No regularisation:
+- Training accuracy: 1.0000
+- Validation accuracy: 0.8290
+- Generalisation gap: 0.1710
+- Best validation loss: 0.5135 (epoch 6)
+- Final validation loss: 0.8901
+
+Dropout + AdamW:
+- Dropout: 0.5
+- Weight decay: 0.05
+- Training accuracy: 0.9625
+- Validation accuracy: 0.8380
+- Generalisation gap: 0.1245
+- Best validation loss: 0.4964 (epoch 18)
+- Final validation loss: 0.5342
+
+Early stopping:
+- Patience: 5
+- Stopped at epoch: 11
+- Best checkpoint restored from epoch 6
+- Restored validation loss: 0.5135
+- Validation accuracy: 0.8114
+
+LEARNING CURVE
+--------------
+Epoch 5:  train loss 0.393, validation loss 0.523
+Epoch 10: train loss 0.250, validation loss 0.515
+Epoch 15: train loss 0.164, validation loss 0.602
+Epoch 20: train loss 0.087, validation loss 0.633
+Epoch 25: train loss 0.081, validation loss 0.717
+Epoch 30: train loss 0.028, validation loss 0.789
+Epoch 35: train loss 0.026, validation loss 0.913
+Epoch 40: train loss 0.007, validation loss 0.890
+
+ANALYSIS
+--------
+1. Validation loss is more sensitive than accuracy because it
+   penalises confident incorrect predictions.
+2. AdamW applies decoupled weight decay, separate from adaptive
+   gradient scaling.
+3. Early stopping restores the checkpoint with the best
+   validation loss and prevents unnecessary training.
+4. Dropout and weight decay reduced the generalisation gap
+   from 0.1710 to 0.1245.
+
+AUTOMATED VERIFICATION
+----------------------
+- Regularisation gap reduction: PASSED
+- Overfitting detection: PASSED
+- Early stopping: PASSED
+- Final result: Task 5 OK
+
+STATUS: PASSED

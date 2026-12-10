@@ -1,0 +1,78 @@
+TASK 7: Sequence Modelling with an LSTM
+=======================================
+
+1. DATASET AND WINDOW CONFIGURATION
+-----------------------------------
+Signal: Two periodic seasonal components plus measurement noise
+Series length: 4000
+Window size: 48
+Total windows: 3952
+Input shape: (3952, 48, 1)
+Target shape: (3952, 1)
+
+Chronological split:
+Training windows: 2766
+Validation windows: 592
+Test windows: 594
+
+Random seed: 0
+
+2. MODEL AND TRAINING
+---------------------
+Model: LSTMForecaster
+LSTM hidden size: 32
+LSTM layers: 1
+Input features: 1
+Output features: 1
+Optimizer: Adam
+Learning rate: 0.005
+Loss: Mean Squared Error
+Batch size: 64
+Maximum epochs: 30
+Gradient clipping: clip_grad_norm_
+Maximum gradient norm: 1.0
+
+3. TRAINING RESULTS
+-------------------
+Epoch 1: train MSE 0.1662, val MSE 0.0232, max pre-clip gradient norm 0.63
+Epoch 5: train MSE 0.0218, val MSE 0.0199, max pre-clip gradient norm 0.24
+Epoch 10: train MSE 0.0215, val MSE 0.0188, max pre-clip gradient norm 0.26
+Epoch 15: train MSE 0.0203, val MSE 0.0185, max pre-clip gradient norm 0.18
+Epoch 20: train MSE 0.0187, val MSE 0.0168, max pre-clip gradient norm 0.27
+Epoch 25: train MSE 0.0155, val MSE 0.0137, max pre-clip gradient norm 0.17
+Epoch 30: train MSE 0.0149, val MSE 0.0145, max pre-clip gradient norm 0.26
+
+Best validation MSE: 0.0132
+
+4. TEST PERFORMANCE
+-------------------
+Naive last-value baseline test MSE: 0.0359
+LSTM test MSE: 0.0130
+Improvement over naive: 63.7%
+
+5. INTERPRETATION
+-----------------
+The LSTM achieved a substantially lower forecasting error than the
+naive last-value baseline. It learned temporal patterns from the
+two seasonal components and noise.
+
+The data was split chronologically to avoid future-to-past leakage.
+Gradient clipping was applied with a maximum norm of 1.0 to help
+control potentially exploding recurrent gradients.
+
+The test MSE of 0.0130 is close to the noise variance of 0.01.
+
+6. GENERATED OUTPUTS
+--------------------
+src/forecast_lstm.py
+models/lstm_best.pt
+runs/lstm_result.json
+
+7. AUTOMATED VERIFICATION
+-------------------------
+Forward output shape (4, 1): PASSED
+LSTM test MSE below 0.02: PASSED
+LSTM test MSE below 60% of naive MSE: PASSED
+Task 7 verification: PASSED
+
+STATUS: PASSED

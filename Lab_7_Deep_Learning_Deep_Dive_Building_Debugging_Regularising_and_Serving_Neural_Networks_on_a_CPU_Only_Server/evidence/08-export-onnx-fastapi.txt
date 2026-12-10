@@ -1,0 +1,77 @@
+TASK 8: EXPORT ONNX AND TORCHSCRIPT, SERVE REST API
+===================================================
+
+1. MODEL EXPORT
+---------------
+Source model: models/cnn_best.pt
+TorchScript: models/cnn_ts.pt
+ONNX: models/cnn.onnx
+ONNX opset: 17
+ONNX input: input
+Input shape: dynamic batch, 1 x 28 x 28
+
+Maximum TorchScript difference: 0.00e+00
+Maximum ONNX difference: 7.63e-06
+ONNX Runtime test accuracy: 0.9268
+
+Median latency, batch size 1:
+PyTorch: 0.813 ms
+ONNX Runtime: 0.158 ms
+
+Model sizes:
+cnn_best.pt: 885,786 bytes
+cnn_ts.pt:   915,020 bytes
+cnn.onnx:    876,835 bytes
+
+2. FASTAPI SERVICE
+------------------
+Service: FastAPI with ONNX Runtime
+Model: cnn.onnx
+Host: 127.0.0.1
+Port: 8000
+Health endpoint: GET /health
+Prediction endpoint: POST /predict
+
+Health check:
+HTTP 200
+status: ok
+model: cnn.onnx
+input: input
+
+3. SAMPLE PREDICTIONS
+---------------------
+sample_0: true Ankle boot | predicted Ankle boot | confidence 1.0
+sample_1: true Pullover   | predicted Pullover   | confidence 0.9999
+sample_2: true Trouser    | predicted Trouser    | confidence 1.0
+sample_3: true Trouser    | predicted Trouser    | confidence 1.0
+sample_4: true Shirt      | predicted Shirt      | confidence 0.9754
+
+All five predictions matched their true labels.
+Each request returned the top three classes.
+
+4. INPUT VALIDATION
+-------------------
+Request with 3 pixel values: HTTP 422
+Request with wrong field name: HTTP 422
+
+5. SEQUENTIAL REQUEST TEST
+--------------------------
+100 sequential prediction requests completed successfully.
+Elapsed real time: 1.780 seconds
+
+6. FULL VALIDATION
+------------------
+Task 1: autograd gradients - PASS
+Task 2: data pipeline - PASS
+Task 3: MLP baseline - PASS
+Task 4: training fixes - PASS
+Task 5: regularisation - PASS
+Task 6: CNN evaluation - PASS
+Task 7: LSTM forecast - PASS
+Task 8: model exports - PASS
+Task 8: REST API - PASS
+
+VALIDATION RESULT: 9/9 checks passed
+ALL VALIDATION CHECKS PASSED
+
+STATUS: PASSED

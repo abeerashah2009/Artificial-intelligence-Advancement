@@ -1,0 +1,22 @@
+Task 1: Tensors, Autograd and a Hand-Derived Gradient
+Status: Implementation created.
+Verification: Completed successfully.
+
+Implementation:
+- Implemented analytical MSE gradients for weights and bias.
+- Compared analytical gradients against PyTorch autograd.
+- Implemented manual gradient descent without an optimizer.
+- Used torch.no_grad() for parameter updates.
+- Zeroed gradients after every update.
+
+Actual verification results:
+- PyTorch: 2.3.1+cpu
+- CUDA available: False
+- Intra-op threads: 1
+- Maximum gradient difference: 4.440892098500626e-16
+- Learned weights: [1.9988558531351979, -2.999494847247458, 0.5009274613969591]
+- Learned bias: 1.0002633781114179
+- Final loss: 0.00009494605854662436
+- Automated verification: Task 1 OK
+
+STATUS: PASSED
