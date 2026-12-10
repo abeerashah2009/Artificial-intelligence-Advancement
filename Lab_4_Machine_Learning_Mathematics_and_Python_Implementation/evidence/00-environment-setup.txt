@@ -1,0 +1,21 @@
+Lab 4: Machine Learning Mathematics and Python Implementation
+
+System: Ubuntu 24.04.5 LTS
+Python: 3.12.3
+NumPy: 1.26.4
+SciPy: 1.13.1
+Pandas: 2.2.2
+Scikit-learn: 1.5.1
+Matplotlib: 3.8.4
+Joblib: 1.4.2
+Pytest: 8.2.2
+
+Virtual environment: .venv
+mlmath package import: PASS
+Matplotlib backend: Agg
+pip check: No broken requirements found.
+
+Project directories:
+mlmath, scripts, tests, data, outputs, models, evidence
+
+Environment setup: PASS

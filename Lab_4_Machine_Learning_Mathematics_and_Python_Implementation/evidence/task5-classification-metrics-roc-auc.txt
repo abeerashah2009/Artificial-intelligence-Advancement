@@ -1,0 +1,32 @@
+Task 5: Classification Metrics, ROC and AUC
+
+Classification metrics at threshold 0.5:
+- Accuracy: 0.7550
+- Precision: 0.8258
+- Recall: 0.6869
+- F1: 0.7500
+- Confusion matrix matches scikit-learn: True
+
+ROC and AUC:
+- Trapezoid AUC: 0.857929
+- Rank-based AUC: 0.857929
+- Scikit-learn AUC: 0.857929
+
+Retention business rule:
+- Required recall: 0.80
+- Selected highest threshold: 0.4118
+- Achieved recall: 0.8037
+- Precision: 0.7963
+- Customers flagged: 216 of 400
+
+Accuracy paradox:
+- Never-churn accuracy: 0.9538
+- Never-churn recall: 0.0000
+
+Files:
+- mlmath/metrics.py
+- scripts/task5_metrics.py
+- outputs/task5_metrics.json
+- outputs/roc_churn.png
+
+Task 5 verification: PASS

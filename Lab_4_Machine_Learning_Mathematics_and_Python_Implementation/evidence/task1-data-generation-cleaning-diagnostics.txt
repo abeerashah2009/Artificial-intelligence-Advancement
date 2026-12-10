@@ -1,0 +1,30 @@
+Task 1: Data Generation, Cleaning and Design-Matrix Diagnostics
+
+Dataset generation:
+- Housing shape: 1000 rows x 5 columns
+- Missing age_years values: 12
+- Churn shape: 2000 rows x 4 columns
+- Churn rate: 0.494
+
+Data preparation:
+- Median imputation implemented.
+- Original DataFrame remains unchanged.
+- Standardizer uses population standard deviation (ddof=0).
+- Zero standard deviations replaced with 1.0.
+- Clean housing dataset saved to data/housing_clean.csv.
+
+Design-matrix diagnostics:
+- Rank: 5 of 5 columns
+- Raw condition number: 593.6
+- Standardized condition number: 1.045
+- Raw X^T X condition number: 352342
+- X^T X symmetric: True
+- Minimum standardized X^T X eigenvalue: 948.4
+- X^T X positive definite: True
+- Missing values after imputation: 0
+
+Output:
+- outputs/task1.json
+- data/housing_clean.csv
+
+Task 1 verification: PASS

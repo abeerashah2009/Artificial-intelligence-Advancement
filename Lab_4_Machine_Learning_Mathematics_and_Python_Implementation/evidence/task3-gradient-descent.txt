@@ -1,0 +1,37 @@
+Task 3: Gradient Descent, Gradient Checking and Learning-Rate Bound
+
+Gradient check relative error: 1.03e-09
+
+Raw unscaled features:
+- Learning rate: 0.01
+- Stopped after 59 epochs
+- Final loss: inf
+- Diverged: True
+
+Standardised features:
+- Hessian eigenvalues: [1.876, 1.988, 2.000, 2.038, 2.098]
+- Stability bound: lr < 0.9532
+- Optimal training MSE: 223.2938
+
+Learning-rate sweep:
+- lr=0.0005: not yet converged after 5000 epochs
+- lr=0.0100: converged
+- lr=0.1000: converged
+- lr=0.5000: converged
+- lr=0.9*bound: converged
+- lr=1.1*bound: diverged
+
+GD vs OLS:
+- Maximum coefficient difference: 4.35e-09
+
+Raw feature conditioning:
+- Raw lambda_max: 41041.17
+- Raw learning-rate bound: 4.87e-05
+
+Files:
+- mlmath/gd.py
+- scripts/task3_gd.py
+- outputs/task3_gd.json
+- outputs/gd_lr_sweep.png
+
+Task 3 verification: PASS

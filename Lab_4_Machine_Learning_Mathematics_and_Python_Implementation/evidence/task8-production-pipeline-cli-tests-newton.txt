@@ -1,0 +1,58 @@
+TASK 8 — PRODUCTION PIPELINE, CLI, TESTS AND NEWTON METHOD
+Date: 2026-12-10T03:33:46+00:00
+
+===== GRID SEARCH AND MODEL METRICS =====
+{
+  "best_C": 0.01,
+  "cv_auc": 0.8295170792664761,
+  "test_auc": 0.845934593459346,
+  "auc_ours": 0.845934593459346,
+  "max_prob_diff": 8.107496538845016e-07
+}
+===== NEWTON METHOD COMPARISON =====
+===== NEWTON METHOD =====
+Newton iteration  1: ||grad|| = 2.800e-01
+Newton iteration  2: ||grad|| = 5.272e-02
+Newton iteration  3: ||grad|| = 8.166e-03
+Newton iteration  4: ||grad|| = 3.064e-04
+Newton iteration  5: ||grad|| = 4.764e-07
+Newton iteration  6: ||grad|| = 1.156e-12
+Newton iteration  7: ||grad|| = 3.162e-17
+
+===== GRADIENT DESCENT =====
+
+===== SKLEARN CROSS-CHECK =====
+Newton iterations: 7
+Max coefficient difference vs GD: 2.265e-07
+Max coefficient difference vs sklearn: 1.736e-09
+Final gradient norm: 1.162e-17
+NEWTON COMPARISON PASSED
+
+===== CLI DEFAULT THRESHOLD =====
+scored 5 customers, flagged 2 at threshold 0.500
+customer_id,tenure_months,monthly_charge,support_calls,p_churn,flag_for_retention
+C001,2,110,5,0.9445,1
+C002,70,25,0,0.0568,0
+C003,40,60,1,0.3277,0
+C004,12,90,3,0.8166,1
+C005,60,100,1,0.3286,0
+
+===== CLI RECALL-80 THRESHOLD =====
+scored 5 customers, flagged 2 at threshold 0.412
+customer_id,tenure_months,monthly_charge,support_calls,p_churn,flag_for_retention
+C001,2,110,5,0.9445,1
+C002,70,25,0,0.0568,0
+C003,40,60,1,0.3277,0
+C004,12,90,3,0.8166,1
+C005,60,100,1,0.3286,0
+
+===== INVALID INPUT CHECK =====
+ERROR: input is missing required columns: ['support_calls']
+Invalid-input exit code: 2
+
+===== MODEL FILE =====
+-rw-rw-r-- 1 ubuntu ubuntu 1.9K Dec 10 03:28 models/churn_model.joblib
+
+===== UNIT TESTS =====
+...............                                                          [100%]
+15 passed in 1.16s

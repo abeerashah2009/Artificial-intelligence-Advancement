@@ -1,0 +1,39 @@
+Task 4: Logistic Regression by Maximum Likelihood
+
+Numerical stability:
+- Naive sigmoid warnings: 1
+- Stable sigmoid warnings: 0
+- Extreme sigmoid inputs: [-1000, 0, 1000]
+- Clipped log loss for positive example with p=0: 34.5388
+
+Gradient check:
+- Relative error: 7.14e-12
+
+Unregularised model:
+- Maximum coefficient difference vs scikit-learn: 6.93e-06
+
+L2 regularised model:
+- l2: 0.05
+- Equivalent sklearn C: 0.01250
+- Maximum coefficient difference: 2.62e-06
+- Coefficient norm without L2: 1.5890
+- Coefficient norm with L2: 1.0973
+
+Original-unit coefficients:
+- Intercept: -1.1947
+- Tenure months: -0.0563
+- Monthly charge: 0.0299
+- Support calls: 0.4725
+
+Test performance:
+- Accuracy: 0.7550
+- Log loss: 0.4864
+- Test predictions saved: 400
+
+Files:
+- mlmath/logreg.py
+- scripts/task4_logreg.py
+- outputs/task4_logreg.json
+- outputs/churn_test_scores.csv
+
+Task 4 verification: PASS

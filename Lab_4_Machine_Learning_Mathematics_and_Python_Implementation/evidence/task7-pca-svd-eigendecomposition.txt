@@ -1,0 +1,26 @@
+Task 7: Principal Component Analysis via SVD and Eigendecomposition
+
+Dataset:
+- Digits samples: 1797
+- Features: 64
+
+Numerical comparison:
+- SVD vs covariance eigenvalue max relative difference: 2.38e-15
+- Explained variance ratio max difference vs sklearn: 2.50e-16
+- Minimum absolute cosine for top 10 components: 1.00000000
+- Orthonormality error: 2.22e-15
+
+Variance selection:
+- Components for 90% variance (our PCA): 21
+- Components for 90% variance (sklearn): 21
+
+Reconstruction:
+- Maximum relative mismatch between theoretical and measured MSE: 6.27e-16
+
+Files:
+- mlmath/pca.py
+- scripts/task7_pca.py
+- outputs/task7_pca.json
+- outputs/pca_digits.png
+
+Task 7 verification: PASS

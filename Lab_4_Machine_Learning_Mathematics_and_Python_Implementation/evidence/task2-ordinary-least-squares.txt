@@ -1,0 +1,35 @@
+Task 2: Ordinary Least Squares via the Normal Equation
+
+Implementation:
+- add_bias()
+- train_test_split_idx()
+- fit_normal_equation() using np.linalg.solve
+- fit_lstsq() using np.linalg.lstsq
+- predict()
+- mse()
+- r2_score()
+
+Model comparison:
+- Normal Equation and scikit-learn maximum coefficient difference: 5.51e-12
+- Training residual mean: 2.00e-13
+- Residual orthogonality relative error: 5.03e-16
+
+Test performance:
+- Test MSE: 231.16
+- Test RMSE: 15.20
+- Test R2: 0.9803
+
+Collinearity experiment:
+- Matrix rank: 5 of 6 columns
+- Condition number of Xb^T Xb: 3.98e+19
+- Normal equation: Singular matrix error
+- SVD least-squares minimum-norm solution:
+  size coefficient: 0.4005
+  duplicate coefficient: 0.8011
+- Combined size coefficient: 2.0026
+- Maximum prediction difference: 3.44e-12
+
+Output:
+- outputs/task2_ols.json
+
+Task 2 verification: PASS

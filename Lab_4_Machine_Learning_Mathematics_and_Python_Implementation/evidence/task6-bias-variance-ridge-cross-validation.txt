@@ -1,0 +1,28 @@
+Task 6: Bias-Variance, Ridge Regression and Cross-Validation
+
+Polynomial degree comparison (lambda approximately zero):
+- Degree 1: train MSE=0.3343, CV MSE=0.3831, test MSE=0.2874
+- Degree 3: train MSE=0.0800, CV MSE=0.1115, test MSE=0.1050
+- Degree 5: train MSE=0.0737, CV MSE=0.1098, test MSE=0.1263
+- Degree 9: train MSE=0.0692, CV MSE=3.5105, test MSE=0.1468
+- Degree 15: train MSE=0.0532, CV MSE=24.6320, test MSE=0.1579
+
+Model selection:
+- Best polynomial degree by 5-fold CV: 5
+- Selected degree test MSE: 0.1263
+
+Degree 15 ridge:
+- Best lambda by 5-fold CV: 1.0e-01
+- Test MSE: 0.1562
+- Coefficient norm non-increasing with lambda: True
+
+Scikit-learn comparison:
+- Maximum coefficient difference: 1.44e-15
+
+Files:
+- mlmath/model_selection.py
+- scripts/task6_ridge.py
+- outputs/task6_ridge.json
+- outputs/bias_variance.png
+
+Task 6 verification: PASS
