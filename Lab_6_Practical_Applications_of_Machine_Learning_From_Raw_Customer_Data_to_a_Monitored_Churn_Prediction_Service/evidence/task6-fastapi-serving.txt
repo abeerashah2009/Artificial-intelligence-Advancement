@@ -1,0 +1,54 @@
+TASK 6: SERVING THE MODEL WITH A VALIDATED FASTAPI SERVICE
+Date: 2026-12-10
+
+STEP 6.1 - API IMPLEMENTATION
+- Created serve/__init__.py and serve/requirements.txt.
+- Created serve/app.py with /health, /model-info and batch /predict endpoints.
+- Initial schema intentionally allowed unrestricted category strings.
+- Python syntax check passed.
+
+STEP 6.2 - INITIAL SERVICE
+- Created run/sample_payload.json and run/invalid_payload.json.
+- Both payloads passed JSON validation.
+- Started Uvicorn on 127.0.0.1:8000.
+- Health status: ok.
+- Model version: 1.0.0.
+- Scikit-learn runtime/trained: 1.4.2 / 1.4.2.
+- sklearn_match: true.
+- A-HIGH probability: 0.9480, risk: high.
+- B-LOW probability: 0.0091, risk: low.
+- Null total_charges and payment_method were accepted.
+
+STEP 6.3 - STRICT INPUT VALIDATION
+- Before validation, Weekly and Satellite categories were accepted and returned a prediction (probability 0.1232).
+- Implemented Literal validation:
+  contract: Month-to-month, One year, Two year.
+  internet_service: DSL, Fiber optic, None.
+- Python syntax check passed.
+- Invalid categories returned HTTP 422 with errors for both fields.
+
+STEP 6.4 - DEPLOYMENT TROUBLESHOOTING
+- Simulated startup with MODEL_DIR=/tmp/no-such-dir.
+- API became unreachable and process exited during import.
+- RuntimeError identified missing churn_model.joblib and metadata.json.
+- Restarted with default models directory.
+- /model-info returned model_version=1.0.0, threshold=0.09, ROC AUC=0.7944.
+- /health returned status=ok and sklearn_match=true.
+
+FINAL VERIFICATION
+- Listening socket: 127.0.0.1:8000.
+- Valid batch:
+  A-HIGH high
+  B-LOW low
+- Invalid category request: HTTP 422.
+- Empty batch request: HTTP 422.
+- Local API left running for Task 7.
+
+Artifacts:
+serve/app.py
+serve/__init__.py
+serve/requirements.txt
+run/sample_payload.json
+run/invalid_payload.json
+run/invalid_response.json
+run/api.out

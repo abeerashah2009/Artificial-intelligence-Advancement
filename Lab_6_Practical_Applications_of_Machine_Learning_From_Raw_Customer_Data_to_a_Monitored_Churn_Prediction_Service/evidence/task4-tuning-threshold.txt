@@ -1,0 +1,27 @@
+TASK 4: HYPERPARAMETER TUNING AND COST-OPTIMAL THRESHOLD
+
+Method:
+- HistGradientBoostingClassifier tuned with RandomizedSearchCV.
+- 20 candidates, 5-fold stratified CV (100 fits).
+- OOF probabilities generated on training data only.
+- Test set was not used.
+- False negative cost: 500.0
+- Contact cost: 50.0
+
+Results:
+- Best CV ROC AUC: 0.8037
+- Best parameters: {"l2_regularization": 0.1791236257104365, "learning_rate": 0.05679563707774164, "max_iter": 152, "max_leaf_nodes": 9, "min_samples_leaf": 69}
+- Optimal OOF threshold: 0.09
+- OOF cost at optimal threshold: 270500.0
+- OOF cost at threshold 0.50: 550500.0
+- Contact everybody cost: 320000.0
+- Contact nobody cost: 823500.0
+
+Verification:
+- Optimal threshold is between 0 and 0.50: PASS
+- Optimal cost is lower than 0.50 and contact-everybody policies: PASS
+- CV ROC AUC is above 0.50: PASS
+
+Conclusion:
+The selected threshold minimises estimated business cost on OOF
+training predictions. The held-out test set remains untouched.

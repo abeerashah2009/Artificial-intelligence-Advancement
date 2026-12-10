@@ -1,0 +1,11 @@
+feature,importance_mean,importance_std
+contract,0.0979,0.0129
+monthly_charges,0.0596,0.0065
+tenure_months,0.0453,0.0056
+support_calls,0.0294,0.0041
+internet_service,0.0156,0.0034
+payment_method,0.0083,0.0019
+num_products,0.008,0.0032
+last_login_days,0.007,0.0021
+senior_citizen,0.0001,0.0001
+total_charges,-0.0007,0.0012

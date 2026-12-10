@@ -1,0 +1,46 @@
+TASK 5: FINAL EVALUATION, EXPLAINABILITY, FAIRNESS AND PACKAGING
+
+Final model: northstar-churn v1.0.0
+Algorithm: HistGradientBoostingClassifier
+Training rows: 6400
+Feature count: 10
+Decision threshold: 0.09
+Excluded columns: retention_call_made, customer_id
+
+HOLD-OUT TEST RESULTS (evaluated once)
+roc_auc: 0.7944
+pr_auc: 0.5696
+precision_at_threshold: 0.3411
+recall_at_threshold: 0.9563
+contact_rate_at_threshold: 0.7219
+business_cost_at_threshold: 66750.0
+business_cost_at_0.5: 143000.0
+Confusion matrix: {"tn": 427, "fp": 761, "fn": 18, "tp": 394}
+Quality gate (ROC AUC >= 0.75): PASSED
+
+SENIOR CITIZEN SUBGROUP RESULTS
+senior_citizen=0: {"n": 1348, "churn_rate": 0.254, "recall": 0.953, "contact_rate": 0.721}
+senior_citizen=1: {"n": 252, "churn_rate": 0.278, "recall": 0.971, "contact_rate": 0.726}
+
+PERMUTATION IMPORTANCE (top features)
+contract: mean=0.0979, std=0.0129
+monthly_charges: mean=0.0596, std=0.0065
+tenure_months: mean=0.0453, std=0.0056
+support_calls: mean=0.0294, std=0.0041
+internet_service: mean=0.0156, std=0.0034
+payment_method: mean=0.0083, std=0.0019
+num_products: mean=0.008, std=0.0032
+last_login_days: mean=0.007, std=0.0021
+senior_citizen: mean=0.0001, std=0.0001
+total_charges: mean=-0.0007, std=0.0012
+
+ARTIFACTS
+models/churn_model.joblib
+models/metadata.json
+reports/model_card.md
+reports/permutation_importance.csv
+
+MODEL RELOAD CHECK: PASSED (prediction equivalence asserted by training script)
+TRAINING DATA SHA256: 960f670025533aadf40ae236e681487b7fc77bae45525f853bba1f5ac393e758
+
+Environment versions: {"python": "3.12.3", "sklearn": "1.4.2", "numpy": "1.26.4", "pandas": "2.2.2"}

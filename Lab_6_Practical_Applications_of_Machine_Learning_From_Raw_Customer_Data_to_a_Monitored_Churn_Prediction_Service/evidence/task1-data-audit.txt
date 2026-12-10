@@ -1,0 +1,49 @@
+== Shape ==
+(8060, 13)
+
+== Dtypes ==
+customer_id             object
+tenure_months            int64
+contract                object
+internet_service        object
+monthly_charges        float64
+total_charges          float64
+payment_method          object
+support_calls            int64
+senior_citizen           int64
+num_products             int64
+last_login_days          int64
+retention_call_made      int64
+churn                    int64
+
+== Missing values ==
+total_charges     183
+payment_method    253
+
+== Duplicates ==
+exact duplicate rows: 60
+duplicate customer_id: 60
+
+== Target balance ==
+churn
+0    0.743
+1    0.257
+
+== Churn rate by contract ==
+contract
+Month-to-month    0.356
+One year          0.166
+Two year          0.091
+
+== Single-feature AUC (leakage screen) ==
+tenure_months          0.624
+monthly_charges        0.676
+total_charges          0.516
+support_calls          0.589
+senior_citizen         0.510
+num_products           0.564
+last_login_days        0.525
+retention_call_made    0.937  <-- SUSPICIOUS (possible leakage)
+
+clean rows written: 8000 -> data/processed/customers_clean.csv
+leakage suspects: ['retention_call_made']

@@ -1,0 +1,91 @@
+{
+  "model_name": "northstar-churn",
+  "model_version": "1.0.0",
+  "created_utc": "2026-12-10T08:18:57+00:00",
+  "algorithm": "HistGradientBoostingClassifier",
+  "hyperparameters": {
+    "l2_regularization": 0.1791236257104365,
+    "learning_rate": 0.05679563707774164,
+    "max_iter": 152,
+    "max_leaf_nodes": 9,
+    "min_samples_leaf": 69
+  },
+  "decision_threshold": 0.09,
+  "cost_assumptions": {
+    "missed_churner": 500.0,
+    "contact": 50.0
+  },
+  "features": {
+    "numeric": [
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "support_calls",
+      "senior_citizen",
+      "num_products",
+      "last_login_days"
+    ],
+    "categorical": [
+      "contract",
+      "internet_service",
+      "payment_method"
+    ]
+  },
+  "feature_order": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "support_calls",
+    "senior_citizen",
+    "num_products",
+    "last_login_days",
+    "contract",
+    "internet_service",
+    "payment_method"
+  ],
+  "excluded_columns": [
+    "retention_call_made",
+    "customer_id"
+  ],
+  "training_data_sha256": "960f670025533aadf40ae236e681487b7fc77bae45525f853bba1f5ac393e758",
+  "training_rows": 6400,
+  "test_metrics": {
+    "roc_auc": 0.7944,
+    "pr_auc": 0.5696,
+    "precision_at_threshold": 0.3411,
+    "recall_at_threshold": 0.9563,
+    "contact_rate_at_threshold": 0.7219,
+    "business_cost_at_threshold": 66750.0,
+    "business_cost_at_0.5": 143000.0
+  },
+  "test_confusion": {
+    "tn": 427,
+    "fp": 761,
+    "fn": 18,
+    "tp": 394
+  },
+  "subgroup_slices": {
+    "senior_citizen=0": {
+      "n": 1348,
+      "churn_rate": 0.254,
+      "recall": 0.953,
+      "contact_rate": 0.721
+    },
+    "senior_citizen=1": {
+      "n": 252,
+      "churn_rate": 0.278,
+      "recall": 0.971,
+      "contact_rate": 0.726
+    }
+  },
+  "reference_stats": {
+    "mean_predicted_proba_test": 0.2566,
+    "contact_rate_test": 0.7219
+  },
+  "library_versions": {
+    "python": "3.12.3",
+    "sklearn": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2"
+  }
+}

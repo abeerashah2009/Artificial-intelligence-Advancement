@@ -1,0 +1,52 @@
+TASK 8: BATCH SCORING AND DRIFT MONITORING
+
+Monitoring run:
+- Reference dataset: data/processed/train.csv
+- Reference rows: 6400
+- Incoming batch: data/incoming/batch_2024_07.csv
+- Incoming rows: 2000
+
+PSI sanity check:
+- Same distribution: 0.003
+- Shifted distribution: 0.921
+
+Feature drift:
+- tenure_months: PSI 0.005 — OK
+- monthly_charges: PSI 0.452 — MAJOR
+- total_charges: PSI 0.068 — OK
+- support_calls: PSI 0.534 — MAJOR
+- senior_citizen: PSI 0.001 — OK
+- num_products: PSI 0.004 — OK
+- last_login_days: PSI 0.007 — OK
+- contract: PSI 0.092 — OK
+- internet_service: PSI 0.000 — OK
+- payment_method: PSI 0.001 — OK
+
+Prediction drift:
+- Reference mean churn probability: 0.257
+- Batch mean churn probability: 0.417
+- Delta: +0.161
+- Reference contact rate at threshold 0.09: 0.722
+- Batch contact rate at threshold 0.09: 0.886
+
+Recommendation:
+RETRAIN_RECOMMENDED
+Major drift features: monthly_charges, support_calls
+
+Docker API sample batch:
+- Model version: 1.0.0
+- Threshold: 0.09
+- NS007-000000: probability 0.065, contact false, risk low
+- NS007-000001: probability 0.0713, contact false, risk low
+- NS007-000002: probability 0.4122, contact true, risk medium
+
+Generated artifacts:
+- reports/drift_report.json
+- data/incoming/batch_2024_07_scored.csv
+- run/batch_sample_request.json
+
+Interpretation:
+The incoming batch shows major input drift in monthly charges and support calls.
+The mean predicted churn probability and contact rate have also increased.
+Retraining is recommended. This is a data-drift signal; labelled outcomes are
+needed to confirm whether the relationship between features and churn changed.

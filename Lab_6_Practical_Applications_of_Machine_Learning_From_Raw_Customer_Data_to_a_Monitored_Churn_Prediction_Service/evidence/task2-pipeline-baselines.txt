@@ -1,0 +1,40 @@
+TASK 2: LEAKAGE-SAFE PREPROCESSING AND BASELINES
+===============================================
+
+===== SPLIT VERIFICATION =====
+  6401 data/processed/train.csv
+  1601 data/processed/test.csv
+  8002 total
+
+===== BASELINE RESULTS =====
+[
+  {
+    "model": "dummy_most_frequent",
+    "accuracy": 0.743,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  {
+    "model": "logreg",
+    "accuracy": 0.771,
+    "roc_auc": 0.798,
+    "recall": 0.357,
+    "f1": 0.445
+  },
+  {
+    "model": "logreg_WITH_LEAK",
+    "accuracy": 0.965,
+    "roc_auc": 0.978,
+    "recall": 0.927,
+    "f1": 0.932
+  }
+]
+===== LEAKAGE GAP VERIFICATION =====
+Honest ROC-AUC: 0.798
+Leaky ROC-AUC: 0.978
+Leakage gap: 0.18
+BASELINE AND LEAKAGE CHECK: PASS
+
+===== FEATURE MODULE SYNTAX =====
+PYTHON SYNTAX: PASS

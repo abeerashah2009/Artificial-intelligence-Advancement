@@ -1,0 +1,45 @@
+LAB 6 - ENVIRONMENT SETUP
+2026-12-10T08:00:53+00:00
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.5 LTS
+Release:	24.04
+Codename:	noble
+Python 3.12.3
+pip 24.0 from /home/ubuntu/Artificial-intelligence-Advancement/Lab_6_Practical_Applications_of_Machine_Learning_From_Raw_Customer_Data_to_a_Monitored_Churn_Prediction_Service/.venv/lib/python3.12/site-packages/pip (python 3.12)
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+
+PINNED PYTHON DEPENDENCIES
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.0
+scikit-learn==1.4.2
+joblib==1.4.2
+fastapi==0.110.3
+uvicorn==0.29.0
+pydantic==2.7.1
+
+INSTALLED VERSIONS
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+fastapi==0.110.3
+h11==0.16.0
+idna==3.21
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+pydantic==2.7.1
+pydantic_core==2.18.2
+python-dateutil==4.0.0
+pytz==2026.6
+scikit-learn==1.4.2
+scipy==1.13.0
+starlette==0.37.2
+threadpoolctl==3.8.0
+typing_extensions==4.16.0
+tzdata==2026.6
+uvicorn==0.29.0
+
+DEPENDENCY CHECK
+No broken requirements found.

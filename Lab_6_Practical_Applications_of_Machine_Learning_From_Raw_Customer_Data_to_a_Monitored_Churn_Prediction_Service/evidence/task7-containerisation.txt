@@ -1,0 +1,77 @@
+TASK 7: CONTAINERISING THE SERVICE
+==================================
+
+1. DOCKER ENGINE
+----------------
+Docker client: 29.9.0
+Docker server: 29.9.0
+Docker service: active
+Docker group access: verified
+hello-world: successful
+
+2. CONTAINER BUILD
+------------------
+Image: northstar/churn-api:1.0.0
+Base image: python:3.10-slim
+Pinned dependencies: serve/requirements.txt
+Model artifacts copied into image.
+Non-root user configured: appuser (UID 10001)
+Built-in HTTP health check configured.
+Build: successful
+
+3. CONTAINER RUNTIME
+--------------------
+Container: churn-api
+Published port: 8001 -> 8000
+Memory limit: 1 GiB
+Restart policy: unless-stopped
+Runtime status: running
+Health status: healthy
+Configured user: appuser
+Container identity:
+uid=10001(appuser) gid=10001(appuser) groups=10001(appuser)
+
+Observed memory: 99.55 MiB / 1 GiB
+Observed CPU: 0.18%
+Image size: 649 MB
+
+4. HEALTH AND VERSION MATCH
+---------------------------
+GET /health:
+status: ok
+model_version: 1.0.0
+sklearn_runtime: 1.4.2
+sklearn_trained: 1.4.2
+sklearn_match: true
+
+5. LOCAL VS CONTAINER PREDICTION PARITY
+---------------------------------------
+Sample payload: run/sample_payload.json
+Local API: port 8000
+Container API: port 8001
+
+Sorted JSON predictions compared with diff.
+Result: IDENTICAL predictions: local vs container
+
+6. API VALIDATION
+-----------------
+Container sample prediction count: 2
+Invalid payload HTTP status: 422
+
+7. LOCAL DEVELOPMENT SERVER
+---------------------------
+Local port 8000: no listener after shutdown attempt.
+A local Uvicorn process entry remained visible, but was not listening on port 8000.
+Container remained healthy and served requests on port 8001.
+
+8. ARTIFACTS
+------------
+.dockerignore
+Dockerfile
+serve/requirements.txt
+serve/app.py
+models/churn_model.joblib
+models/metadata.json
+evidence/task7-containerisation.txt
+
+Container left running as the production instance.

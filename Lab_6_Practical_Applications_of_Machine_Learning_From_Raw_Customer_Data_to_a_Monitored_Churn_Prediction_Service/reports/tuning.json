@@ -1,0 +1,18 @@
+{
+  "best_params": {
+    "l2_regularization": 0.1791236257104365,
+    "learning_rate": 0.05679563707774164,
+    "max_iter": 152,
+    "max_leaf_nodes": 9,
+    "min_samples_leaf": 69
+  },
+  "cv_roc_auc": 0.8037,
+  "threshold": 0.09,
+  "oof_cost_at_threshold": 270500.0,
+  "oof_cost_at_0.5": 550500.0,
+  "cost_contact_all": 320000.0,
+  "cost_contact_none": 823500.0,
+  "cost_fn": 500.0,
+  "cost_contact": 50.0,
+  "oof_mean_proba": 0.2561
+}
