@@ -1,0 +1,9 @@
+===== TASK 1.2: DATA GENERATOR =====
+Fri Dec 11 07:08:35 UTC 2026
+wrote 5000 rows to data/raw/loans.csv
+default rate: 0.345
+Rows: 5000
+Columns: age, income, loan_amount, credit_score, employment_years, num_open_accounts, home_ownership, default
+Default rate: 0.345
+Missing values: 0
+Validation: PASS
