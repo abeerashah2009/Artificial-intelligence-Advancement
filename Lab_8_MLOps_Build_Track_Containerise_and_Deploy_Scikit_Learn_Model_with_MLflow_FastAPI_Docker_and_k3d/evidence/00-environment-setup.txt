@@ -1,0 +1,77 @@
+LAB 8 - ENVIRONMENT SETUP
+Date: Fri Dec 11 06:55:38 UTC 2026
+
+===== OS =====
+Ubuntu 24.04.5 LTS
+
+===== PYTHON =====
+Python 3.12.3
+
+===== RESOURCES =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.4Gi       1.3Gi        13Mi       1.3Gi       2.4Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  7.9G   21G  28% /
+
+===== DOCKER =====
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+
+===== KUBECTL =====
+Client Version: v1.36.2
+Kustomize Version: v5.8.1
+
+===== K3D =====
+Command 'k3d' not found, did you mean:
+  command 'k3b' from snap k3b (25.08.0)
+  command 'kxd' from deb kxd (0.15-4.1)
+  command 'k3b' from deb k3b (23.08.4-0ubuntu1)
+  command 'f3d' from deb f3d (2.2.1+dfsg-2)
+  command 's3d' from deb s3d (0.2.2.1-6build1)
+See 'snap info <snapname>' for additional versions.
+Not installed
+
+===== PYTHON VIRTUAL ENVIRONMENT =====
+Python 3.10.22
+pip 24.2 from /home/ubuntu/Artificial-intelligence-Advancement/Lab_8_MLOps_Build_Track_Containerise_and_Deploy_Scikit_Learn_Model_with_MLflow_FastAPI_Docker_and_k3d/.venv/lib/python3.10/site-packages/pip (python 3.10)
+scikit-learn: 1.5.1
+xgboost: 2.1.1
+mlflow: 2.16.2
+onnxruntime: 1.19.2
+fastapi: 0.115.0
+evidently: 0.4.38
+3.55.2
+
+===== DEPLOYMENT TOOLS =====
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+Client Version: v1.36.2
+Kustomize Version: v5.8.1
+k3d: NOT INSTALLED
+
+===== SERVER CAPACITY =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.4Gi       564Mi        13Mi       2.1Gi       2.3Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  9.7G   19G  35% /
+
+===== LAB DEPLOYMENT TOOL VERSIONS =====
+Client Version: v1.36.2
+Kustomize Version: v5.8.1
+k3d version v5.7.4
+k3s version v1.30.4-k3s1 (default)
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+
+===== FINAL VERIFIED TOOL VERSIONS =====
+kubectl path: /usr/local/bin/kubectl
+Client Version: v1.30.4
+Kustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3
+k3d version v5.7.4
+k3s version v1.30.4-k3s1 (default)
+Docker version 29.9.0, build f415da8
+Docker Compose version v5.6.0
+Python: Python 3.10.22
+DVC: 3.55.2

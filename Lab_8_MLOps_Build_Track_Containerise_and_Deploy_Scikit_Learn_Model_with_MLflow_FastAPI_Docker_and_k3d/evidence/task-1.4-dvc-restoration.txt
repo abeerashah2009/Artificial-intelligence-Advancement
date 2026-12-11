@@ -1,0 +1,16 @@
+===== TASK 1.4: DVC DATA RESTORATION =====
+Fri Dec 11 07:09:29 UTC 2026
+
+===== REMOVE WORKING DATASET =====
+Working CSV removed: OK
+
+===== RESTORE FROM DVC REMOTE =====
+A       data/raw/loans.csv
+1 file added
+
+===== VERIFY RESTORED FILE =====
+-rw-rw-r-- 1 ubuntu ubuntu 192K Dec 11 07:09 data/raw/loans.csv
+Rows: 5000
+Columns: 8
+Default rate: 0.345
+Restored dataset validation: PASS
