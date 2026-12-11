@@ -1,0 +1,22 @@
+===== TASK 5.4: STOP COMPOSE STACK =====
+Fri Dec 11 07:28:34 UTC 2026
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Stopping 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Stopped 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Removing 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Removed 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Stopping 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Stopped 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Removing 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Removed 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Removing 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Removed 
+
+===== IMAGE SECURITY AND HEALTHCHECK =====
+10001 ["CMD-SHELL","python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)\" || exit 1"]
+
+===== COMPOSE CONTAINERS REMAINING =====
+0
+
+===== IMAGE STILL AVAILABLE =====
+IMAGE            ID             DISK USAGE   CONTENT SIZE   EXTRA
+loan-api:1.0.0   df47703f5660        675MB          155MB        

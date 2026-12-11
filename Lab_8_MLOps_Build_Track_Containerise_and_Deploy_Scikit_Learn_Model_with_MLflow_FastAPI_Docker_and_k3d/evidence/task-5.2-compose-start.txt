@@ -1,0 +1,114 @@
+===== TASK 5.2: COMPOSE STACK =====
+Fri Dec 11 07:26:36 UTC 2026
+
+===== START SERVICES =====
+ Image prom/prometheus:v2.54.1 Pulling 
+ b09316e948c6 Pulling fs layer 0B
+ 9fa9226be034 Pulling fs layer 0B
+ 1617e25568b2 Pulling fs layer 0B
+ 1afe4a0d7329 Pulling fs layer 0B
+ 02203e3d6934 Pulling fs layer 0B
+ bd55ccfa5aad Pulling fs layer 0B
+ 8be4b7271108 Pulling fs layer 0B
+ 54f884861fc1 Pulling fs layer 0B
+ 8becc689631f Pulling fs layer 0B
+ ceaeea15c1bf Pulling fs layer 0B
+ 564720d6ed13 Pulling fs layer 0B
+ 1fd5d47e09da Pulling fs layer 0B
+ 1fd5d47e09da Downloading 4.022kB
+ 9fa9226be034 Download complete 0B
+ 1617e25568b2 Downloading 480.9kB
+ 54f884861fc1 Downloading 100B
+ 1fd5d47e09da Download complete 0B
+ 1afe4a0d7329 Download complete 0B
+ 02203e3d6934 Downloading 4.194MB
+ b09316e948c6 Download complete 0B
+ 9fa9226be034 Extracting 1B
+ ceaeea15c1bf Download complete 0B
+ 1617e25568b2 Download complete 0B
+ bd55ccfa5aad Download complete 0B
+ 54f884861fc1 Download complete 0B
+ 02203e3d6934 Downloading 7.34MB
+ 8be4b7271108 Downloading 1.049MB
+ 8becc689631f Downloading 604B
+ 9fa9226be034 Extracting 1B
+ 8be4b7271108 Downloading 5.243MB
+ 8becc689631f Download complete 0B
+ 564720d6ed13 Download complete 0B
+ 02203e3d6934 Downloading 10.49MB
+ 9fa9226be034 Pull complete 0B
+ 1617e25568b2 Extracting 1B
+ 02203e3d6934 Downloading 15.73MB
+ 8be4b7271108 Downloading 10.49MB
+ 1617e25568b2 Extracting 1B
+ 8be4b7271108 Downloading 15.73MB
+ 02203e3d6934 Downloading 20.97MB
+ 1617e25568b2 Extracting 1B
+ 02203e3d6934 Downloading 25.17MB
+ 8be4b7271108 Downloading 19.92MB
+ 1617e25568b2 Pull complete 0B
+ 02203e3d6934 Downloading 32.51MB
+ 8be4b7271108 Downloading 27.26MB
+ 02203e3d6934 Downloading 39.85MB
+ 8be4b7271108 Downloading 33.55MB
+ 02203e3d6934 Downloading 47.19MB
+ 8be4b7271108 Downloading 41.94MB
+ 02203e3d6934 Downloading 54.53MB
+ 8be4b7271108 Downloading 48.23MB
+ 02203e3d6934 Downloading 56.02MB
+ 8be4b7271108 Downloading 50.82MB
+ 02203e3d6934 Download complete 0B
+ 8be4b7271108 Download complete 0B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 1B
+ 02203e3d6934 Extracting 2B
+ 02203e3d6934 Pull complete 0B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 1B
+ 8be4b7271108 Extracting 2B
+ 8be4b7271108 Extracting 2B
+ 8becc689631f Extracting 1B
+ 8be4b7271108 Pull complete 0B
+ 1fd5d47e09da Pull complete 0B
+ 1afe4a0d7329 Pull complete 0B
+ ceaeea15c1bf Pull complete 0B
+ bd55ccfa5aad Pull complete 0B
+ 8becc689631f Pull complete 0B
+ 564720d6ed13 Pull complete 0B
+ b09316e948c6 Pull complete 0B
+ 54f884861fc1 Pull complete 0B
+ Image prom/prometheus:v2.54.1 Pulled 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Creating 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Creating 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Created 
+ Network lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d_default Created 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Creating 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Created 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Creating 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Created 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Starting 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1 Started 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Starting 
+ Container lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1 Started 
+
+===== WAIT FOR HEALTH =====
+NAME                                                                                                                 IMAGE                     COMMAND                  SERVICE      CREATED          STATUS                    PORTS
+lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-api-1          loan-api:1.0.0            "uvicorn app.main:ap…"   api          21 seconds ago   Up 20 seconds (healthy)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+lab_8_mlops_build_track_containerise_and_deploy_scikit_learn_model_with_mlflow_fastapi_docker_and_k3d-prometheus-1   prom/prometheus:v2.54.1   "/bin/prometheus --c…"   prometheus   21 seconds ago   Up 20 seconds             0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp

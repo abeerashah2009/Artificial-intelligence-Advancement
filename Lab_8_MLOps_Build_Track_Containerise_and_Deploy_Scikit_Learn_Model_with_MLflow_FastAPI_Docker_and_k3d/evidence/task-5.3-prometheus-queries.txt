@@ -1,0 +1,18 @@
+===== TASK 5.3: GENERATE API TRAFFIC =====
+Fri Dec 11 07:27:45 UTC 2026
+25 batch prediction requests completed
+
+===== PROMETHEUS TARGET STATUS =====
+loan-api up
+
+===== PREDICTION COUNTERS =====
+repay 25
+default 25
+
+===== P95 INFERENCE LATENCY (SECONDS) =====
+curl: (3) bad range in URL position 103:
+localhost:9090/api/v1/query?query=histogram_quantile(0.95,rate(loan_prediction_latency_seconds_bucket[1m]))
+                                                                                                      ^
+
+===== P95 INFERENCE LATENCY (SECONDS) =====
+0.004947916666666667

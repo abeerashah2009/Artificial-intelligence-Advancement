@@ -1,0 +1,12 @@
+===== TASK 5.1: DOCKER SMOKE TEST =====
+Fri Dec 11 07:26:05 UTC 2026
+3529417f5a7091cdfb2a2a1e904d32cfecea129f2c67bbc9ba4834c9530f1530
+
+===== HEALTH =====
+{"status":"ok","model_version":"1","app_version":"1.0.0"}
+
+===== CONTAINER USER =====
+uid=10001(appuser) gid=10001(appuser) groups=10001(appuser)
+
+===== CLEANUP =====
+loan-smoke
