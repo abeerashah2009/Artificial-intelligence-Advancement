@@ -1,0 +1,12 @@
+===== TASK 2.3: MLFLOW REST API VERIFICATION =====
+Fri Dec 11 07:13:10 UTC 2026
+Experiment ID: 1
+
+===== MODEL RUNS, ROC AUC AND DATA MD5 =====
+logreg	0.7427812811151677	d277dbbbe5e84ed2ef059de059a4bce1
+random_forest	0.7373691780064167	d277dbbbe5e84ed2ef059de059a4bce1
+xgboost	0.7334174134306892	d277dbbbe5e84ed2ef059de059a4bce1
+
+===== EXPECTED DVC MD5 =====
+- md5: d277dbbbe5e84ed2ef059de059a4bce1
+  size: 195704
