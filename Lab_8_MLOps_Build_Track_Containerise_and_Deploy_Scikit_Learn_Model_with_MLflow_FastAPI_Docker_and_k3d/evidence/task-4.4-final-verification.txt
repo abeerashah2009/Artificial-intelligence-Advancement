@@ -1,0 +1,12 @@
+===== TASK 4.4: STOP API SERVER =====
+
+===== SERVER STATUS =====
+Dev server stopped: OK
+
+===== FINAL TESTS =====
+9 passed, 2 warnings in 2.17s
+
+===== FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu 3.1K Dec 11 07:18 app/main.py
+-rw-rw-r-- 1 ubuntu ubuntu  329 Dec 11 07:19 sample.json
+-rw-rw-r-- 1 ubuntu ubuntu 1.6K Dec 11 07:18 tests/test_api.py

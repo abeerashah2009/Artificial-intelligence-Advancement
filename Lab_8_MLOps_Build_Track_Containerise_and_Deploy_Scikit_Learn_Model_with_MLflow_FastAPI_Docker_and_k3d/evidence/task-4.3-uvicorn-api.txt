@@ -1,0 +1,36 @@
+===== TASK 4.3: UVICORN API TEST =====
+Fri Dec 11 07:19:28 UTC 2026
+
+===== HEALTH =====
+{
+  "status": "ok",
+  "model_version": "1",
+  "app_version": "dev"
+}
+
+===== BATCH PREDICTION =====
+{
+  "model_version": "1",
+  "threshold": 0.5,
+  "predictions": [
+    {
+      "default_probability": 0.041,
+      "decision": "approve"
+    },
+    {
+      "default_probability": 0.8907,
+      "decision": "reject"
+    }
+  ]
+}
+
+===== INVALID INPUT =====
+{
+  "loc": [
+    "body",
+    "applications",
+    0,
+    "credit_score"
+  ],
+  "msg": "Input should be less than or equal to 850"
+}

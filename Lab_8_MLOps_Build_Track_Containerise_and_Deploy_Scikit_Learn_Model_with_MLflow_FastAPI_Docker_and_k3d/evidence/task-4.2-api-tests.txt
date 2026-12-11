@@ -1,0 +1,16 @@
+===== TASK 4.2: FASTAPI TESTS =====
+Fri Dec 11 07:18:48 UTC 2026
+.........                                                                [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.10/site-packages/starlette/testclient.py:40
+  /home/ubuntu/Artificial-intelligence-Advancement/Lab_8_MLOps_Build_Track_Containerise_and_Deploy_Scikit_Learn_Model_with_MLflow_FastAPI_Docker_and_k3d/.venv/lib/python3.10/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+.venv/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132
+  /home/ubuntu/Artificial-intelligence-Advancement/Lab_8_MLOps_Build_Track_Containerise_and_Deploy_Scikit_Learn_Model_with_MLflow_FastAPI_Docker_and_k3d/.venv/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in PredictionResponse has conflict with protected namespace "model_".
+
+  You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2 warnings in 1.94s
