@@ -1,0 +1,42 @@
+===== DEPLOY INTENTIONALLY BAD RELEASE =====
+deployment.apps/loan-api image updated
+deployment.apps/loan-api annotated
+
+===== EXPECTED ROLLOUT FAILURE =====
+Waiting for deployment "loan-api" rollout to finish: 1 out of 2 new replicas have been updated...
+error: timed out waiting for the condition
+
+===== POD STATUS =====
+NAME                        READY   STATUS             RESTARTS   AGE
+loan-api-5d5c5864c7-rkxtt   0/1     ImagePullBackOff   0          45s
+loan-api-6bb78474f4-nwg2p   1/1     Running            0          109s
+loan-api-6bb78474f4-wx9h6   1/1     Running            0          2m
+
+===== FAILED IMAGE PULL DETAILS =====
+  Normal   BackOff    18s (x2 over 45s)  kubelet            Back-off pulling image "loan-api:9.9.9"
+  Warning  Failed     18s (x2 over 45s)  kubelet            Error: ImagePullBackOff
+  Warning  Failed     6s (x3 over 45s)   kubelet            Failed to pull image "loan-api:9.9.9": failed to pull and unpack image "docker.io/library/loan-api:9.9.9": failed to resolve reference "docker.io/library/loan-api:9.9.9": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+
+===== CHECK EXISTING SERVICE HEALTH =====
+{"status":"ok","model_version":"1","app_version":"1.1.0"}
+===== DEPLOYMENT ROLLOUT HISTORY =====
+deployment.apps/loan-api 
+REVISION  CHANGE-CAUSE
+1         initial release 1.0.0
+2         initial release 1.0.0
+3         upgrade to 1.1.0
+4         bad release 9.9.9
+
+
+===== ROLL BACK =====
+deployment.apps/loan-api rolled back
+
+===== WAIT FOR ROLLBACK =====
+Waiting for deployment "loan-api" rollout to finish: 1 old replicas are pending termination...
+deployment "loan-api" successfully rolled out
+
+===== VERIFY RESTORED IMAGE =====
+loan-api:1.1.0
+
+===== VERIFY LIVE API =====
+{"status":"ok","model_version":"1","app_version":"1.1.0"}

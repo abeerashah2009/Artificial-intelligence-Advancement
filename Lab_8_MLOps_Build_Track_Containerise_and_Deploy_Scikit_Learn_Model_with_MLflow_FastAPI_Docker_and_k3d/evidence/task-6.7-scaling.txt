@@ -1,0 +1,16 @@
+===== SCALE TO THREE REPLICAS =====
+deployment.apps/loan-api scaled
+
+===== WAIT FOR SCALING =====
+Waiting for deployment "loan-api" rollout to finish: 2 of 3 updated replicas are available...
+deployment "loan-api" successfully rolled out
+
+===== DEPLOYMENT STATUS =====
+NAME       READY   UP-TO-DATE   AVAILABLE   AGE
+loan-api   3/3     3            3           4m46s
+
+===== POD STATUS =====
+NAME                        READY   STATUS    RESTARTS   AGE     IP           NODE                 NOMINATED NODE   READINESS GATES
+loan-api-6bb78474f4-mhm5p   1/1     Running   0          11s     10.42.0.16   k3d-mlops-server-0   <none>           <none>
+loan-api-6bb78474f4-nwg2p   1/1     Running   0          2m36s   10.42.0.14   k3d-mlops-server-0   <none>           <none>
+loan-api-6bb78474f4-wx9h6   1/1     Running   0          2m47s   10.42.0.13   k3d-mlops-server-0   <none>           <none>

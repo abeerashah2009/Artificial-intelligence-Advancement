@@ -1,0 +1,19 @@
+===== APPLY MANIFEST =====
+namespace/ml-serving created
+configmap/loan-api-config created
+deployment.apps/loan-api created
+service/loan-api created
+ingress.networking.k8s.io/loan-api created
+
+===== RECORD INITIAL RELEASE =====
+deployment.apps/loan-api annotated
+
+===== WAIT FOR ROLLOUT =====
+Waiting for deployment "loan-api" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "loan-api" rollout to finish: 1 of 2 updated replicas are available...
+deployment "loan-api" successfully rolled out
+
+===== POD STATUS =====
+NAME                        READY   STATUS    RESTARTS   AGE   IP           NODE                 NOMINATED NODE   READINESS GATES
+loan-api-6bf796fd6b-2tkb8   1/1     Running   0          11s   10.42.0.10   k3d-mlops-server-0   <none>           <none>
+loan-api-6bf796fd6b-ccrwg   1/1     Running   0          11s   10.42.0.9    k3d-mlops-server-0   <none>           <none>

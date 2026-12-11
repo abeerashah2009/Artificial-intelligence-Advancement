@@ -1,0 +1,118 @@
+===== BUILD VERSION 1.1.0 =====
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 634B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.10-slim
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 143B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 395B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.10-slim@sha256:6ff506466f8b1e981719b468cc0023b8ef000b983cdec0eafe119d01f379e31d
+#5 resolve docker.io/library/python:3.10-slim@sha256:6ff506466f8b1e981719b468cc0023b8ef000b983cdec0eafe119d01f379e31d 0.0s done
+#5 DONE 0.1s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY requirements-serve.txt .
+#7 CACHED
+
+#8 [4/6] RUN pip install -r requirements-serve.txt
+#8 CACHED
+
+#9 [5/6] RUN useradd --create-home --uid 10001 appuser
+#9 CACHED
+
+#10 [6/6] COPY app/ ./app/
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:ff10c96f17b20a8d8df7add7d850654292d8dcc91385d24a0ff783094fcab563 0.0s done
+#11 exporting config sha256:e5276dfdbd87935707ae6ee1fae24de1b478d0ad3e2af867191131e5b5ef4327
+#11 exporting config sha256:e5276dfdbd87935707ae6ee1fae24de1b478d0ad3e2af867191131e5b5ef4327 0.0s done
+#11 exporting attestation manifest sha256:930fa1289dda9de0e6bbd7719838bd439c498ab5233d88c34c8fbc4f81e8ab32 0.0s done
+#11 exporting manifest list sha256:33503b2a2a44ef85edd0a262c80c551cd133065140a8a82d82ad7b47eb9f4214 0.0s done
+#11 naming to docker.io/library/loan-api:1.1.0 done
+#11 unpacking to docker.io/library/loan-api:1.1.0 0.0s done
+#11 DONE 0.2s
+
+===== IMPORT IMAGE INTO K3D =====
+[36mINFO[0m[0000] Importing image(s) into cluster 'mlops'      
+[36mINFO[0m[0000] Starting new tools node...                   
+[36mINFO[0m[0000] Starting node 'k3d-mlops-tools'              
+[36mINFO[0m[0000] Saving 1 image(s) from runtime...            
+[36mINFO[0m[0008] Importing images into nodes...               
+[36mINFO[0m[0008] Importing images from tarball '/k3d/images/k3d-mlops-images-20261211073546.tar' into node 'k3d-mlops-server-0'... 
+[36mINFO[0m[0011] Removing the tarball(s) from image volume... 
+[36mINFO[0m[0012] Removing k3d-tools node...                   
+[36mINFO[0m[0012] Successfully imported image(s)               
+[36mINFO[0m[0012] Successfully imported 1 image(s) into 1 cluster(s) 
+
+===== UPDATE DEPLOYMENT IMAGE =====
+deployment.apps/loan-api image updated
+
+===== RECORD RELEASE CHANGE =====
+deployment.apps/loan-api annotated
+
+===== WAIT FOR ROLLING UPDATE =====
+Waiting for deployment "loan-api" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "loan-api" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "loan-api" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "loan-api" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "loan-api" rollout to finish: 1 old replicas are pending termination...
+deployment "loan-api" successfully rolled out
+
+===== VERIFY LIVE APP VERSION =====
+curl: (22) The requested URL returned error: 502
+===== DEPLOYMENT =====
+NAME       READY   UP-TO-DATE   AVAILABLE   AGE
+loan-api   2/2     2            2           2m43s
+
+===== PODS =====
+NAME                        READY   STATUS    RESTARTS   AGE   IP           NODE                 NOMINATED NODE   READINESS GATES
+loan-api-6bb78474f4-nwg2p   1/1     Running   0          33s   10.42.0.14   k3d-mlops-server-0   <none>           <none>
+loan-api-6bb78474f4-wx9h6   1/1     Running   0          44s   10.42.0.13   k3d-mlops-server-0   <none>           <none>
+
+===== SERVICE ENDPOINTS =====
+NAME       ENDPOINTS                         AGE
+loan-api   10.42.0.13:8000,10.42.0.14:8000   2m43s
+
+===== RECENT API LOGS =====
+Found 2 pods, using pod/loan-api-6bb78474f4-wx9h6
+/usr/local/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in PredictionResponse has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     10.42.0.1:55430 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42090 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42100 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42098 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39908 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39914 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39916 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39830 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39838 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39840 - "GET /health HTTP/1.1" 200 OK
+
+===== INGRESS HEALTH RETRY =====
+HTTP/1.1 200 OK
+Content-Length: 57
+Content-Type: application/json
+Date: Fri, 11 Dec 2026 07:36:41 GMT
+Server: uvicorn
+
+{"status":"ok","model_version":"1","app_version":"1.1.0"}

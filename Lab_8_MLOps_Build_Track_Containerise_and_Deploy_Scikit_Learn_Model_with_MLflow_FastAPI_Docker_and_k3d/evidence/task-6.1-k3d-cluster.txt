@@ -1,0 +1,9 @@
+===== KUBERNETES NODE =====
+NAME                 STATUS   ROLES                  AGE     VERSION
+k3d-mlops-server-0   Ready    control-plane,master   2m56s   v1.30.4+k3s1
+
+===== IMPORTED LOAN API IMAGE =====
+docker.io/library/loan-api                   1.0.0                  6e0d2bcaa17ec       155MB
+
+===== CLUSTER CONTEXT =====
+k3d-mlops

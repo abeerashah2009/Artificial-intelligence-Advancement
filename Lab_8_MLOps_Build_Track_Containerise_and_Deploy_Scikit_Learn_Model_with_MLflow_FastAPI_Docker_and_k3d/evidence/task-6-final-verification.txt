@@ -1,0 +1,10 @@
+===== FINAL DEPLOYMENT =====
+3/3 replicas | image: loan-api:1.1.0
+
+===== FINAL API HEALTH =====
+{"status":"ok","model_version":"1","app_version":"1.1.0"}
+
+===== FINAL API THRESHOLD =====
+0.3
+
+===== PROMETHEUS METRIC CHECK =====

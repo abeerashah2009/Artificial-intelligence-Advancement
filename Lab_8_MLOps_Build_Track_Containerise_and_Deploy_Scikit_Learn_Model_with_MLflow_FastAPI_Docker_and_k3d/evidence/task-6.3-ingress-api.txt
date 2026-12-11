@@ -1,0 +1,9 @@
+===== WAIT FOR TRAEFIK =====
+deployment "traefik" successfully rolled out
+
+===== API HEALTH =====
+{"status":"ok","model_version":"1","app_version":"1.0.0"}
+
+===== PREDICTION DECISIONS =====
+"approve"
+"reject"
