@@ -1,0 +1,22 @@
+===== TASK 3.1: REGISTER CHAMPION =====
+Fri Dec 11 07:14:38 UTC 2026
+Successfully registered model 'loan-default-classifier'.
+2026/12/11 07:14:39 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: loan-default-classifier, version 1
+Created version '1' of model 'loan-default-classifier'.
+best run: logreg roc_auc=0.7428
+registered loan-default-classifier version 1 as @champion
+
+===== VERIFY CHAMPION ALIAS THROUGH REST =====
+{
+  "name": "loan-default-classifier",
+  "version": "1",
+  "aliases": [
+    "champion"
+  ],
+  "tags": [
+    {
+      "key": "validation_status",
+      "value": "approved"
+    }
+  ]
+}

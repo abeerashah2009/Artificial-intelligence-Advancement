@@ -1,0 +1,9 @@
+===== TASK 3.3: ONNX CONVERSION AND PARITY =====
+Fri Dec 11 07:15:48 UTC 2026
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 8612.53it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 8272.79it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 8780.82it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 9208.13it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 9584.79it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 756.91it/s] Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 477.35it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 463.14it/s]
+2026/12/11 07:15:52 INFO mlflow.tracking._tracking_service.client: 🏃 View run logreg at: http://127.0.0.1:5000/#/experiments/1/runs/f680e17c3237479bae2061628545464f.
+2026/12/11 07:15:52 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1.
+onnx outputs: ['label', 'probabilities']
+max |sklearn - onnx| = 1.51e-07
+20 x 1000 rows: sklearn=68 ms  onnxruntime=6 ms
+PARITY OK - logged to run f680e17c

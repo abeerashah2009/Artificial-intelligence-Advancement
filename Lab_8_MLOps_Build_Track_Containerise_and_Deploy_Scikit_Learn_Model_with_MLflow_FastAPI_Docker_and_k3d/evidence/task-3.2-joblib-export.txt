@@ -1,0 +1,17 @@
+===== TASK 3.2: EXPORT CHAMPION MODEL =====
+Fri Dec 11 07:15:04 UTC 2026
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 11522.81it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 10420.63it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 244.67it/s]  Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 209.28it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 246.20it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 186.86it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 211.58it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 209.34it/s]
+{
+  "model_name": "loan-default-classifier",
+  "model_version": "1",
+  "alias": "champion",
+  "run_id": "f680e17c3237479bae2061628545464f",
+  "model_family": "logreg",
+  "data_md5": "d277dbbbe5e84ed2ef059de059a4bce1",
+  "roc_auc": 0.7428
+}
+
+===== EXPORTED MODEL FILES =====
+total 8.0K
+-rw-rw-r-- 1 ubuntu ubuntu  239 Dec 11 07:15 metadata.json
+-rw-rw-r-- 1 ubuntu ubuntu 3.9K Dec 11 07:15 model.joblib

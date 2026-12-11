@@ -1,0 +1,13 @@
+===== TASK 3.4: FINAL MODEL VERIFICATION =====
+Fri Dec 11 07:16:21 UTC 2026
+version: 1 family: logreg
+ROC AUC: 0.7428
+probabilities: [0.286 0.132]
+
+===== ONNX ARTIFACT =====
+-rw-rw-r-- 1 ubuntu ubuntu 1.4K Dec 11 07:15 artifacts/loan_logreg.onnx
+
+===== TASK 3 SOURCE FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu  867 Dec 11 07:15 src/export_model.py
+-rw-rw-r-- 1 ubuntu ubuntu 2.3K Dec 11 07:15 src/onnx_export.py
+-rw-rw-r-- 1 ubuntu ubuntu  879 Dec 11 07:14 src/register.py
