@@ -1,0 +1,3 @@
+Shape: (1895, 384)
+First vector norm: 1.0
+PASS: Embeddings have expected shape and are normalized.

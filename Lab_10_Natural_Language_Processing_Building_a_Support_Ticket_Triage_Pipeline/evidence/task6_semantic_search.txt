@@ -1,0 +1,23 @@
+/home/ubuntu/Artificial-intelligence-Advancement/Lab_10_Natural_Language_Processing_Building_a_Support_Ticket_Triage_Pipeline/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Encoded 1895 tickets -> (1895, 384) in 23.7s
+
+Query (shipping): I am still waiting for my purchase to show up at my door
+  tfidf hit@5=0.00  top1 0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was stil
+  embed hit@5=1.00  top1 0.417 [shipping] My order ORD-295545 has not arrived yet and the tracking has
+
+Query (billing): you took money from me two times
+  tfidf hit@5=1.00  top1 0.222 [billing] The payemnt for order ORD-908713 failed but $332.49 was stil
+  embed hit@5=1.00  top1 0.359 [billing] Good morning, Can you explain the extra fee of $42.00 on my 
+
+Query (technical): the gadget freezes and reboots by itself
+  tfidf hit@5=0.40  top1 0.000 [technical] Good morning, Sync between the mobile app and my SmartHub X2
+  embed hit@5=1.00  top1 0.500 [technical] Hi team, The PowerDock app crashes every time I open the set
+
+Query (account): I would like to close my profile and erase my information
+  tfidf hit@5=0.20  top1 0.000 [technical] Good morning, Sync between the mobile app and my SmartHub X2
+  embed hit@5=1.00  top1 0.609 [account] Please delete my account and all personal data linked to bri
+
+Mean hit@5: TF-IDF=0.40  embeddings=1.00
+
+Test macro-F1  TF-IDF+LR (Task 4): 0.975   MiniLM embeddings+LR: 0.975

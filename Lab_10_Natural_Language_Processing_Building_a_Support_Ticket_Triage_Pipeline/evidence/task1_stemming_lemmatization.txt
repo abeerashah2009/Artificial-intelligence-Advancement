@@ -1,0 +1,4 @@
+Porter stem      : ['crash', 'deliv', 'bill', 'studi', 'run', 'charg']
+WordNet (noun)   : ['crash', 'delivered', 'billing', 'study', 'running', 'charged']
+WordNet (verb)   : ['crash', 'deliver', 'bill', 'study', 'run', 'charge']
+spaCy (in context): [('The', 'the'), ('courier', 'courier'), ('delivered', 'deliver'), ('two', 'two'), ('packages', 'package'), ('while', 'while'), ('the', 'the'), ('app', 'app'), ('crashes', 'crash')]

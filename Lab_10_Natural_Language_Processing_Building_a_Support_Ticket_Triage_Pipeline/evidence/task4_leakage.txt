@@ -1,0 +1,1 @@
+Test rows whose exact text also appears in train: 27 of 400 (6.8%)

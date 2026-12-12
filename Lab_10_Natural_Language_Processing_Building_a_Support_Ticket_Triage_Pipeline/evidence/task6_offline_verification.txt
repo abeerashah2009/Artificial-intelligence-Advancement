@@ -1,0 +1,2 @@
+[{'label': 'NEGATIVE', 'score': 0.9992627501487732}]
+PASS: Sentiment model loaded in offline mode.

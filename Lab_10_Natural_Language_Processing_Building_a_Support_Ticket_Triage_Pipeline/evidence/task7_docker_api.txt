@@ -1,0 +1,44 @@
+===== DOCKER HEALTH =====
+{
+  "status": "ok",
+  "classes": [
+    "account",
+    "billing",
+    "shipping",
+    "technical"
+  ],
+  "ner_pipes": [
+    "tok2vec",
+    "tagger",
+    "parser",
+    "attribute_ruler",
+    "lemmatizer",
+    "entity_ruler",
+    "ner"
+  ]
+}
+
+===== SINGLE TICKET RESPONSE =====
+{
+  "category": "shipping",
+  "confidence": 0.56,
+  "entities": [
+    {
+      "label": "ORDER_ID",
+      "text": "ORD-882341",
+      "start": 17,
+      "end": 27
+    },
+    {
+      "label": "MONEY",
+      "text": "79.99",
+      "start": 48,
+      "end": 53
+    }
+  ],
+  "sentiment": {
+    "label": "NEGATIVE",
+    "score": 0.999
+  },
+  "priority": "high"
+}

@@ -1,0 +1,6 @@
+Ticket: I paid $59.99 for the replacement.
+MONEY: [('59.99', 'MONEY')]
+Ticket: The replacement cost fifty-nine dollars and ninety-nine cents.
+MONEY: [('fifty-nine dollars', 'MONEY'), ('ninety-nine cents', 'MONEY')]
+Ticket: I was charged USD 59.99 for the repair.
+MONEY: []

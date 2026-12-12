@@ -1,0 +1,2 @@
+Wrote 2000 tickets to data/tickets.csv and data/entities.jsonl
+Label counts: {'technical': 693, 'shipping': 444, 'billing': 605, 'account': 258}

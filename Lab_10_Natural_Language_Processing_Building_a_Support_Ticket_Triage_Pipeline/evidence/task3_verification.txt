@@ -1,0 +1,16 @@
+Documents after de-duplication: 1895
+BoW matrix   : (1895, 304), density=0.0344
+TF-IDF matrix: (1895, 831), density=0.0237
+
+IDF weights (higher = rarer = more discriminative):
+  order           2.265
+  not             2.814
+  crash           4.204
+  password        4.992
+  wrong address   4.026
+  orderidtoken    2.243
+
+Query: my order arrived damaged and the box was crushed
+  0.691  [shipping]  Order ORD-287739 arrived damaged and the FitBand 5 box was crushed. Thnak you, y
+  0.667  [shipping]  URGENT: Order ORD-805958 arrived damaged and the PowerDock box was crushed.
+  0.667  [shipping]  URGENT: Order ORD-977705 arrived damaged and the PowerDock box was crushed.

@@ -1,0 +1,18 @@
+/home/ubuntu/Artificial-intelligence-Advancement/Lab_10_Natural_Language_Processing_Building_a_Support_Ticket_Triage_Pipeline/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+POSITIVE 1.000  Thank you, the replacement FitBand 5 works perfectly.
+NEGATIVE 1.000  This is very frustrating! My order ORD-583920 still has not arrived.
+NEGATIVE 1.000  The package for order ORD-120934 was delivered to the wrong address.
+POSITIVE 0.980  I am not unhappy with how quickly you fixed my invoice.
+NEGATIVE 0.763  Great, the app crashed again. Just what I needed.
+NEGATIVE 0.999  How do I change the email address on my account?
+
+Scored 300 tickets in 10.7s (28.0 tickets/s on CPU)
+Share NEGATIVE per category:
+category
+account      0.89
+billing      0.82
+shipping     0.84
+technical    0.85
+
+Saved model + tokenizer to models/sentiment

@@ -1,0 +1,19 @@
+===== LATENCY: 10 REQUESTS =====
+Request 1: 0.124833 seconds
+Request 2: 0.108916 seconds
+Request 3: 0.108180 seconds
+Request 4: 0.108788 seconds
+Request 5: 0.103268 seconds
+Request 6: 0.102498 seconds
+Request 7: 0.098736 seconds
+Request 8: 0.090916 seconds
+Request 9: 0.105799 seconds
+Request 10: 0.106300 seconds
+
+===== RESOURCE USAGE =====
+CONTAINER ID   NAME         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O        PIDS
+f5a0593ab63b   ticket-api   0.18%     587.2MiB / 3GiB     19.11%    23.1kB / 20.1kB   423MB / 8.19kB   6
+
+===== IMAGE SIZE =====
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+ticket-nlp-api:1.0   8bbedcd54aca       2.92GB          914MB   U    

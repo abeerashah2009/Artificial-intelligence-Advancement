@@ -1,0 +1,4 @@
+shipping   0.73  My package never arrived and tracking is stuck
+billing    0.77  Why was I billed twice this month?
+technical  0.94  The HomeCam Pro shows error E-404 after the update
+account    0.40  I am locked out of my account

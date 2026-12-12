@@ -1,0 +1,21 @@
+Account recall comparison:
+  Without balanced: 0.956
+  With balanced   : 0.956
+
+All misclassified tickets: 8
+
+[technical -> billing] The apyment for order ORD-254532 failed but $266.49 was still taken from my bank account. Thank you, you are great.
+
+[account -> technical] Hi team, I cannot connect my PowerDock to the wifi network, it times out after a few seconds. Regards.
+
+[billing -> technical] Sync between the mobile app and my PowerDock stopped working on November 22. Please help as soon as possible.
+
+[shipping -> billing] URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?
+
+[billing -> account] Please delete my account and all personal data linked to farid84@example.com.
+
+[account -> shipping] Hi team, The courier says my PowerDock was delivered but I never received the parcel. I am really angry about this.
+
+[technical -> shipping] Hello, The courier says my HomeCam Pro was delivered but I never received the parcel. Worst serivce ever.
+
+[billing -> account] good morning, i cannot log in because my account is locked after too many attempts. thanks in advance!

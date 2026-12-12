@@ -1,0 +1,3 @@
+===== VALIDATION STATUS CODES =====
+Short text: 422
+Empty batch: 422

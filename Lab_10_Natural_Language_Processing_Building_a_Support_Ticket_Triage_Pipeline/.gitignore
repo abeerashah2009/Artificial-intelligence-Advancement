@@ -1,0 +1,25 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated datasets and embeddings
+data/
+*.npy
+*.npz
+
+# Trained models and checkpoints
+models/
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Runtime files
+*.log
+.DS_Store
+*.pid
+.env
+*.egg-info/

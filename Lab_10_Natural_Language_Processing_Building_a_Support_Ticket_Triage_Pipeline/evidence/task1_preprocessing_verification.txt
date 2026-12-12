@@ -1,0 +1,14 @@
+Input : URGENT: my order ORD-111222 hasn't arrived!
+Method: lemma
+Output: ['urgent', 'order', 'orderidtoken', 'not', 'arrive']
+
+Input : Error E-503 on anna7@example.com.
+Method: lemma
+Output: ['error', 'errorcodetoken', 'emailtoken']
+
+Input : I can't pay $49.99
+Method: none
+Output: ['not', 'pay', 'moneytoken']
+
+Invalid method check:
+PASS: unknown method: 'invalid'

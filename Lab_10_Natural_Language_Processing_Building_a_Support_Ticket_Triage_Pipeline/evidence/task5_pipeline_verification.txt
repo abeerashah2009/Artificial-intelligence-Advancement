@@ -1,0 +1,3 @@
+Pipeline: ['tok2vec', 'tagger', 'parser', 'attribute_ruler', 'lemmatizer', 'entity_ruler', 'ner']
+Entities: [('DEVICE', 'fitband 5'), ('ERROR_CODE', 'E-777'), ('ORDER_ID', 'ord-123456'), ('EMAIL', 'hugo3@example.com')]
+PASS: All four custom entity types detected.

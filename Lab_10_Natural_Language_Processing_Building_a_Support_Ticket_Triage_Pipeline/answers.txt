@@ -1,0 +1,52 @@
+[Task 2]
+
+Q1 Which class is the minority class and by what ratio to the majority class?
+The account class is the minority class with 258 tickets. The technical class is the majority class with 693 tickets. The majority-to-minority ratio is approximately 2.69:1 (693/258).
+
+Q2 Why do most hapax legomena look like misspellings, and what does that mean for vocabulary size?
+The generator introduces random adjacent-letter swaps in ordinary words, creating rare misspellings. The EDA found 122 hapax legomena, including "tiwce", "crahses", "eamil", and "invocie". These one-off variations increase vocabulary size without adding useful new concepts, making text features sparser and potentially reducing model generalization.
+
+Q3 Why are exact duplicates dangerous when we later split into train/test sets?
+If identical tickets appear in both training and test sets, the model may effectively see test examples during training. This causes data leakage and can produce overly optimistic evaluation scores. Duplicate-aware splitting or deduplication before splitting helps prevent this problem.
+
+[Task 4]
+
+Q1 Which metric (accuracy or macro-F1) is more appropriate here and why?
+Macro-F1 is more appropriate because the dataset is imbalanced. It calculates the F1 score for each class and gives every class equal weight, including the minority account class. Accuracy alone can hide poor performance on a smaller class. The test macro-F1 was 0.975 and accuracy was 0.979.
+
+Q2 Did class_weight='balanced' help the minority class? Compare account recall with and without it.
+No. Account recall was 0.956 without class balancing and remained 0.956 with class_weight='balanced'. There was no improvement on this test set, so the selected model keeps class_weight=None.
+
+Q3 Classify each misclassified example as label noise or genuine ambiguity.
+1. [technical -> billing] Failed payment but money taken from bank: Label noise. The ticket is clearly about a failed payment.
+2. [account -> technical] Cannot connect PowerDock to Wi-Fi: Label noise. The issue is technical connectivity.
+3. [billing -> technical] Mobile app and PowerDock sync stopped working: Label noise. The issue is technical synchronization.
+4. [shipping -> billing] Credit card billed and subscription invoice too expensive: Label noise. The ticket is about billing.
+5. [billing -> account] Request to delete account and personal data: Label noise. The request concerns account deletion and privacy.
+6. [account -> shipping] Courier says delivered but parcel was not received: Label noise. The issue is a missing delivery.
+7. [technical -> shipping] Courier says delivered but parcel was not received: Label noise. The issue is a missing delivery.
+8. [billing -> account] Cannot log in because account is locked: Label noise. The issue is account access.
+
+These classifications are based on the ticket text and predicted category. They suggest that some generated labels do not match the actual ticket intent.
+
+[Task 5]
+
+Q1 Why are rule-based labels near-perfect here, and why would that be less true on real tickets?
+The rules achieve near-perfect scores because the generated dataset uses predictable formats for order IDs, error codes, email addresses and a fixed list of device names. The patterns match these formats directly. Real tickets may contain unexpected formats, misspellings, new device names, incomplete information and more varied writing, so exact rules would miss some entities.
+
+Q2 Why must the entity_ruler be placed BEFORE the statistical ner component?
+Placing EntityRuler before NER allows the rules to identify known business entities first. The statistical NER component respects existing entity spans, reducing the chance that it assigns conflicting labels to order IDs, error codes, emails or devices.
+
+Q3 MONEY is the only statistical label. Show one ticket where it fails and explain why.
+Example: "I was charged USD 59.99 for the repair."
+The spaCy model did not identify any MONEY entity. It recognized "$59.99" in a standard currency format, but missed the amount preceded by "USD". This shows that statistical NER may not recognize every currency notation.
+
+[Task 6]
+Q1 Why do embeddings retrieve the right tickets for paraphrased queries when TF-IDF does not?
+Embeddings encode semantic relationships and contextual meaning, so different words with similar intent can have nearby vectors. TF-IDF relies mainly on exact word overlap, so paraphrases with different vocabulary receive low similarity. In this experiment, embeddings achieved mean hit@5 of 1.00 compared with 0.40 for TF-IDF.
+
+Q2 Embedding classification is NOT clearly better than TF-IDF on this corpus. Why?
+The dataset is synthetic and uses repeated templates and distinctive category keywords. TF-IDF can learn these lexical patterns very effectively. Both TF-IDF and MiniLM achieved the same test macro-F1 of 0.975, so embeddings improved retrieval but did not improve classification accuracy.
+
+Q3 Name two risks of using an SST-2 movie-review sentiment model for support tickets.
+SST-2 is binary and has no neutral class, so factual or neutral support requests may be forced into positive or negative labels. It may also misunderstand sarcasm, double negation, or domain-specific support language because it was trained on movie reviews rather than support tickets. In this experiment, a neutral account email question was classified as NEGATIVE with confidence 0.999.

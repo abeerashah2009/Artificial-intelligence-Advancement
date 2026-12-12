@@ -1,0 +1,5 @@
+Built-in labels: ('CARDINAL', 'DATE', 'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'MONEY', 'NORP', 'ORDINAL', 'ORG', 'PERCENT', 'PERSON', 'PRODUCT', 'QUANTITY', 'TIME', 'WORK_OF_ART')
+  GPE        ORD-583920
+  ORG        HomeCam Pro
+  MONEY      59.99
+  DATE       March 3
