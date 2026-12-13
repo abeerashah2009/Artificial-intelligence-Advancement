@@ -1,0 +1,17 @@
+LAB 24 - TASK 1: CNN CONCEPTS
+
+1. Convolution:
+   Filters scan image pixels and extract features such as edges and patterns.
+
+2. Pooling:
+   MaxPooling reduces feature-map dimensions and computation.
+
+3. Fully Connected:
+   Dense layers use extracted features to classify the image.
+
+4. Classification:
+   Softmax produces probabilities for the ten MNIST digit classes.
+
+CNN workflow:
+Input image -> Convolution -> ReLU -> Pooling ->
+Flatten -> Dense -> Softmax -> Predicted class.
