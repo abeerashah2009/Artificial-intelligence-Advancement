@@ -1,0 +1,121 @@
+===== MODEL WITHOUT L2 =====
+Epoch 1/60
+79/79 - 3s - 40ms/step - accuracy: 0.8580 - loss: 0.5231 - val_accuracy: 0.9226 - val_loss: 0.2721
+Epoch 2/60
+79/79 - 2s - 23ms/step - accuracy: 0.9352 - loss: 0.2306 - val_accuracy: 0.9353 - val_loss: 0.2148
+Epoch 3/60
+79/79 - 2s - 19ms/step - accuracy: 0.9520 - loss: 0.1686 - val_accuracy: 0.9462 - val_loss: 0.1818
+Epoch 4/60
+79/79 - 1s - 18ms/step - accuracy: 0.9649 - loss: 0.1297 - val_accuracy: 0.9520 - val_loss: 0.1582
+Epoch 5/60
+79/79 - 1s - 18ms/step - accuracy: 0.9727 - loss: 0.1026 - val_accuracy: 0.9581 - val_loss: 0.1402
+Epoch 6/60
+79/79 - 1s - 19ms/step - accuracy: 0.9789 - loss: 0.0827 - val_accuracy: 0.9605 - val_loss: 0.1287
+Epoch 7/60
+79/79 - 1s - 18ms/step - accuracy: 0.9832 - loss: 0.0674 - val_accuracy: 0.9631 - val_loss: 0.1206
+Epoch 8/60
+79/79 - 1s - 17ms/step - accuracy: 0.9861 - loss: 0.0556 - val_accuracy: 0.9652 - val_loss: 0.1144
+Epoch 9/60
+79/79 - 1s - 18ms/step - accuracy: 0.9898 - loss: 0.0456 - val_accuracy: 0.9667 - val_loss: 0.1112
+Epoch 10/60
+79/79 - 2s - 19ms/step - accuracy: 0.9926 - loss: 0.0373 - val_accuracy: 0.9670 - val_loss: 0.1104
+Epoch 11/60
+79/79 - 2s - 19ms/step - accuracy: 0.9944 - loss: 0.0306 - val_accuracy: 0.9669 - val_loss: 0.1086
+Epoch 12/60
+79/79 - 2s - 19ms/step - accuracy: 0.9959 - loss: 0.0249 - val_accuracy: 0.9688 - val_loss: 0.1058
+Epoch 13/60
+79/79 - 1s - 19ms/step - accuracy: 0.9972 - loss: 0.0205 - val_accuracy: 0.9692 - val_loss: 0.1030
+Epoch 14/60
+79/79 - 1s - 17ms/step - accuracy: 0.9980 - loss: 0.0173 - val_accuracy: 0.9708 - val_loss: 0.1012
+Epoch 15/60
+79/79 - 1s - 17ms/step - accuracy: 0.9986 - loss: 0.0145 - val_accuracy: 0.9719 - val_loss: 0.1001
+Epoch 16/60
+79/79 - 1s - 18ms/step - accuracy: 0.9993 - loss: 0.0121 - val_accuracy: 0.9722 - val_loss: 0.1006
+Epoch 17/60
+79/79 - 1s - 18ms/step - accuracy: 0.9995 - loss: 0.0099 - val_accuracy: 0.9725 - val_loss: 0.1020
+Epoch 18/60
+79/79 - 1s - 18ms/step - accuracy: 0.9996 - loss: 0.0081 - val_accuracy: 0.9722 - val_loss: 0.1024
+===== MODEL WITH L2 =====
+Epoch 1/60
+79/79 - 3s - 42ms/step - accuracy: 0.8457 - loss: 2.8236 - val_accuracy: 0.9085 - val_loss: 0.8395
+Epoch 2/60
+79/79 - 2s - 19ms/step - accuracy: 0.9137 - loss: 0.6236 - val_accuracy: 0.9185 - val_loss: 0.4945
+Epoch 3/60
+79/79 - 2s - 19ms/step - accuracy: 0.9222 - loss: 0.4676 - val_accuracy: 0.9228 - val_loss: 0.4314
+Epoch 4/60
+79/79 - 1s - 19ms/step - accuracy: 0.9283 - loss: 0.4234 - val_accuracy: 0.9277 - val_loss: 0.4026
+Epoch 5/60
+79/79 - 1s - 18ms/step - accuracy: 0.9327 - loss: 0.3978 - val_accuracy: 0.9314 - val_loss: 0.3838
+Epoch 6/60
+79/79 - 1s - 18ms/step - accuracy: 0.9362 - loss: 0.3782 - val_accuracy: 0.9345 - val_loss: 0.3680
+Epoch 7/60
+79/79 - 2s - 22ms/step - accuracy: 0.9385 - loss: 0.3629 - val_accuracy: 0.9369 - val_loss: 0.3556
+Epoch 8/60
+79/79 - 2s - 20ms/step - accuracy: 0.9412 - loss: 0.3497 - val_accuracy: 0.9390 - val_loss: 0.3447
+Epoch 9/60
+79/79 - 1s - 19ms/step - accuracy: 0.9433 - loss: 0.3384 - val_accuracy: 0.9403 - val_loss: 0.3363
+Epoch 10/60
+79/79 - 1s - 19ms/step - accuracy: 0.9457 - loss: 0.3282 - val_accuracy: 0.9421 - val_loss: 0.3286
+Epoch 11/60
+79/79 - 1s - 18ms/step - accuracy: 0.9475 - loss: 0.3199 - val_accuracy: 0.9439 - val_loss: 0.3215
+Epoch 12/60
+79/79 - 2s - 19ms/step - accuracy: 0.9490 - loss: 0.3119 - val_accuracy: 0.9448 - val_loss: 0.3163
+Epoch 13/60
+79/79 - 1s - 18ms/step - accuracy: 0.9506 - loss: 0.3050 - val_accuracy: 0.9458 - val_loss: 0.3110
+Epoch 14/60
+79/79 - 1s - 18ms/step - accuracy: 0.9525 - loss: 0.2981 - val_accuracy: 0.9467 - val_loss: 0.3069
+Epoch 15/60
+79/79 - 2s - 22ms/step - accuracy: 0.9546 - loss: 0.2921 - val_accuracy: 0.9471 - val_loss: 0.3008
+Epoch 16/60
+79/79 - 2s - 20ms/step - accuracy: 0.9562 - loss: 0.2864 - val_accuracy: 0.9474 - val_loss: 0.2979
+Epoch 17/60
+79/79 - 1s - 19ms/step - accuracy: 0.9567 - loss: 0.2811 - val_accuracy: 0.9484 - val_loss: 0.2950
+Epoch 18/60
+79/79 - 2s - 20ms/step - accuracy: 0.9572 - loss: 0.2772 - val_accuracy: 0.9498 - val_loss: 0.2912
+Epoch 19/60
+79/79 - 1s - 19ms/step - accuracy: 0.9582 - loss: 0.2719 - val_accuracy: 0.9496 - val_loss: 0.2881
+Epoch 20/60
+79/79 - 1s - 19ms/step - accuracy: 0.9589 - loss: 0.2681 - val_accuracy: 0.9494 - val_loss: 0.2857
+Epoch 21/60
+79/79 - 1s - 19ms/step - accuracy: 0.9604 - loss: 0.2636 - val_accuracy: 0.9519 - val_loss: 0.2821
+Epoch 22/60
+79/79 - 2s - 20ms/step - accuracy: 0.9614 - loss: 0.2602 - val_accuracy: 0.9525 - val_loss: 0.2796
+Epoch 23/60
+79/79 - 2s - 23ms/step - accuracy: 0.9626 - loss: 0.2563 - val_accuracy: 0.9520 - val_loss: 0.2779
+Epoch 24/60
+79/79 - 1s - 18ms/step - accuracy: 0.9632 - loss: 0.2534 - val_accuracy: 0.9523 - val_loss: 0.2763
+Epoch 25/60
+79/79 - 1s - 18ms/step - accuracy: 0.9635 - loss: 0.2500 - val_accuracy: 0.9524 - val_loss: 0.2739
+Epoch 26/60
+79/79 - 1s - 19ms/step - accuracy: 0.9643 - loss: 0.2473 - val_accuracy: 0.9538 - val_loss: 0.2685
+Epoch 27/60
+79/79 - 1s - 19ms/step - accuracy: 0.9651 - loss: 0.2442 - val_accuracy: 0.9525 - val_loss: 0.2706
+Epoch 28/60
+79/79 - 2s - 22ms/step - accuracy: 0.9655 - loss: 0.2412 - val_accuracy: 0.9547 - val_loss: 0.2645
+Epoch 29/60
+79/79 - 2s - 20ms/step - accuracy: 0.9661 - loss: 0.2382 - val_accuracy: 0.9527 - val_loss: 0.2664
+Epoch 30/60
+79/79 - 2s - 19ms/step - accuracy: 0.9664 - loss: 0.2362 - val_accuracy: 0.9536 - val_loss: 0.2620
+Epoch 31/60
+79/79 - 2s - 21ms/step - accuracy: 0.9672 - loss: 0.2342 - val_accuracy: 0.9550 - val_loss: 0.2609
+Epoch 32/60
+79/79 - 2s - 19ms/step - accuracy: 0.9679 - loss: 0.2320 - val_accuracy: 0.9541 - val_loss: 0.2612
+Epoch 33/60
+79/79 - 1s - 19ms/step - accuracy: 0.9688 - loss: 0.2286 - val_accuracy: 0.9538 - val_loss: 0.2596
+Epoch 34/60
+79/79 - 1s - 18ms/step - accuracy: 0.9686 - loss: 0.2284 - val_accuracy: 0.9544 - val_loss: 0.2585
+Epoch 35/60
+79/79 - 1s - 18ms/step - accuracy: 0.9694 - loss: 0.2251 - val_accuracy: 0.9548 - val_loss: 0.2552
+Epoch 36/60
+79/79 - 1s - 19ms/step - accuracy: 0.9696 - loss: 0.2229 - val_accuracy: 0.9555 - val_loss: 0.2531
+Epoch 37/60
+79/79 - 1s - 18ms/step - accuracy: 0.9703 - loss: 0.2206 - val_accuracy: 0.9566 - val_loss: 0.2524
+Epoch 38/60
+79/79 - 2s - 20ms/step - accuracy: 0.9704 - loss: 0.2197 - val_accuracy: 0.9537 - val_loss: 0.2560
+Epoch 39/60
+79/79 - 2s - 30ms/step - accuracy: 0.9712 - loss: 0.2183 - val_accuracy: 0.9554 - val_loss: 0.2538
+Epoch 40/60
+79/79 - 2s - 19ms/step - accuracy: 0.9714 - loss: 0.2155 - val_accuracy: 0.9555 - val_loss: 0.2536
+Without L2: epochs=18, best_epoch=15, val_loss=0.1001, val_accuracy=0.9719
+With L2: epochs=40, best_epoch=37, val_loss=0.2524, val_accuracy=0.9566
+Plot saved: val_loss.png
